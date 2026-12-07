@@ -15,7 +15,7 @@ Build faceless videos explaining the WHY behind technology, using sprite-stackin
 
 ## Next useful work
 
-Obtain the first topic or channel reference, then draft an episode brief and choose a representative visual for a feasibility test. Do not assume the first video is about sprite-stacking itself.
+Owner supplied channel https://www.youtube.com/channel/UCoACCH1y8abRcXLLlkTB25w and selected Jensen Huang / NVIDIA leadership for episode one. Clarify whether “best 2nd CEO” means second-best CEO (and who ranks first) or one of the best CEOs. Do not turn this into a factual ranking without criteria and evidence. Channel page retrieval failed, so its style and language have not been assessed. Then draft the brief and select a visual feasibility test.
 
 ## Current limits
 

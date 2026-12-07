@@ -1,5 +1,7 @@
 # Faceless tech YouTube workspace
 
+Channel: https://www.youtube.com/channel/UCoACCH1y8abRcXLLlkTB25w
+
 ## Confirmed direction
 
 - Explain the **WHY behind tech**, using faceless videos.
@@ -32,4 +34,4 @@ Use `episodes/<slug>/` for brief, research, script, storyboard, and render instr
 
 ## Details still to decide
 
-Channel URL/name, audience, narration language, usual video length, first topic, visual references, voiceover method, and final composition/rendering tool. No defaults are approved yet.
+Audience, narration language, usual video length, visual references, voiceover method, and final composition/rendering tool remain open. First topic: Jensen Huang and NVIDIA leadership; the intended meaning of “best 2nd CEO” needs clarification. Channel contents could not be retrieved during initial research.
