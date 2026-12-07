@@ -8,9 +8,9 @@ Faceless YouTube Shorts in English, explaining the WHY behind tech. Use the owne
 
 ## Current result
 
-EP-001 explains Jensen Huang's comeback, using the approved highs-and-lows revision in episodes/jensen-huang-comeback/SCRIPT.md. The first visual cut is rendered at videos/jensen-huang-comeback/renders/jensen-huang-comeback-v1.mp4: 47.87s, 1080×1920, 30fps. Preview: http://localhost:3002/#project/jensen-huang-comeback. Source is in that project's README.md, SPEC.md and REVIEW.md.
+EP-001 explains Jensen Huang's comeback, using the approved highs-and-lows revision in episodes/jensen-huang-comeback/SCRIPT.md. The character-led second visual cut is rendered at videos/jensen-huang-comeback/renders/jensen-huang-comeback-v2.mp4: 47.87s, 1080×1920, 30fps. Preview: http://localhost:3002/#project/jensen-huang-comeback. Source is in that project's README.md, SPEC.md and REVIEW.md.
 
-The video uses 56-layer chair/server props made through the supplied repo's actual carving workflow and an original stacked question-mark signature. Narration, music, light effects and captions are assembled. Owner chose subtle tension music plus light effects. Ending: THE WHY BEHIND TECH / “That’s the why behind tech.”
+The current revision adds a Jensen caricature with leather and navy return-jacket states, a sourced NVIDIA logo, and imagined campus/boardroom/server-hall sets. It uses a hybrid character rig (lower-body layers plus an identity/wardrobe decal) and actual upstream VoxelVolume-generated environment strips, alongside carved servers and the original signature. Narration, music, light effects and captions are assembled. Owner chose subtle tension music plus light effects. Ending: THE WHY BEHIND TECH / “That’s the why behind tech.”
 
 ## Local voice setup
 
@@ -18,8 +18,12 @@ Runner rebuilt in ~/.venvs/yrahulyt-chatterbox-runtime with recovered Chatterbox
 
 ## Next action
 
-Owner reviews the rendered first cut for voice likeness, visual style, pacing and ending. Iterate on the specific feedback. The chair's cushion texture is the weakest visual; a simpler art pass is possible. Refresh reporting before publication. Do not present this cut as already published.
+Owner reviews the rendered first cut for voice likeness, visual style, pacing and ending. Iterate on the specific feedback. Review the new character style, wardrobe chronology, camera/environment changes and badge timing. Refresh reporting before publication. Do not present this cut as already published.
 
 ## Validation
 
 HyperFrames check passed with zero errors. Phone-size beat frames, cut strips and exported frames were inspected. Final narration transcribed in sequence without the earlier repeated question. Export has H.264/AAC and measured audio levels; the agent did not hear the audio. Read REVIEW.md for retained warnings.
+
+## Latest direction
+
+Owner says the voice/vibe still needs a stronger hook and authorizes replacing the clone. Owner also requires full-portrait-focused graphics and motion. Next version uses a local alternate narrator and a portrait-first camera/layout; preserve v1/v2 for comparison.

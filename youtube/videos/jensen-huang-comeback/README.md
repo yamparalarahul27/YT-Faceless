@@ -1,6 +1,6 @@
 # EP-001 — Jensen Huang comeback
 
-First visual cut: **47.87 seconds**, **1080×1920**, **30 fps**, H.264 video with AAC stereo audio. Local output: `renders/jensen-huang-comeback-v1.mp4`.
+Current visual revision (v2): **47.87 seconds**, **1080×1920**, **30 fps**, H.264 video with AAC stereo audio. Local output: `renders/jensen-huang-comeback-v2.mp4`. The v1 render is preserved.
 
 Contains the owner's Chatterbox narration of the approved revision 2, an original quiet synth tension bed, light bundled click/whoosh effects, captions, actual sprite-stacked props, and the recurring question-mark signature.
 
@@ -12,7 +12,7 @@ From this folder:
 npx hyperframes preview --background
 npx hyperframes preview --status
 npx hyperframes check --json
-npx hyperframes render --quality high --fps 30 --output renders/jensen-huang-comeback-v1.mp4
+npx hyperframes render --quality high --fps 30 --output renders/jensen-huang-comeback-v2.mp4
 ```
 
 The local preview uses port 3002 on this machine. Source files are editable in HyperFrames. The audio and render are deliberately excluded from Git; they remain on the owner's MacBook.
@@ -51,3 +51,17 @@ Private local cache: `~/.cache/yrahulyt-production/local`, linked as `youtube/lo
 ## Verification and review
 
 Read `REVIEW.md`. Exported video frames were inspected. FFprobe confirmed dimensions, duration and audio; the mix measured -13.8 LUFS integrated and -1.1 dBFS true peak. The agent measured and transcribed sound, but did not hear it. Review voice likeness, music balance, pacing and reporting before publication.
+
+## Character-led revision (v2)
+
+Jensen now leads the scene in two consistent outfit states: signature leather before the return, and a navy collared jacket after. A hybrid rig combines source-carved lower-body layers with an upper-body identity/wardrobe decal, keeping face and clothing clear. The avatar is not a fully articulated 3D model. The official NVIDIA mark is a sourced SVG decal. The campus, boardroom, server aisle and pressure/investigation props are original illustrative sets.
+
+Rebuild the additional artwork (from this directory, with the private local upstream clone available):
+
+```sh
+~/.venvs/yrahulyt-chatterbox-runtime/bin/python prepare_character.py
+~/.venvs/yrahulyt-chatterbox-runtime/bin/python build_environment.py
+~/.venvs/yrahulyt-chatterbox-runtime/bin/python build_video.py
+```
+
+See source/ASSET-NOTES.md for outfit references, generated artwork and logo provenance. source/*-check.png shows raw carve previews; delivery includes documented texture/rig corrections. The reference photo itself stays local and is not rendered or committed.

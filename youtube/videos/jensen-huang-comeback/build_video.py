@@ -14,11 +14,11 @@ LOCAL = P.parents[1] / 'local'
 ASSETS = P / 'assets'
 META = json.loads((LOCAL / 'audio/episode-001-v2.json').read_text())
 GAPS = [.38, .50, .22, .28, .32, .35, .35, .35, .30, .35, .45, .80]
-HEADLINES = ['NOT COMING<br>BACK.', 'SIX DAYS.<br>CEO AGAIN.', 'WHAT<br>CHANGED?',
+HEADLINES = ['NOT COMING<br>BACK.', 'CEO AGAIN.', 'WHAT<br>CHANGED?',
              'THE EXIT.', 'PRESSURE<br>BUILDS.', 'THE BOARD<br>REVERSES.',
              '+31.5%', 'A COMEBACK?<br>CLEAN SLATE?', 'QUESTIONS<br>REMAIN.',
              'THE HARDER<br>PART.', 'JOB BACK.<br>QUESTIONS STAY.', 'THE <b>WHY</b><br>BEHIND TECH']
-LABELS = ['JENSEN HUANG · NVIDIA', 'NOVEMBER 23, 2026', 'THE REVERSAL',
+LABELS = ['JENSEN HUANG · NVIDIA', 'SIX DAYS LATER · NOV 23', 'THE REVERSAL',
           'THE DEPARTURE', 'REUTERS REPORTING', 'COMPANY STATEMENT',
           'RETURN-DAY CLOSING CHANGE', 'A TURN IN THE STORY', 'COMPANY STATEMENT',
           'WHAT TO WATCH · ANALYSIS', 'THE TAKEAWAY', 'A SERIES BY RAHUL']
@@ -123,8 +123,8 @@ story=f'''<template>
 #story-ground {{position:absolute;inset:0;background:#141715;}}
 #stack-canvas {{position:absolute;inset:0;width:1080px;height:1920px;}}
 .shot {{position:absolute;inset:0;}}
-.eyebrow {{position:absolute;top:290px;left:110px;width:800px;font:600 29px Inter;letter-spacing:3px;color:#C2CABB;text-align:center;}}
-.headline {{position:absolute;top:375px;left:105px;width:810px;font:80px/1.02 'Archivo Black';letter-spacing:-3px;text-align:center;margin:0;}}
+.eyebrow {{position:absolute;top:290px;left:110px;margin:0;width:800px;font:600 29px Inter;letter-spacing:3px;color:#C2CABB;text-align:center;}}
+.headline {{position:absolute;top:360px;left:105px;width:810px;font:80px/1.02 'Archivo Black';letter-spacing:-3px;text-align:center;margin:0;}}
 .market {{font-size:180px;color:#8DCE49;top:345px;}}
 .brand {{top:855px;font-size:76px;line-height:1.13;letter-spacing:-2px;}}
 .brand b {{color:#FFBB59;}}
@@ -153,11 +153,11 @@ caphtml='\n'.join(f'<div id="cap-{i}" class="clip caption" data-start="{c["start
 <script>const tl=gsap.timeline({{paused:true}});tl.to({{}},{{duration:{DURATION}}},0);window.__timelines.captions=tl;</script></template>''')
 sfx='\n'.join(f'<audio id="sfx-{i}" class="clip" src="assets/sfx/{kind}.mp3" data-start="{at:.3f}" data-duration="{dur}" data-volume="{volume}" data-track-index="4"></audio>' for i,(at,kind,dur,volume) in enumerate([
     (chapters[1]['start'],'whoosh',.6,.10),(chapters[3]['start']+1.8,'click',.4,.13),
-    (chapters[5]['start'],'whoosh',.6,.08),(chapters[7]['start']+1.4,'click',.4,.12),
+    (chapters[5]['start'],'whoosh',.6,.08),(chapters[7]['start']+3.01,'click',.4,.12),
     (chapters[11]['start']+.35,'click',.4,.15)]))
 (P/'index.html').write_text(f'''<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080,height=1920">
 <title>Why NVIDIA brought Jensen Huang back — The WHY Behind Tech</title>
-<script src="assets/gsap.min.js"></script><script src="assets/stack-renderer.js"></script>
+<script src="assets/gsap.min.js"></script><script src="assets/environment-meta.js"></script><script src="assets/stack-renderer.js"></script>
 <style>*{{box-sizing:border-box}}html,body{{margin:0;width:1080px;height:1920px;overflow:hidden;background:#141715}}#root{{position:relative;width:1080px;height:1920px}}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{DURATION}" data-width="1080" data-height="1920" data-fps="30">
 <div id="story" class="clip" data-composition-id="story" data-composition-src="compositions/story.html" data-start="0" data-duration="{DURATION}" data-width="1080" data-height="1920" data-track-index="0" data-track-kind="graphics"></div>

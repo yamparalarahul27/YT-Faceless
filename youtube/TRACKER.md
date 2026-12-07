@@ -8,7 +8,7 @@ Updated: 2026-12-07
 | RESEARCH-01 | Assess sprite-stacking documentation | Done | See research/sprite-stacking.md; runtime remains untested |
 | PIPELINE-01 | Test sprite assets through a video clip | Done | Chair/server carving and HyperFrames export verified |
 | CHANNEL-01 | Establish channel production preferences | Open | Record channel reference, audience, language, length, voiceover |
-| EP-001 | First WHY-behind-tech episode | Open | First visual cut rendered: videos/jensen-huang-comeback/renders/jensen-huang-comeback-v1.mp4; owner review pending |
+| EP-001 | First WHY-behind-tech episode | Open | Character-led v2: Jensen leather/navy states, sourced NVIDIA logo and layered sets; renders/jensen-huang-comeback-v2.mp4 |
 | LEGACY-01 | Clean up old project | Deferred | Wait for owner direction |
 
 

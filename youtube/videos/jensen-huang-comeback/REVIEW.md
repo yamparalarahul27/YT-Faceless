@@ -1,27 +1,26 @@
-# First-cut review
+# Character-led revision review
 
-## Creative calls
+## What changed
 
-Built the approved reversal story using a recurring executive chair, server stacks, large type, and a short question-mark signature. The props use real sprite layers from the linked sprite-stacking repo. This is an illustrative motion-graphics treatment; no reenacted misconduct, invented documentary imagery, or fabricated financial chart is shown.
+Replaced the chair-as-protagonist treatment with an identifiable Jensen Huang caricature. The earlier look is a leather jacket; the return and later scenes use the matte navy collared jacket observed in the return-day reference. Original voice, narrative, music and series signature remain. The previous MP4 and review are preserved as v1.
 
-## Checks and fixes
+Added a sourced NVIDIA mark and imagined campus, boardroom and server-hall settings. Investors, industry and political pressure now have distinct coins/chip/civic props. File-folder imagery accompanies continuing scrutiny. These are original illustrations, not documentary reconstructions of private events or real office architecture.
 
-- HyperFrames full check passes with zero errors across lint, runtime, layout, contrast, craft, and audio.
-- Reviewed settled story beats, phone-size frames, cut strips, and eight frames of the brand assembly.
-- Fixed headline/prop collisions, brand-mark/text overlap, and a merged question-mark dot.
-- Repaired the chair's underconstrained lower geometry after carving; preserved the carved upper layers. Source and repair scripts remain editable.
-- Regenerated Reuters pronunciation and removed a repeated question from Chatterbox output. The final narration transcript contains the approved lines in sequence.
-- Captions use approved wording aligned to measured word times, including canonical names and punctuation.
-- The sound has not been heard by the agent. Narration was transcribed locally; file levels and mixed output will be measured. Owner should review likeness, naturalness, music balance, and delivery.
+## Character/render choices
 
-## Intentional warnings and limits
+The two four-view sheets were carved into 96-layer source volumes with the supplied repo. A hybrid delivery rig uses animated lower-body slices and a frontal identity/wardrobe decal. The original full-volume projection damaged glasses and collars; this preserves identity without pretending to have a fully articulated 3D character. Removed duplicate face/hand artifacts, scalp-color leakage and unwanted collar projection. The source volumes and raw carve previews remain available.
 
-One lint warning: 14 timed elements share the story composition, keeping all props in one deterministic rendering space. One layout warning concerns a caption near TikTok's right-side UI reserve; this composition targets YouTube Shorts and has no YouTube safe-zone warning. The current source labels remain readable in the phone review.
+Environment props were authored with upstream VoxelVolume/export_part. Room perspective, ground contact, restrained camera pushes and character entrances/exits add depth. Logo decals remain crisp and retain the source mark's proportions.
 
-Weakest shot: the chair still has a stylized, dense cushion texture. A later art pass could simplify it and add distinct stakeholder props rather than reusing server stacks as labeled symbolic nodes.
+## Validation
 
-This is a first visual cut, not a publication sign-off. Refresh reporting before publishing and review the owner's voice likeness.
+- HyperFrames full check: zero errors. Retained dense-story-composition warning and non-target TikTok caption-reserve warning; no YouTube Shorts safe-zone warning.
+- Inspected phone sheets across the full story, outfit changes, new environments, source labels, investigation turn and signature.
+- Inspected cut strips and corrected the comeback/clean-slate badge timing to measured narration words; no NO badge during the spoken YES.
+- Final video/audio measurements are recorded after export. The agent has not heard the audio; owner listening review remains relevant.
 
-## Export measurements
+## Limits and next review
 
-Rendered MP4: 47.866667 seconds, 1080×1920, 30fps, H.264/AAC stereo at 48kHz, 6.3MB. Integrated mix loudness: -13.8 LUFS; true peak -1.1 dBFS. Exported frames at 4s and 47s match the intended chair scene and final brand card. HyperFrames completed and validated the artifact; its render-history write initially failed because generated state had been relocated through a symlink. State was restored inside the project to satisfy its lock protocol; the video artifact itself was unaffected.
+The avatar is an intentionally stylized 2.5D caricature, with restrained acting rather than lip sync. Its upper-body texture faces the viewer while the lower-body rig moves; a more complex multi-pose rig would be a future art upgrade. The environment is schematic. Current reporting still needs a publication-date refresh.
+
+Owner should review whether the character style, wardrobe distinction and environment are right for the series. No new story or voice approval is implied by the visual work.

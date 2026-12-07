@@ -11,3 +11,13 @@ Daniel White's sprite-stacking implementation was used to carve the four views. 
 The question-mark mark, slice renderer, scene composition, timing, and A-minor synth score are original code for this video. The mark is an editable twelve-layer extrusion of a pixel mask. Light sound effects come from the installed HyperFrames bundled click/whoosh library and are stored separately from the score.
 
 No photo of Jensen Huang, official NVIDIA logo, or documentary scene was generated. Server and chair objects are illustrations; source labels distinguish reporting and company statements from the editorial interpretation.
+
+## Character/environment revision
+
+Original four-view Jensen caricature sheets are jensen-leather-views.png and jensen-return-views.png. The second is an outfit-only edit, preserving identity/proportions. The return outfit was matched to the [November 24 SCMP report and return-day handout photo](https://www.scmp.com/tech/tech-war/article/3375539/jensen-huang-returns-nvidia-applause-staff-no-trademark-leather-jacket-sight?pgtype=topic): matte navy collared jacket rather than the leather signature. The actual photograph remains in ignored local reference storage and is not part of the video or Git assets.
+
+prepare_character.py carves 96-layer volumes and stores raw strips/previews. It corrects scalp-color leakage onto body surfaces with projected body-row colors. The renderer uses an upper-body frontal decal plus animated lower-body slices to keep facial identity and clothing legible; the source front textures are retained. This is a 2.5D character rig, not a claim of complete 3D articulation.
+
+build_environment.py uses the upstream VoxelVolume/export_part API for the campus, table, planters, coins, chip, civic building and folder. Environment metadata records each strip's exact dimensions/count. They are original imagined sets and symbolic props.
+
+NVIDIA logo asset: assets/brand/nvidia.svg, resolved through HyperFrames media-use from theSVG's NVIDIA brand collection, pinned glincker/thesvg@e5957fa742c1ebf6da07ac40665bdd01d8add35f. The source mark remains unchanged. NVIDIA's own [press-logo page](https://nvidianews.nvidia.com/multimedia/corporate/nvidia-logos) was also consulted. Company marks belong to their respective owners; use here is editorial identification.

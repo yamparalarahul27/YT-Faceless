@@ -1,23 +1,27 @@
-# Jensen Huang comeback — approved narrative, first visual cut
+# Jensen Huang comeback — character-led visual revision
 
-1080×1920, 30 fps, approximately 50 seconds. English; owner’s local Chatterbox voice. Approved story: denial → return → question → fall → pressure → reversal → market high → unresolved investigation → delivery/trust stakes → signature.
+1080×1920, 30fps, 47.84-second composition. Approved English story, local cloned voice, music, effects, captions and series ending are retained.
 
-## Visual direction
+## Character and outfit chronology
 
-Original graphite and amber executive chair, green-lit server rack. Actual four-view carving using danielwh2/sprite-stacking at commit 9cdad390731c235c1fab6f743f5e1c0d6647e23d. Both props contain 56 horizontal slices. The composition draws each slice bottom to top with shared rotation, 0.75 vertical squash and layer lift. The chair is a visual metaphor for the CEO role, not a portrait or a reconstructed real event.
+A recognizable pixel-art Jensen Huang leads the story: silver hair, rectangular glasses, black trousers, and two jacket states. Earlier/flashback scenes use his signature leather look. The comeback and subsequent scenes switch to a matte navy collared jacket, based on the return-day photo linked in source/ASSET-NOTES.md. This is an illustrated character, not a claim to reconstruct his private conduct or literal movements that day.
 
-Palette: #141715 ground, #F5F1E7 copy, #FFBB59 emphasis, #8DCE49 market/server accent, #EF806C denial. Display: Archivo Black; labels/captions: Inter. At most two headline lines. Main text and props between y=190 and y=1110; captions y=1160–1290. No essential text below y=1330 or beyond x=930.
+Both states were carved from original four-view art using the supplied sprite-stacking repo at commit 9cdad390731c235c1fab6f743f5e1c0d6647e23d. Each source volume has 96 slices. The delivery rig is hybrid: lower-body slices supply depth and walking motion, while a frontal upper-body decal preserves face, glasses, collar and zipper readability. Head/body drift and duplicate face/hand artifacts are removed. This tradeoff is intentional; do not describe the character as a fully articulated 3D model.
 
-BANNED: invented market charts, fabricated documentary footage, simulated statements presented as quotes, per-slice outlines, blurred pixel art, tiny footnotes, bullets masquerading as a story, and a long subscribe screen.
+## Environments and props
 
-## Timing and sound
+Imagined campus pavilion, boardroom and server hall replace the empty plinth. They are illustrative settings, not architectural replicas of NVIDIA facilities. Pavilion, table, planter, investor coins, industry chip, civic-building symbol and investigation folder are authored with the upstream VoxelVolume API and rendered from exported slice strips. Rows of the original carved servers define the factory aisle.
 
-Narration chunk durations drive the timeline. Small deliberate gaps support each reversal. Opening voice starts immediately. Subtle original synth tension bed and low-level bundled click/whoosh effects; reduce music at the investigation turn and resolve at the signature. Owner requested music plus light effects. No stock music or third-party composition is copied.
+A sourced NVIDIA eye/wordmark is mounted as a clean decal. It is not generated or redrawn. The character and setting share ground contact, shadows, gentle camera pushes, room perspective and deterministic motion. The exit pulls away; the comeback moves forward and changes wardrobe; pressure accumulates through three distinct props; scrutiny returns to the boardroom; delivery stakes use the server hall.
 
-## End branding
+## Layout and identity
 
-Final 2–3 seconds: an extruded pixel question mark settles from separated layers, with THE WHY / BEHIND TECH. Spoken: “That’s the why behind tech.” Reusable amber/ink palette. The first frame always begins the story, never the series logo.
+Palette: charcoal #141715, off-white #F5F1E7, amber #FFBB59, NVIDIA green on company assets, cooler slate/teal rooms. Headlines remain in the upper safe band; captions near y=1170. Essential copy avoids YouTube's lower/right controls. Archivo Black headings and Inter labels/captions.
 
-## Evidence
+The final amber pixel question mark and THE WHY BEHIND TECH signature are retained. No company logo replaces the series identity.
 
-Follow the source map in ../../episodes/jensen-huang-comeback/SCRIPT.md. The 31.5% figure is the return-day closing change, not a forecast or cumulative recovery. Board rationale is labeled COMPANY STATEMENT; external pressure is labeled REUTERS REPORTING. Refresh current reporting before publication.
+BANNED: fake documentary scenes, invented market graphs, generated corporate logos, noisy facial projection, detached head/hand planes, duplicate limbs, arbitrary wardrobe changes, blurred pixel art, and long subscribe screens.
+
+## Evidence and scope
+
+Follow ../../episodes/jensen-huang-comeback/SCRIPT.md. The 31.5% figure is return-day closing change. Company rationale and external reporting stay labeled separately. Refresh reporting before publication.
