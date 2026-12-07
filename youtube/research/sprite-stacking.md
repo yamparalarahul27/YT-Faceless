@@ -28,3 +28,7 @@ After a topic or sample object is selected: create one original four-view asset,
 The repository is MIT licensed; inspect and retain its [license](https://github.com/danielwh2/sprite-stacking/blob/main/LICENSE) when copying or distributing its code. Check the provenance of separately sourced art. Credit Daniel White's implementation where appropriate. Sprite stacking itself predates this repository, as upstream acknowledges.
 
 No performance benchmark, video export, or end-to-end production compatibility has been verified locally.
+
+## Local validation — 2026-12-07
+
+The first Short now uses the actual upstream slicer at commit 9cdad390731c235c1fab6f743f5e1c0d6647e23d. Original chair/server view sheets were carved into 56-layer strips, inspected in upstream seam previews, and integrated into a deterministic canvas renderer. The chair lower geometry was repaired after carving. HyperFrames exported a 47.87-second vertical MP4 with narration, music, effects, captions and branding. See ../videos/jensen-huang-comeback/README.md. Earlier notes about untested runtime describe the initial documentation assessment, not the current state.

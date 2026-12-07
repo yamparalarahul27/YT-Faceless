@@ -6,13 +6,13 @@ Updated: 2026-12-07
 | --- | --- | --- | --- |
 | SETUP-01 | Create durable channel context and agent handoff | Done | Maintain these documents as decisions change |
 | RESEARCH-01 | Assess sprite-stacking documentation | Done | See research/sprite-stacking.md; runtime remains untested |
-| PIPELINE-01 | Test one sprite asset through a short video clip | Open | Select a sample object and composition tool |
+| PIPELINE-01 | Test sprite assets through a video clip | Done | Chair/server carving and HyperFrames export verified |
 | CHANNEL-01 | Establish channel production preferences | Open | Record channel reference, audience, language, length, voiceover |
-| EP-001 | First WHY-behind-tech episode | Open | Story revision 2 ready for review: highs/lows and reversal; existing audio is v1 |
+| EP-001 | First WHY-behind-tech episode | Open | First visual cut rendered: videos/jensen-huang-comeback/renders/jensen-huang-comeback-v1.mp4; owner review pending |
 | LEGACY-01 | Clean up old project | Deferred | Wait for owner direction |
 
 
-| VOICE-01 | Recover local Chatterbox and owner sample | Review | 50.44-second narration generated locally; owner listening review pending |
-| BRAND-01 | Recurring series ending | Review | See SERIES-BRANDING.md: The WHY Behind Tech |
+| VOICE-01 | Recover local Chatterbox and owner sample | Review | Approved revision 2 generated and corrected; integrated into 47.87-second video; owner listening review pending |
+| BRAND-01 | Recurring series ending | Review | Applied to first video: The WHY Behind Tech; owner visual review pending |
 
 Statuses: Open → In progress → Review → Done; use Blocked with a reason when needed. Record episode-specific work in its own folder and link it here.

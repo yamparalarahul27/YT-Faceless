@@ -34,6 +34,7 @@ const IGNORED_DIRS = new Set([
   "build",
   ".agents",
   ".agent",
+  ".hyperframes", // Generated video editor state and validation reports.
 ]);
 const IGNORED_FILES = new Set(["package-lock.json"]);
 

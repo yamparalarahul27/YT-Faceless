@@ -2,29 +2,24 @@
 
 Updated: 2026-12-07
 
-## Owner intent
+## Owner direction
 
-Build faceless videos explaining the WHY behind technology, using sprite-stacking for visuals. Save working context and related material in this repository so other agents can continue. Legacy project cleanup is for later.
+Faceless YouTube Shorts in English, explaining the WHY behind tech. Use the owner's own cloned voice through local Chatterbox and use danielwh2/sprite-stacking for visuals. Channel: https://www.youtube.com/channel/UCoACCH1y8abRcXLLlkTB25w. Legacy app cleanup remains deferred.
 
-## Completed
+## Current result
 
-- Cloned the existing tracker repository into the YRahulYT workspace.
-- Inspected upstream sprite-stacking README and repository metadata.
-- Added a channel brief, tracker, research note, episode template, and root agent entry point.
-- Preserved the existing app and its documentation.
+EP-001 explains Jensen Huang's comeback, using the approved highs-and-lows revision in episodes/jensen-huang-comeback/SCRIPT.md. The first visual cut is rendered at videos/jensen-huang-comeback/renders/jensen-huang-comeback-v1.mp4: 47.87s, 1080×1920, 30fps. Preview: http://localhost:3002/#project/jensen-huang-comeback. Source is in that project's README.md, SPEC.md and REVIEW.md.
 
-## Next useful work
+The video uses 56-layer chair/server props made through the supplied repo's actual carving workflow and an original stacked question-mark signature. Narration, music, light effects and captions are assembled. Owner chose subtle tension music plus light effects. Ending: THE WHY BEHIND TECH / “That’s the why behind tech.”
 
-Owner clarified EP-001: explain Jensen Huang's comeback as NVIDIA CEO and what could follow. Read episodes/jensen-huang-comeback/BRIEF.md. NVIDIA's November 23, 2026 release confirms reinstatement; Reuters reports political and stakeholder pressure. Earlier assistant wording implying uninterrupted service missed the recent interruption and was corrected. Continue with a precise source ledger and current reporting; separate official statements, reported explanations, and analysis. English Shorts and the owner’s own cloned voice are confirmed. Target 45–60 seconds is proposed. Owner confirmed Chatterbox and authorized locating/using their sample. Cached weights were recovered; no old runner was located. A Python 3.11 runner was rebuilt in ~/.venvs/yrahulyt-chatterbox-runtime. A 12-second Original-voice-sample.m4a was found in the November 7 media project; converted reference and machine config are ignored under youtube/local/. Read youtube/scripts/README.md for commands. Review SCRIPT.md for the first story and SERIES-BRANDING.md for the proposed recurring ending. Voice likeness needs owner listening review. Channel page retrieval failed; style has not been assessed.
+## Local voice setup
 
-## Current limits
+Runner rebuilt in ~/.venvs/yrahulyt-chatterbox-runtime with recovered Chatterbox weights. A 12-second Original-voice-sample.m4a from the November 7 media project is the reference. Private config, converted reference, audio chunks, local transcripts and logs remain under ~/.cache/yrahulyt-production/local, linked at youtube/local and excluded from Git. Video assets/audio and renders also remain local. See scripts/README.md and the video README for reproduction. Do not push voice samples or narration into Git.
 
-First story draft exists in episodes/jensen-huang-comeback/SCRIPT.md. Chatterbox generated a 50.44-second draft at youtube/local/audio/episode-001-draft.wav from the recovered reference. This audio stays local and is ignored by Git; owner listening review remains pending. Proposed series ending and static SVG are in SERIES-BRANDING.md and brand/. No sprite-stacking installation, visual sequence, or rendered episode exists yet. No composition tool has been selected. Upstream runtime and export integration remain untested.
+## Next action
 
-## Continuation protocol
+Owner reviews the rendered first cut for voice likeness, visual style, pacing and ending. Iterate on the specific feedback. The chair's cushion texture is the weakest visual; a simpler art pass is possible. Refresh reporting before publication. Do not present this cut as already published.
 
-Read root AGENTS.md and CLAUDE.md. Keep evidence and decisions in the episode folder, update TRACKER.md, and replace stale next steps here after each meaningful session. Record actual validation and distinguish it from planned checks.
+## Validation
 
-## Story revision
-
-Owner requested highs and lows with stronger retention. SCRIPT.md is now revision 2: apparent finality → pressure → reversal → market lift → unresolved scrutiny. SCRIPT-v1.md preserves the previous narration. Existing local audio is v1; do not present it as the revised script. Review the new narrative before regenerating audio.
+HyperFrames check passed with zero errors. Phone-size beat frames, cut strips and exported frames were inspected. Final narration transcribed in sequence without the earlier repeated question. Export has H.264/AAC and measured audio levels; the agent did not hear the audio. Read REVIEW.md for retained warnings.

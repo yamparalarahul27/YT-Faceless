@@ -1,7 +1,7 @@
 # EP-001 narration — revision 2
 
 English · YouTube Short · target approximately 50 seconds.
-Status: story rewrite for owner review; audio not regenerated. The existing 50.44-second audio belongs to SCRIPT-v1.md.
+Status: owner approved revision 2; voice generated and corrected, then used in the 47.87-second first visual cut at ../../videos/jensen-huang-comeback/. Earlier 50.44-second audio belongs to SCRIPT-v1.md.
 
 ## Narration
 

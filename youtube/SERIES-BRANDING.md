@@ -1,6 +1,6 @@
 # Proposed series ending
 
-Status: proposal for owner review. No existing channel identity has been replaced.
+Status: applied in the first rendered Short; owner visual review pending. No existing channel identity has been replaced.
 
 ## Recommended identity
 

@@ -41,5 +41,16 @@ yarn-error.log*
 next-env.d.ts
 
 # Local voice references, generated audio and machine-specific voice config
-/youtube/local/
+/youtube/local
 /youtube/scripts/__pycache__/
+
+# Local narration and video build outputs
+/youtube/videos/*/assets/audio/
+/youtube/videos/*/renders/
+/youtube/videos/*/snapshots/
+/youtube/videos/*/.hyperframes/
+/youtube/videos/*/.media/
+/youtube/videos/*/source/*-viewer.html
+/youtube/videos/*/__pycache__/
+/youtube/videos/*/.thumbnails/
+/youtube/videos/*/.waveform-cache/

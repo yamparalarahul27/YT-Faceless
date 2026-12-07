@@ -1,0 +1,61 @@
+<template>
+<style>
+#root {position:absolute;inset:0;font-family:Inter;color:#F5F1E7;}
+#story-ground {position:absolute;inset:0;background:#141715;}
+#stack-canvas {position:absolute;inset:0;width:1080px;height:1920px;}
+.shot {position:absolute;inset:0;}
+.eyebrow {position:absolute;top:290px;left:110px;width:800px;font:600 29px Inter;letter-spacing:3px;color:#C2CABB;text-align:center;}
+.headline {position:absolute;top:375px;left:105px;width:810px;font:80px/1.02 'Archivo Black';letter-spacing:-3px;text-align:center;margin:0;}
+.market {font-size:180px;color:#8DCE49;top:345px;}
+.brand {top:855px;font-size:76px;line-height:1.13;letter-spacing:-2px;}
+.brand b {color:#FFBB59;}
+</style>
+<div id="root" data-composition-id="story" data-width="1080" data-height="1920">
+<div id="story-ground" class="clip" data-start="0" data-duration="47.84" data-track-index="0"></div>
+<canvas id="stack-canvas" class="clip" data-start="0" data-duration="47.84" data-track-index="1" width="1080" height="1920" data-layout-ignore="true"></canvas>
+<section id="shot-0" class="clip shot" data-start="0.0" data-duration="3.180" data-track-index="2" data-beat="0.0">
+<p class="eyebrow">JENSEN HUANG · NVIDIA</p><h1 class="headline ">NOT COMING<br>BACK.</h1>
+</section>
+<section id="shot-1" class="clip shot" data-start="3.18" data-duration="3.020" data-track-index="2" data-beat="3.18">
+<p class="eyebrow">NOVEMBER 23, 2026</p><h1 class="headline ">SIX DAYS.<br>CEO AGAIN.</h1>
+</section>
+<section id="shot-2" class="clip shot" data-start="6.2" data-duration="1.130" data-track-index="2" data-beat="6.2">
+<p class="eyebrow">THE REVERSAL</p><h1 class="headline ">WHAT<br>CHANGED?</h1>
+</section>
+<section id="shot-3" class="clip shot" data-start="7.33" data-duration="5.160" data-track-index="2" data-beat="7.33">
+<p class="eyebrow">THE DEPARTURE</p><h1 class="headline ">THE EXIT.</h1>
+</section>
+<section id="shot-4" class="clip shot" data-start="12.49" data-duration="6.320" data-track-index="2" data-beat="12.49">
+<p class="eyebrow">REUTERS REPORTING</p><h1 class="headline ">PRESSURE<br>BUILDS.</h1>
+</section>
+<section id="shot-5" class="clip shot" data-start="18.81" data-duration="6.230" data-track-index="2" data-beat="18.81">
+<p class="eyebrow">COMPANY STATEMENT</p><h1 class="headline ">THE BOARD<br>REVERSES.</h1>
+</section>
+<section id="shot-6" class="clip shot" data-start="25.04" data-duration="4.550" data-track-index="2" data-beat="25.04">
+<p class="eyebrow">RETURN-DAY CLOSING CHANGE</p><h1 class="headline market">+31.5%</h1>
+</section>
+<section id="shot-7" class="clip shot" data-start="29.59" data-duration="3.630" data-track-index="2" data-beat="29.59">
+<p class="eyebrow">A TURN IN THE STORY</p><h1 class="headline ">A COMEBACK?<br>CLEAN SLATE?</h1>
+</section>
+<section id="shot-8" class="clip shot" data-start="33.22" data-duration="3.700" data-track-index="2" data-beat="33.22">
+<p class="eyebrow">COMPANY STATEMENT</p><h1 class="headline ">QUESTIONS<br>REMAIN.</h1>
+</section>
+<section id="shot-9" class="clip shot" data-start="36.92" data-duration="5.110" data-track-index="2" data-beat="36.92">
+<p class="eyebrow">WHAT TO WATCH · ANALYSIS</p><h1 class="headline ">THE HARDER<br>PART.</h1>
+</section>
+<section id="shot-10" class="clip shot" data-start="42.03" data-duration="3.410" data-track-index="2" data-beat="42.03">
+<p class="eyebrow">THE TAKEAWAY</p><h1 class="headline ">JOB BACK.<br>QUESTIONS STAY.</h1>
+</section>
+<section id="shot-11" class="clip shot" data-start="45.44" data-duration="2.400" data-track-index="2" data-beat="45.44">
+<p class="eyebrow">A SERIES BY RAHUL</p><h1 class="headline brand">THE <b>WHY</b><br>BEHIND TECH</h1>
+</section>
+</div>
+<script>
+window.__hf=window.__hf||{};window.__hf.buildReady=window.__hf.buildReady||{};
+window.__hf.buildReady.story=document.fonts.ready.then(()=>window.initStackScene(document.getElementById('stack-canvas'),[{"index": 0, "start": 0.0, "speech_duration": 2.8, "text": "NVIDIA said Jensen Huang wasn\u2019t coming back.", "headline": "NOT COMING<br>BACK.", "label": "JENSEN HUANG \u00b7 NVIDIA", "end": 3.18}, {"index": 1, "start": 3.18, "speech_duration": 2.52, "text": "Six days later, he was CEO again.", "headline": "SIX DAYS.<br>CEO AGAIN.", "label": "NOVEMBER 23, 2026", "end": 6.2}, {"index": 2, "start": 6.2, "speech_duration": 0.91, "text": "What changed?", "headline": "WHAT<br>CHANGED?", "label": "THE REVERSAL", "end": 7.33}, {"index": 3, "start": 7.33, "speech_duration": 4.88, "text": "Huang had resigned amid a personal-conduct controversy. The board ruled out rehiring him.", "headline": "THE EXIT.", "label": "THE DEPARTURE", "end": 12.49}, {"index": 4, "start": 12.49, "speech_duration": 6.0, "text": "Then pressure built. Reuters reported support from investors and industry leaders\u2014and intervention from President Trump.", "headline": "PRESSURE<br>BUILDS.", "label": "REUTERS REPORTING", "end": 18.81}, {"index": 5, "start": 18.81, "speech_duration": 5.88, "text": "The board reversed course, citing renewed confidence in Huang and U.S. government input on national-security risk.", "headline": "THE BOARD<br>REVERSES.", "label": "COMPANY STATEMENT", "end": 25.04}, {"index": 6, "start": 25.04, "speech_duration": 4.2, "text": "On the day of his return, NVIDIA\u2019s shares jumped thirty-one and a half percent.", "headline": "+31.5%", "label": "RETURN-DAY CLOSING CHANGE", "end": 29.59}, {"index": 7, "start": 29.59, "speech_duration": 3.28, "text": "A comeback? Yes. A clean slate? No.", "headline": "A COMEBACK?<br>CLEAN SLATE?", "label": "A TURN IN THE STORY", "end": 33.22}, {"index": 8, "start": 33.22, "speech_duration": 3.4, "text": "The company said its independent investigation would continue.", "headline": "QUESTIONS<br>REMAIN.", "label": "COMPANY STATEMENT", "end": 36.92}, {"index": 9, "start": 36.92, "speech_duration": 4.76, "text": "Now comes the harder part: delivering NVIDIA\u2019s promises while rebuilding trust.", "headline": "THE HARDER<br>PART.", "label": "WHAT TO WATCH \u00b7 ANALYSIS", "end": 42.03}, {"index": 10, "start": 42.03, "speech_duration": 2.96, "text": "He got his job back. The questions didn\u2019t go away.", "headline": "JOB BACK.<br>QUESTIONS STAY.", "label": "THE TAKEAWAY", "end": 45.44}, {"index": 11, "start": 45.44, "speech_duration": 1.6, "text": "That\u2019s the why behind tech.", "headline": "THE <b>WHY</b><br>BEHIND TECH", "label": "A SERIES BY RAHUL", "end": 47.84}],47.84)).then(renderAt=>{
+ const state={t:0};const tl=gsap.timeline({paused:true});
+ tl.to(state,{t:47.84,duration:47.84,ease:'none',onUpdate:()=>renderAt(state.t)},0);
+ window.__timelines.story=tl;
+});
+</script>
+</template>

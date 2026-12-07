@@ -13,6 +13,10 @@ const eslintConfig = defineConfig([
     // External agent skill packs — vendored docs, not project source.
     ".agent/**",
     ".agents/**",
+    // Generated video state, local model cache, and vendored animation runtime.
+    "**/.hyperframes/**",
+    "youtube/local/**",
+    "youtube/videos/*/assets/gsap.min.js",
   ]),
   {
     rules: {

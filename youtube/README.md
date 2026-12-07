@@ -41,4 +41,6 @@ Use `episodes/<slug>/` for brief, research, script, storyboard, and render instr
 
 ## Details still to decide
 
-Audience, visual references, final runtime, and final composition/rendering tool remain open. First topic: why Jensen Huang returned as NVIDIA CEO and what to expect next; see episodes/jensen-huang-comeback/BRIEF.md. Channel contents could not be retrieved during initial research.
+Audience, visual references, final runtime, and final production refinements remain open. HyperFrames is used for the first video. First topic: why Jensen Huang returned as NVIDIA CEO and what to expect next; see episodes/jensen-huang-comeback/BRIEF.md. Channel contents could not be retrieved during initial research.
+
+First rendered Short: [project and reproduction notes](videos/jensen-huang-comeback/README.md).
