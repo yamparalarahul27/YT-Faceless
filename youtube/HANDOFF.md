@@ -8,7 +8,7 @@ Faceless YouTube Shorts in English, explaining the WHY behind tech. Use the owne
 
 ## Current result
 
-EP-001 explains Jensen Huang's comeback, using the approved highs-and-lows revision in episodes/jensen-huang-comeback/SCRIPT.md. The portrait-first Michael-narrator cut is rendered at videos/jensen-huang-comeback/renders/jensen-huang-comeback-v6.mp4: approximately 44s, 1080×1920, 30fps. Preview: http://localhost:3002/#project/jensen-huang-comeback. Source is in that project's README.md, SPEC.md and REVIEW.md.
+EP-001 explains Jensen Huang's comeback, using the approved highs-and-lows revision in episodes/jensen-huang-comeback/SCRIPT.md. The portrait-first Michael-narrator cut is rendered at videos/jensen-huang-comeback/renders/jensen-huang-comeback-v7.mp4: approximately 44s, 1080×1920, 30fps. Preview: http://localhost:3002/#project/jensen-huang-comeback. Source is in that project's README.md, SPEC.md and REVIEW.md.
 
 The current revision adds a Jensen caricature with leather and navy return-jacket states, a sourced NVIDIA logo, and imagined campus/boardroom/server-hall sets. It uses a hybrid character rig (lower-body layers plus an identity/wardrobe decal) and actual upstream VoxelVolume-generated environment strips, alongside carved servers and the original signature. Narration, music, light effects and captions are assembled. Owner chose subtle tension music plus light effects. Ending: THE WHY BEHIND TECH / “That’s the why behind tech.”
 
@@ -41,3 +41,7 @@ V6 is current: foreground table correctly occludes seated actor, profile departu
 ## Articulated volume test
 
 User requested a short turn/walk/sit/stand proof before rebuilding the episode. New project videos/huang-volume-test uses upstream VoxelVolume/export_part/rig manifest and a shared world-space renderer with actual rigid volume joints.12s silent portrait export: renders/huang-articulated-test-v1.mp4. Preview http://localhost:3003/#project/huang-volume-test. This is awaiting the owner's motion/contact review; do not claim the finished reference quality has been reached. The episode v6 remains separate. Read test README/SPEC/REVIEW for exact geometry and limitations.
+
+## V7 combination
+
+Current episode integrates the full-volume rig with more detailed identity-informed face/hair and rounded jacket/limbs. Source: build_volume_assets.py, assets/volume-data.js, assets/volume-renderer.js. Do not re-enable the earlier flat actor implementation. Art direction preserves old environments/pressure visuals, Michael voice and original end branding. Review the v7 export for character likeness and story motion; the separate12s test remains unchanged.

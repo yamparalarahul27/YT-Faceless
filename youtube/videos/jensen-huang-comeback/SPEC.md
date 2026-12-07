@@ -43,3 +43,7 @@ Supersedes static v4 blocking. Identity artwork is articulated into head/torso, 
 ## V6 direction, depth and pace
 
 Profile/back textures extracted from the original four-view assets with prepare_direction_views.py. Departure uses a frontal anticipation, opaque directional-pose change, then right-facing profile gait; no crossfade ghosting. Foreground table is drawn after actor/chair, at baseline1290 with vertical projection0.55 to reveal seated torso while occluding lap. Folder lies on tabletop. Boardroom holds this depth order through the final stand. Narration receives pitch-preserving atempo1.08, all gaps and word timings scale by1/1.08; build duration43.661s. Michael voice and factual wording retained.
+
+## V7 integrated character
+
+Supersedes all cutout-rig stages. Fully occupied volume head/torso/limb parts, rendered as external voxel surfaces with rigid transforms. Head52×44×54voxels mapped into26×22×27world units with modest1.10× head-width styling. Identity skin/hair colors are projected onto voxels; glasses/nose/mouth occupy geometry. Capsule limbs and tapered torso replace rectangular blocks. Hero camera azimuth−0.12,scale9; board camera−0.28,scale8.1; shared directional lighting with0.57ambient. Table width compressed0.85 in world geometry to preserve portrait clearance. Tabletop47,palm bottom47,cushion27,pelvis bottom27. Original scene gradients reduced to0.28opacity below actor to preserve leg detail. Original44s Michael/audio/captions/branding retained.

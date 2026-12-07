@@ -1,6 +1,6 @@
 # EP-001 — Jensen Huang comeback
 
-Current portrait/narrator revision (v3): **43.67 seconds**, **1080×1920**, **30 fps**, H.264 video with AAC stereo audio. Local output: `renders/jensen-huang-comeback-v6.mp4`. The v1 and v2 clone-based renders are preserved.
+Current portrait/narrator revision (v3): **43.67 seconds**, **1080×1920**, **30 fps**, H.264 video with AAC stereo audio. Local output: `renders/jensen-huang-comeback-v7.mp4`. The v1 and v2 clone-based renders are preserved.
 
 Contains the owner-selected Michael narration of the approved reversal story, an original quiet synth tension bed, light bundled click/whoosh effects, captions, actual sprite-stacked props, and the recurring question-mark signature.
 
@@ -12,7 +12,7 @@ From this folder:
 npx hyperframes preview --background
 npx hyperframes preview --status
 npx hyperframes check --json
-npx hyperframes render --quality high --fps 30 --output renders/jensen-huang-comeback-v6.mp4
+npx hyperframes render --quality high --fps 30 --output renders/jensen-huang-comeback-v7.mp4
 ```
 
 The local preview uses port 3002 on this machine. Source files are editable in HyperFrames. The audio and render are deliberately excluded from Git; they remain on the owner's MacBook.
@@ -73,3 +73,9 @@ Owner selected Michael after hearing local opening samples. generate_narrator.py
 The frame is now composed for Instagram Reels and YouTube Shorts using the full 9:16 area: larger foreground character, full-height architecture, overlay titles and captions around y=1450. Pressure reveals are arranged vertically. User explicitly requested this layout rather than large reserved UI/description areas; safe-zone annotations record that deliberate choice. Actual text clipping and contrast checks still run.
 
 Narrator word times drive pressure, government-input and clean-slate cues. Local audio and previous MP4 versions remain excluded from Git.
+
+## V7 integrated articulated cut
+
+Build volume geometry with `python build_volume_assets.py` before building the video. It imports the upstream VoxelVolume/export_part API, exports strips and normal maps into assets/volume/stacks, and greedily meshes the same occupied voxels into assets/volume-data.js for arbitrary rigid joint rotation. Head is double-density and scaled to character world units in the mesh output; raw head slice export is higher resolution. The active renderer is assets/volume-renderer.js, called by stack-renderer.js for actor/furniture shots.
+
+Original identity artwork informs the head surface colors; no flat face decal is composited onto the character. A rounder skull at double density, sculpted nose/glasses/mouth, swept silver-hair colors, rounded limbs and tapered jacket combine the early character direction with continuous 3D motion. Head leads pelvis yaw, walking uses stance/swing foot targets, and table/chair/hand/pelvis contacts share world coordinates. Intro/flashback jacket uses black coloration; return uses navy. Existing pressure props, environments, narrator, score, lower captions and branding remain. V6 and the motion test are preserved.

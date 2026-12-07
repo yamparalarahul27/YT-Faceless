@@ -172,7 +172,7 @@ sfx='\n'.join(f'<audio id="sfx-{i}" class="clip" src="assets/sfx/{kind}.mp3" dat
     (chapters[11]['start']+.35,'click',.4,.15)]))
 (P/'index.html').write_text(f'''<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080,height=1920">
 <title>Why NVIDIA brought Jensen Huang back — The WHY Behind Tech</title>
-<script src="assets/gsap.min.js"></script><script src="assets/environment-meta.js"></script><script src="assets/stack-renderer.js"></script>
+<script src="assets/gsap.min.js"></script><script src="assets/environment-meta.js"></script><script src="assets/volume-data.js"></script><script src="assets/volume-renderer.js"></script><script src="assets/stack-renderer.js"></script>
 <style>*{{box-sizing:border-box}}html,body{{margin:0;width:1080px;height:1920px;overflow:hidden;background:#141715}}#root{{position:relative;width:1080px;height:1920px}}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{DURATION}" data-width="1080" data-height="1920" data-fps="30">
 <div id="story" class="clip" data-composition-id="story" data-composition-src="compositions/story.html" data-start="0" data-duration="{DURATION}" data-width="1080" data-height="1920" data-track-index="0" data-track-kind="graphics"></div>

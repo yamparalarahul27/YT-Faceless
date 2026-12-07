@@ -2,6 +2,7 @@
    Four-view carving and VoxelVolume generation use danielwh2/sprite-stacking. */
 window.initStackScene = async function(canvas, chapters, duration) {
   const ctx=canvas.getContext('2d');
+  const volumeScene=window.createVolumeScene(canvas);
   const manifest={
     server:{count:56,file:'server.png'}, chair:{count:56,file:'chair.png'},
     question:{count:12,file:'question.png'},
@@ -77,7 +78,7 @@ window.initStackScene = async function(canvas, chapters, duration) {
   function shadow(x,y,w=150) {
     ctx.fillStyle='rgba(3,9,12,.45)';ctx.beginPath();ctx.ellipse(x,y,w,24,0,0,Math.PI*2);ctx.fill();
   }
-  function ground(kind,pan=0) {
+  function ground(kind) {
     const horizon=kind==='campus'?825:735;
     const sky=ctx.createLinearGradient(0,0,0,horizon);
     sky.addColorStop(0,'#0B1C24');sky.addColorStop(1,'#28494D');
@@ -85,14 +86,10 @@ window.initStackScene = async function(canvas, chapters, duration) {
     const glow=ctx.createLinearGradient(0,580,0,1920);
     glow.addColorStop(0,'#142329');glow.addColorStop(1,kind==='campus'?'#253A3A':'#10222B');
     ctx.fillStyle=glow;ctx.fillRect(0,horizon,1080,1920-horizon);
-    const vanish=510+pan;
-    for(let x=-1800;x<2600;x+=280)line(vanish+(x-vanish)*.08,horizon,x,1920,'#324949',1);
-    [850,940,1060,1220,1450,1770].forEach(y=>{
-      if(y>horizon)line(0,y,1080,y,kind==='campus'?'#3C5150':'#2B4247',1);
-    });
+
   }
   function campus(u,bright=true,pan=0) {
-    ground('campus',pan);
+    ground('campus');
     // Tall peripheral architecture makes the set portrait-native, beyond the pavilion.
     [[-80,120,210,870],[930,70,230,940]].forEach(([x,y,w,h])=>{
       ctx.fillStyle='#173038';ctx.fillRect(x,y,w,h);
@@ -140,54 +137,9 @@ window.initStackScene = async function(canvas, chapters, duration) {
       // Status light pulse is deterministic, subtle and tied to the room.
       ctx.fillStyle=`rgba(118,185,0,${.05+.025*Math.sin(u*1.6)})`;ctx.fillRect(0,680,1080,550);
     } else {
-      stack('chair',210,930,2.3,-.7);stack('chair',810,930,2.3,.7);
+
       // Table is drawn after the actor so the seated body is correctly occluded.
     }
-  }
-  // Jointed identity-texture rig over the sprite-stacked environment.
-  function actor(outfit,x,floor,scale,u,pose={}) {
-    const image=faces[outfit],k=scale*96/image.height;
-    const sit=pose.sit||0,walk=pose.walk||0,phase=pose.phase||0;
-    const stride=Math.sin(phase)*walk;
-    const hipY=floor-35*k+sit*13*k-Math.max(0,Math.sin(phase*2))*walk*k;
-    shadow(x,floor+6,scale*17);
-    ctx.save();ctx.translate(x,hipY);ctx.scale(k,k);ctx.imageSmoothingEnabled=false;
-    function part(sx,sy,w,h,px,py,angle=0,pivotX=0,pivotY=0) {
-      ctx.save();ctx.translate(px,py);ctx.rotate(angle);
-      ctx.drawImage(image,sx,sy,w,h,-pivotX,-pivotY,w,h);ctx.restore();
-    }
-    [-1,1].forEach(side=>{
-      const swing=Math.sin(phase+(side<0?0:Math.PI))*walk,hipX=side*8;
-      const footX=hipX+swing*9+sit*side*4,footY=(floor-hipY)/k-Math.max(0,swing)*7;
-      const kneeX=hipX+sit*side*4+swing*3,kneeY=16-sit*8,sx=side<0?15:32;
-      const limb=(sy,h,ax,ay,bx,by)=>{
-        const length=Math.hypot(bx-ax,by-ay);
-        ctx.save();ctx.translate(ax,ay);ctx.rotate(-Math.atan2(bx-ax,by-ay));
-        ctx.drawImage(image,sx,sy,17,h,-8,0,17,length+1);ctx.restore();
-      };
-      limb(93,17,hipX,0,kneeX,kneeY);limb(110,19,kneeX,kneeY,footX,footY);
-    });
-    ctx.save();ctx.rotate((pose.lean||0)+stride*.018);
-    part(0,51,15,43,-17,-41,-stride*.16-sit*.28,10,2);
-    part(49,51,15,43,17,-41,stride*.16+sit*.12-(pose.gesture||0),4,2);
-    part(14,46,36,48,-18,-46);
-    part(0,0,64,49,-32,-93+(pose.nod||0));
-    ctx.restore();ctx.restore();
-  }
-  function profileActor(outfit,x,floor,scale,phase,amount=1) {
-    const image=directions[outfit],k=scale*96/image.height;
-    const stride=Math.sin(phase),bob=Math.abs(Math.sin(phase))*1.2;
-    shadow(x,floor+6,scale*17);
-    ctx.save();ctx.globalAlpha=amount;ctx.translate(x,floor);ctx.scale(-k,k);
-    ctx.imageSmoothingEnabled=false;
-    // Matching side-view artwork: face, torso and feet all point along the exit path.
-    // Two offset legs articulate from the same hip, under the jacket overlap.
-    [-1,1].forEach(side=>{
-      ctx.save();ctx.translate(side*2,-35-bob);ctx.rotate(stride*side*.26);
-      ctx.drawImage(image,19,92,18,36,-9,0,18,36);ctx.restore();
-    });
-    ctx.drawImage(image,0,0,image.width,94,-image.width/2,-128-bob,image.width,94);
-    ctx.restore();
   }
   function renderAt(time) {
     const t=Math.max(0,Math.min(time,duration));
@@ -218,46 +170,10 @@ window.initStackScene = async function(canvas, chapters, duration) {
           }
         });
       } else {
-        // Actor actions use one floor baseline and matching scale at their settled marks.
-        let x=540,size=9.0,floor=1345,pose={};
-        if(i===0)pose={lean:-.025*ease(u/.5),nod:Math.sin(Math.min(u,1)*Math.PI)*1.2};
-        if(i===1){
-          const arrival=ease(u/1.65);
-          x=mix(760,540,arrival);size=mix(7.7,9,arrival);floor=mix(1220,1345,arrival);
-          pose={walk:1-ease((u-.95)/.5),phase:u*9};
-        }
-        if(i===3){
-          const leaving=clamp((u-1.4)/2.9);
-          x=mix(540,1330,leaving);pose={walk:leaving>0&&leaving<1?1:0,phase:(u-1.4)*10,lean:.02};
-        }
-        if([5,7,8].includes(i)){
-          const sitting=i===5?ease((u-.35)/1.1):1;
-          stack('chair',540,1335,6.5,0);pose={sit:sitting,lean:.045*Math.sin(sitting*Math.PI)};
-        }
-        if(i===9){
-          const standing=ease(u/1.1);stack('chair',540,1335,6.5,0);
-          pose={sit:1-standing,lean:.08*Math.sin(standing*Math.PI),gesture:.35*ease((u-1.3)/.5)};
-        }
-        if(i===2)pose={gesture:.3*ease(u/.5),lean:-.02};
-        if(i===10)pose={lean:-.025*ease(u/.7),nod:ease(u/.7)};
-        const turn=i===3?ease((u-1.0)/.4):0;
-        if(turn<.5){
-          ctx.save();ctx.translate(x,0);ctx.scale(1-turn*.35,1);ctx.translate(-x,0);
-          actor([0,3].includes(i)?'leather':'return',x,floor,size,u,pose);ctx.restore();
-        }else profileActor('leather',x,floor,size,(u-1.4)*10,1);
-        if([2,5,7,8,9].includes(i)){
-          // Foreground tabletop covers the lap, hips and chair seat, as it would on set.
-          shadow(540,1370,350);
-          ctx.save();ctx.translate(0,1290);ctx.scale(1,.55);ctx.translate(0,-1290);
-          stack('table',540,1290,7.8,0);ctx.restore();
-          if([2,5,8].includes(i))stack('folder',320,1210,2.4,0);
-        }
-        if(i===10){
-          ctx.fillStyle='#FFBB59';ctx.font='700 120px Archivo Black';ctx.textAlign='center';
-          ctx.fillText('?',870,820);
-        }
+        volumeScene(i,u,t);
       }
     }
+
     ctx.restore();
     // Ground illumination continues below the platform's UI, where no essential copy lives.
     if(i!==11){
@@ -265,7 +181,7 @@ window.initStackScene = async function(canvas, chapters, duration) {
       upper.addColorStop(0,'rgba(5,15,21,.6)');upper.addColorStop(1,'rgba(5,15,21,0)');
       ctx.fillStyle=upper;ctx.fillRect(0,0,1080,390);
       const shade=ctx.createLinearGradient(0,1140,0,1430);
-      shade.addColorStop(0,'rgba(12,23,28,0)');shade.addColorStop(1,'rgba(12,23,28,.85)');
+      shade.addColorStop(0,'rgba(12,23,28,0)');shade.addColorStop(1,'rgba(12,23,28,.28)');
       ctx.fillStyle=shade;ctx.fillRect(0,1140,1080,780);
     }
     if(i!==11)ctx.drawImage(logo,465,i===6?355:325,150,110);

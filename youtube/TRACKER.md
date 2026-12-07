@@ -8,7 +8,7 @@ Updated: 2026-12-07
 | RESEARCH-01 | Assess sprite-stacking documentation | Done | See research/sprite-stacking.md; runtime remains untested |
 | PIPELINE-01 | Test sprite assets through a video clip | Done | Chair/server carving and HyperFrames export verified |
 | CHANNEL-01 | Establish channel production preferences | Open | Record channel reference, audience, language, length, voiceover |
-| EP-001 | First WHY-behind-tech episode | Open | Portrait-first v3 with selected Michael narrator; renders/jensen-huang-comeback-v6.mp4 |
+| EP-001 | First WHY-behind-tech episode | Open | Portrait-first v3 with selected Michael narrator; renders/jensen-huang-comeback-v7.mp4 |
 | LEGACY-01 | Clean up old project | Deferred | Wait for owner direction |
 
 

@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "bounds": {
+    "w": 112,
+    "l": 100,
+    "h": 100
+  },
+  "center": [
+    55.5,
+    49.5,
+    0.0
+  ],
+  "parts": [
+    {
+      "name": "head",
+      "w": 44,
+      "l": 39,
+      "h": 52,
+      "offset": [
+        -9.0,
+        -7.0,
+        1.0
+      ],
+      "pivot": [
+        13.0,
+        12.5,
+        1.0
+      ],
+      "axis": null,
+      "slices": "head_slices.png",
+      "voxels": 43540,
+      "normals": "head_normals.png"
+    },
+    {
+      "name": "torso",
+      "w": 27,
+      "l": 16,
+      "h": 31,
+      "offset": [
+        -13.0,
+        -7.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        1.0,
+        0.0
+      ],
+      "axis": null,
+      "slices": "torso_slices.png",
+      "voxels": 9843,
+      "normals": "torso_normals.png"
+    },
+    {
+      "name": "pelvis",
+      "w": 23,
+      "l": 15,
+      "h": 10,
+      "offset": [
+        -11.0,
+        -7.0,
+        -4.0
+      ],
+      "pivot": [
+        0.5,
+        0.5,
+        -4.0
+      ],
+      "axis": null,
+      "slices": "pelvis_slices.png",
+      "voxels": 3250,
+      "normals": "pelvis_normals.png"
+    },
+    {
+      "name": "upperArm",
+      "w": 9,
+      "l": 8,
+      "h": 15,
+      "offset": [
+        -4.5,
+        -4.0,
+        -15.0
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -15.0
+      ],
+      "axis": null,
+      "slices": "upperArm_slices.png",
+      "voxels": 781,
+      "normals": "upperArm_normals.png"
+    },
+    {
+      "name": "forearm",
+      "w": 8,
+      "l": 8,
+      "h": 14,
+      "offset": [
+        -4.0,
+        -4.0,
+        -14.0
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -14.0
+      ],
+      "axis": null,
+      "slices": "forearm_slices.png",
+      "voxels": 552,
+      "normals": "forearm_normals.png"
+    },
+    {
+      "name": "thigh",
+      "w": 9,
+      "l": 8,
+      "h": 23,
+      "offset": [
+        -5.0,
+        -4.0,
+        -23.0
+      ],
+      "pivot": [
+        -0.5,
+        0.0,
+        -23.0
+      ],
+      "axis": null,
+      "slices": "thigh_slices.png",
+      "voxels": 1254,
+      "normals": "thigh_normals.png"
+    },
+    {
+      "name": "shin",
+      "w": 9,
+      "l": 8,
+      "h": 23,
+      "offset": [
+        -4.5,
+        -4.0,
+        -23.0
+      ],
+      "pivot": [
+        0.0,
+        0.0,
+        -23.0
+      ],
+      "axis": null,
+      "slices": "shin_slices.png",
+      "voxels": 1253,
+      "normals": "shin_normals.png"
+    },
+    {
+      "name": "hand",
+      "w": 9,
+      "l": 13,
+      "h": 5,
+      "offset": [
+        -4.0,
+        -5.0,
+        -3.0
+      ],
+      "pivot": [
+        0.5,
+        1.5,
+        -3.0
+      ],
+      "axis": null,
+      "slices": "hand_slices.png",
+      "voxels": 221,
+      "normals": "hand_normals.png"
+    },
+    {
+      "name": "shoe",
+      "w": 11,
+      "l": 19,
+      "h": 6,
+      "offset": [
+        -5.0,
+        -5.0,
+        0.0
+      ],
+      "pivot": [
+        0.5,
+        4.5,
+        0.0
+      ],
+      "axis": null,
+      "slices": "shoe_slices.png",
+      "voxels": 1134,
+      "normals": "shoe_normals.png"
+    },
+    {
+      "name": "joint",
+      "w": 7,
+      "l": 7,
+      "h": 7,
+      "offset": [
+        -3.0,
+        -3.0,
+        -3.0
+      ],
+      "pivot": [
+        0.5,
+        0.5,
+        -3.0
+      ],
+      "axis": null,
+      "slices": "joint_slices.png",
+      "voxels": 147,
+      "normals": "joint_normals.png"
+    },
+    {
+      "name": "chair",
+      "w": 38,
+      "l": 35,
+      "h": 61,
+      "offset": [
+        -19.0,
+        -16.0,
+        0.0
+      ],
+      "pivot": [
+        0.0,
+        1.5,
+        0.0
+      ],
+      "axis": null,
+      "slices": "chair_slices.png",
+      "voxels": 18602,
+      "normals": "chair_normals.png"
+    },
+    {
+      "name": "table",
+      "w": 112,
+      "l": 48,
+      "h": 47,
+      "offset": [
+        -56.0,
+        23.0,
+        0.0
+      ],
+      "pivot": [
+        0.0,
+        47.0,
+        0.0
+      ],
+      "axis": null,
+      "slices": "table_slices.png",
+      "voxels": 39920,
+      "normals": "table_normals.png"
+    }
+  ]
+}
