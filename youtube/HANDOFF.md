@@ -8,7 +8,7 @@ Faceless YouTube Shorts in English, explaining the WHY behind tech. Use the owne
 
 ## Current result
 
-EP-001 explains Jensen Huang's comeback, using the approved highs-and-lows revision in episodes/jensen-huang-comeback/SCRIPT.md. The portrait-first Michael-narrator cut is rendered at videos/jensen-huang-comeback/renders/jensen-huang-comeback-v4.mp4: approximately 47s, 1080×1920, 30fps. Preview: http://localhost:3002/#project/jensen-huang-comeback. Source is in that project's README.md, SPEC.md and REVIEW.md.
+EP-001 explains Jensen Huang's comeback, using the approved highs-and-lows revision in episodes/jensen-huang-comeback/SCRIPT.md. The portrait-first Michael-narrator cut is rendered at videos/jensen-huang-comeback/renders/jensen-huang-comeback-v5.mp4: approximately 47s, 1080×1920, 30fps. Preview: http://localhost:3002/#project/jensen-huang-comeback. Source is in that project's README.md, SPEC.md and REVIEW.md.
 
 The current revision adds a Jensen caricature with leather and navy return-jacket states, a sourced NVIDIA logo, and imagined campus/boardroom/server-hall sets. It uses a hybrid character rig (lower-body layers plus an identity/wardrobe decal) and actual upstream VoxelVolume-generated environment strips, alongside carved servers and the original signature. Narration, music, light effects and captions are assembled. Owner chose subtle tension music plus light effects. Ending: THE WHY BEHIND TECH / “That’s the why behind tech.”
 
@@ -33,3 +33,5 @@ Owner says the voice/vibe still needs a stronger hook and authorizes replacing t
 Owner listened to Michael/Sky opening tests and selected “Michael — direct documentary delivery.” Current narration is local Kokoro am_michael at speed 1.10, replacing the clone for v3. User explicitly wants full 9:16 frame use for Instagram and YouTube, with captions lower rather than reserving large areas for hypothetical descriptions/UI. Titles begin near y=162; captions near y=1450. Environment fills the frame, character is larger, and pressure props reveal vertically on narrator word cues. Build picks local/audio/narrator-v3/metadata.json when it exists. Current script is SCRIPT.md; older clone wording is preserved as SCRIPT-v2.md.
 
 V4 supersedes v3 blocking after owner feedback: actor stays centered at one scale, no repeated entrances/exits or closing doors. Fixed centered unobscured NVIDIA logo, aligned pressure rows, dimmed backgrounds. See SPEC.md V4 correction.
+
+V5 supersedes the static actor in v4: articulated shoulder/hip/knee movement, approach-and-stop, single flashback departure, sit on board reversal, stand for final challenge. Rig is a frontal texture cutout in the same canvas; sets/chair are sprite stacks. SPEC.md records timing. User wants physical acting on meaningful story actions, with proper contact and spacing.

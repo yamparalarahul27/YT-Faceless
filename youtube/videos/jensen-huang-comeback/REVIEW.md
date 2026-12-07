@@ -27,3 +27,9 @@ Final export: 47.066667 seconds, 1080×1920 H.264/AAC, 30 fps, 14.6 MB. Exported
 Owner rejected repetitive entrances/exits, doors and obscured logo. Removed that blocking. Fixed actor position/scale and centered logo with dedicated clearance. Board props stay in a side column; pressure icons and labels use consistent rows. Seven staging samples inspected, including opening, return, flashback, pressure, government, investigation and factory. This supersedes v3 camera motion described above.
 
 V4 validation: HyperFrames full check passed with zero errors; repository lint/line checks passed. Export verified as 47.066667s, 1080×1920 H.264/AAC, 5.16 MB. Market frame inspected from the exported MP4: headline, fixed logo, face and lower captions have separate bounds. Audio unchanged from v3.
+
+## V5 acting review
+
+Owner requested physical actions rather than a static frontal actor. Added jointed head/torso/shoulder/hip/knee/foot texture rig, replacing the previous disjoint lower-body voxel rendering. Character remains a hybrid cutout over upstream sprite-stacked sets, not a fully articulated 3D human. Return has an approach and stop; flashback has one departure; board reversal has a sit; final challenge has a stand and arm gesture. Inspected9 acting samples then4 chair-contact/rise samples; corrected the overly wide seated knees. Full HyperFrames check passes with zero errors. Audio remains v3 mix.
+
+V5 export verified: 47.066667s, 1080×1920 H.264/AAC,6.21 MB. Exported20.8s chair-contact frame inspected. Repository checks pass. Frontal cutout rig has limited turning; a profile/back pose set is still needed for fully dimensional acting.

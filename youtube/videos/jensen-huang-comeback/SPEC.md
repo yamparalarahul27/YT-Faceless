@@ -35,3 +35,7 @@ Narrator: Kokoro-82M am_michael, speed 1.10, explicitly selected by the owner. T
 ## V4 blocking correction
 
 Supersedes v3 staging: fixed centered actor at x540, baseline1345, scale9. No walking entrances/exits, door-closing animation, lateral camera drift or rack oscillation. One centered logo at x465/y325 (y355 for the market headline); no background logo decals. Consistent character scale across matching cuts, jacket switches on the cut. Pressure props use aligned icon/label rows at y730/985/1240. Background dressing is dimmed to preserve foreground silhouette. Captions remain y1450.
+
+## V5 character acting
+
+Supersedes static v4 blocking. Identity artwork is articulated into head/torso, independent shoulders, hips, knees and feet inside the same canvas renderer. Environments and chair remain upstream sprite stacks. Opening: small skeptical head/torso take. Return at3.405s: diagonal approach for1.65s, arm/leg gait settles at center. Flashback departure starts9.025s, walks off right over3.1s. Board reversal20s: lower onto chair over1.1s, knees bend, feet share floor baseline1345. Investigation: seated hold. Challenge37.085s: lean forward and rise over1.1s, then a restrained arm gesture. No gratuitous jump for stock price. No door animation. Logo and caption bounds retained.
