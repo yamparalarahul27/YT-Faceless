@@ -16,3 +16,5 @@ Updated: 2026-12-07
 | BRAND-01 | Recurring series ending | Review | Applied to first video: The WHY Behind Tech; owner visual review pending |
 
 Statuses: Open → In progress → Review → Done; use Blocked with a reason when needed. Record episode-specific work in its own folder and link it here.
+
+| RIG-01 | Articulated Huang volume proof | Review | 12s turn/walk/sit/stand test in videos/huang-volume-test; shared table/chair contacts, continuous3D yaw; awaiting owner review |

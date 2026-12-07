@@ -37,3 +37,7 @@ V4 supersedes v3 blocking after owner feedback: actor stays centered at one scal
 V5 supersedes the static actor in v4: articulated shoulder/hip/knee movement, approach-and-stop, single flashback departure, sit on board reversal, stand for final challenge. Rig is a frontal texture cutout in the same canvas; sets/chair are sprite stacks. SPEC.md records timing. User wants physical acting on meaningful story actions, with proper contact and spacing.
 
 V6 is current: foreground table correctly occludes seated actor, profile departure turns face/body toward motion, no translucent turn blend, tightened43.7s pacing via pitch-preserving1.08 tempo. build_video.py scales caption recognition offsets and gaps; original narration chunks stay private and unchanged. Direction extraction script is tracked.
+
+## Articulated volume test
+
+User requested a short turn/walk/sit/stand proof before rebuilding the episode. New project videos/huang-volume-test uses upstream VoxelVolume/export_part/rig manifest and a shared world-space renderer with actual rigid volume joints.12s silent portrait export: renders/huang-articulated-test-v1.mp4. Preview http://localhost:3003/#project/huang-volume-test. This is awaiting the owner's motion/contact review; do not claim the finished reference quality has been reached. The episode v6 remains separate. Read test README/SPEC/REVIEW for exact geometry and limitations.
