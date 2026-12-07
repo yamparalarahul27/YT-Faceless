@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <title>The WHY Behind Tech — proposed Shorts end card</title>
+  <rect width="1080" height="1920" fill="#141715"/>
+  <g fill="#FFBB59" transform="translate(420 590)">
+    <path d="M0 0h180v60H0zM-60 60H0v60h-60zM180 60h60v120h-60zM120 180h60v60h-60zM60 240h60v60H60zM60 360h60v60H60z"/>
+  </g>
+  <g fill="#F5F1E7" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="540" y="1140" font-size="56" letter-spacing="12">THE</text>
+    <text x="540" y="1292" font-size="168" font-weight="800" letter-spacing="-6">WHY</text>
+    <text x="540" y="1382" font-size="48" font-weight="700" letter-spacing="8">BEHIND TECH</text>
+  </g>
+</svg>

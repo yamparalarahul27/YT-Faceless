@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local voice references, generated audio and machine-specific voice config
+/youtube/local/
+/youtube/scripts/__pycache__/
