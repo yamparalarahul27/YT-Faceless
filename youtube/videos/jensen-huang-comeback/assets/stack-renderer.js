@@ -100,7 +100,7 @@ window.initStackScene = async function(canvas, chapters, duration) {
     ctx.save();ctx.translate(pan,0);
     shadow(510,1025,450);stack('campus',510,1000,5.4,-.06);
     // Official mark mounted as a decal, kept separate from voxel sampling.
-    ctx.drawImage(logo,315,700,180,132);
+
     if(bright) {
       line(110,929,917,929,'#77B43B',4);
       for(let i=0;i<4;i++){
@@ -123,11 +123,11 @@ window.initStackScene = async function(canvas, chapters, duration) {
     }
     ctx.fillStyle='#1D383E';ctx.fillRect(150,680,730,290);
     ctx.fillStyle='#0D2025';ctx.fillRect(235,706,560,205);
-    ctx.drawImage(logo,445,695,130,96);
+
     if(kind==='factory') {
       for(let row=0;row<3;row++) {
         const scale=2.2+row*.55, y=830+row*120;
-        const offset=28*Math.sin(.2*u);
+        const offset=0;
         stack('server',220-row*38+offset,y,scale,-.2);
         stack('server',800+row*38-offset,y,scale,.2);
         line(300-row*30,y+20,360-row*10,y+80,'#5F9A32',3);
@@ -154,82 +154,46 @@ window.initStackScene = async function(canvas, chapters, duration) {
     ctx.imageSmoothingEnabled=false;
     ctx.drawImage(face,0,0,face.width,headH,Math.round(-dw/2),0,Math.round(dw),Math.round(dh));ctx.restore();
   }
-  function stamp(value,x,y,color) {
-    ctx.save();ctx.translate(x,y);ctx.rotate(-.08);
-    ctx.strokeStyle=color;ctx.lineWidth=4;ctx.strokeRect(-175,-33,350,66);
-    text(value,0,13,34,color,700);ctx.restore();
-  }
   function renderAt(time) {
     const t=Math.max(0,Math.min(time,duration));
     const i=Math.max(0,chapters.findIndex((s,j)=>t>=s.start&&(j===chapters.length-1||t<chapters[j+1].start)));
     const shot=chapters[i],u=t-shot.start;
     ctx.clearRect(0,0,1080,1920);
     ctx.save();
-    if(i!==11){
-      const base=i===4?1.08:i===6||i===9?1.53:1.68;
-      const push=i===3?1.72-.10*ease(u/4):base+.065*ease(u/Math.max(1,shot.end-shot.start));
-      ctx.translate(540,1100);ctx.scale(push,push);ctx.translate(-540,-1100);
-    }
-    if(i===0) {
-      campus(u,false,-10*ease(u/3));
-      const leave=ease((u-.7)/2.0);
-      actor('leather',mix(590,65,leave),1210,6.0,u,leave>0,leave*-1.8);
-
-    } else if(i===1) {
-      campus(u,true,16*ease(u/2));
-      const enter=ease(u/.9);
-      actor('return',mix(900,550,enter),1220,6.3,u,u<1,1-enter);
-
-    } else if(i===2) {
-      room('boardroom',u);actor('return',680,1210,6.0,u);
-      stack('folder',350,1020,3.4,-.5);
-    } else if(i===3) {
-      campus(u,false);
-      const exit=ease((u-1.2)/2.4);
-      actor('leather',mix(610,-180,exit),1210,6.0,u,exit>0,-exit*2);
-      const close=ease((u-2.2)/1.3);
-      ctx.fillStyle='#293F44';ctx.fillRect(430,838,close*75,150);ctx.fillRect(590-close*75,838,close*75,150);
-      if(u>3)stamp('NO RETURN',510,1030,'#EF806C');
-    } else if(i===4) {
-      room('boardroom',u);
-      const items=[['coins',390,780,'INVESTORS',710],['chip',650,1015,'INDUSTRY',315],['civic',420,1240,'TRUMP',735]];
-      line(390,800,650,1015,'#5A826F',4);line(650,1015,420,1240,'#5A826F',4);
-      items.forEach(([name,x,y,label,lx],j)=>{
-        const cue=shot.pressureCues?shot.pressureCues[j]:j*1.1;
-        const build=ease((u-cue)/.45);
-        if(build>0){stack(name,x,y,4,-.25+j*.25,1,build);text(label,lx,y-35,40,'#D8E2CE');}
-      });
-    } else if(i===5) {
-      room('boardroom',u);
-      actor('return',660,1210,6.0,u);
-      const govAt=shot.govAt||4.7;
-      if(u<govAt){
-        stack('folder',310,1005,3.5,-.4);
-      }else{
-        stack('civic',325,980,3.7,-.2,1,ease((u-govAt)/.45));
-      }
-    } else if(i===6) {
-      room('factory',u);
-      actor('return',550,1265,6.0+ease(u/3)*.15,u);
-    } else if(i===7) {
-      room('boardroom',u);actor('return',660,1210,6.0,u);
-      // The headline asks the question; narration and captions answer without a competing overlay.
-    } else if(i===8) {
-      room('boardroom',u);actor('return',680,1220,5.9,u);
-      stack('folder',325,1025,5,-.15+u*.05,1+ease(u/1.4)*.3);
-
-    } else if(i===9) {
-      room('factory',u);
-      actor('return',mix(600,530,ease(u/3)),1240,6.0+ease(u/4)*.25,u,u<2,.3);
-    } else if(i===10) {
-      campus(u,true);
-      actor('return',510,1210,6.1,u);
-      ctx.fillStyle='#FFBB59';ctx.font='700 150px Archivo Black';ctx.textAlign='center';
-      if(u>.4)ctx.fillText('?',800,785);
-    } else {
+    if(i===11) {
       const settle=ease(u/.85);
-      // The last scene resolves to the original series identity.
-      stack('question',510,660,6,.02*(1-settle),.25+(1-settle)*2,Math.max(.08,settle));
+      stack('question',510,660,6,0,.25+(1-settle)*2,Math.max(.08,settle));
+    } else {
+      // One stable stage. No entrances, exits, door tricks or lateral camera drift.
+      if([0,1,3,10].includes(i))campus(u,i!==0&&i!==3);
+      else room([6,9].includes(i)?'factory':'boardroom',u);
+      // Set dressing is behind the actor; its lower contrast keeps the silhouette clear.
+      ctx.fillStyle='rgba(10,25,32,.38)';ctx.fillRect(0,440,1080,1000);
+      if(i===4) {
+        // Aligned icon / label rows, each revealing on the corresponding spoken word.
+        const items=[['coins','INVESTORS'],['chip','INDUSTRY'],['civic','TRUMP']];
+        items.forEach(([name,label],j)=>{
+          const cue=shot.pressureCues?shot.pressureCues[j]:j*1.1;
+          const reveal=ease((u-cue)/.35),y=730+j*255;
+          if(reveal>0){
+            ctx.save();ctx.globalAlpha=reveal;
+            stack(name,300,y,4,0);
+            text(label,680,y-45,44,'#D8E2CE');
+            line(450,y+25,880,y+25,'#355457',2);ctx.restore();
+          }
+        });
+      } else {
+        // Matching scale and baseline across cuts makes the jacket change readable.
+        actor([0,3].includes(i)?'leather':'return',540,1345,9.0,t,false,0);
+        if([2,5,8].includes(i)) {
+          const civic=i===5&&u>(shot.govAt||4.7);
+          stack(civic?'civic':'folder',180,1190,civic?3.0:3.8,0);
+        }
+        if(i===10){
+          ctx.fillStyle='#FFBB59';ctx.font='700 120px Archivo Black';ctx.textAlign='center';
+          ctx.fillText('?',870,820);
+        }
+      }
     }
     ctx.restore();
     // Ground illumination continues below the platform's UI, where no essential copy lives.
@@ -241,6 +205,7 @@ window.initStackScene = async function(canvas, chapters, duration) {
       shade.addColorStop(0,'rgba(12,23,28,0)');shade.addColorStop(1,'rgba(12,23,28,.85)');
       ctx.fillStyle=shade;ctx.fillRect(0,1140,1080,780);
     }
+    if(i!==11)ctx.drawImage(logo,465,i===6?355:325,150,110);
   }
   window.addEventListener('hf-seek',e=>renderAt(e.detail.time));renderAt(0);return renderAt;
 };

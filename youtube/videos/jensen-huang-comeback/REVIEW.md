@@ -21,3 +21,9 @@ The agent has not heard the sound. The owner chose the opening narrator sample; 
 The upper-body character uses a frontal identity/wardrobe decal over a slice-based rig; acting is restrained and not lip synced. The pressure sequence remains an illustrative diagram inside the boardroom. Future work could add more character poses. Reporting should be refreshed before publication.
 
 Final export: 47.066667 seconds, 1080×1920 H.264/AAC, 30 fps, 14.6 MB. Exported frame at 32s inspected after removing competing stamps. Repository lint and line checks pass.
+
+## V4 motion / alignment correction
+
+Owner rejected repetitive entrances/exits, doors and obscured logo. Removed that blocking. Fixed actor position/scale and centered logo with dedicated clearance. Board props stay in a side column; pressure icons and labels use consistent rows. Seven staging samples inspected, including opening, return, flashback, pressure, government, investigation and factory. This supersedes v3 camera motion described above.
+
+V4 validation: HyperFrames full check passed with zero errors; repository lint/line checks passed. Export verified as 47.066667s, 1080×1920 H.264/AAC, 5.16 MB. Market frame inspected from the exported MP4: headline, fixed logo, face and lower captions have separate bounds. Audio unchanged from v3.
