@@ -47,7 +47,7 @@ Use original pixel-art server racks, a GPU, and a boardroom table. Show a founde
 
 ## Production decisions still open
 
-Language, runtime, voiceover method, aspect ratio, and final visual style. Channel supplied: https://www.youtube.com/channel/UCoACCH1y8abRcXLLlkTB25w (contents not yet retrieved).
+Confirmed: English YouTube Short, narrated using the owner’s own voice through an existing local cloning engine. Proposed runtime: 45–60 seconds; proposed canvas: vertical 1080×1920. Final runtime and visual style remain open. Channel supplied: https://www.youtube.com/channel/UCoACCH1y8abRcXLLlkTB25w (contents not yet retrieved).
 
 ## Next work
 

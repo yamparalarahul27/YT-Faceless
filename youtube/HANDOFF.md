@@ -15,7 +15,7 @@ Build faceless videos explaining the WHY behind technology, using sprite-stackin
 
 ## Next useful work
 
-Owner clarified EP-001: explain Jensen Huang's comeback as NVIDIA CEO and what could follow. Read episodes/jensen-huang-comeback/BRIEF.md. NVIDIA's November 23, 2026 release confirms reinstatement; Reuters reports political and stakeholder pressure. Earlier assistant wording implying uninterrupted service missed the recent interruption and was corrected. Continue with a precise source ledger and current reporting; separate official statements, reported explanations, and analysis. Language and duration remain open. Channel page retrieval failed; style has not been assessed.
+Owner clarified EP-001: explain Jensen Huang's comeback as NVIDIA CEO and what could follow. Read episodes/jensen-huang-comeback/BRIEF.md. NVIDIA's November 23, 2026 release confirms reinstatement; Reuters reports political and stakeholder pressure. Earlier assistant wording implying uninterrupted service missed the recent interruption and was corrected. Continue with a precise source ledger and current reporting; separate official statements, reported explanations, and analysis. English Shorts and the owner’s own cloned voice are confirmed. Target 45–60 seconds is proposed. Local Chatterbox cache exists at ~/.cache/huggingface/hub/models--ResembleAI--chatterbox, but no runner or owner voice profile was identified. ~/.venvs/prempta-voice is Kokoro stock TTS and is not the requested clone. Ask for the existing engine location/name rather than substituting another voice. Channel page retrieval failed; style has not been assessed.
 
 ## Current limits
 

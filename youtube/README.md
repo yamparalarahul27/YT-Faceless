@@ -18,6 +18,13 @@ Sprite-stacking is a visual tool choice, not a confirmed first episode topic. Th
 - [Sprite-stacking research](research/sprite-stacking.md): source capabilities and proposed video use.
 - [Episode template](episodes/TEMPLATE.md): copy into a new episode directory when a topic is selected.
 
+## Production preferences
+
+- Format: YouTube Shorts. Proposed target: 45–60 seconds.
+- Narration language: English.
+- Voice: owner’s own cloned voice, using an existing local MacBook engine.
+- Local discovery found a ResembleAI Chatterbox model cache; executable setup and owner reference voice still need identification.
+
 ## Proposed production workflow
 
 1. Pick a specific WHY question and the viewer's takeaway.
@@ -34,4 +41,4 @@ Use `episodes/<slug>/` for brief, research, script, storyboard, and render instr
 
 ## Details still to decide
 
-Audience, narration language, usual video length, visual references, voiceover method, and final composition/rendering tool remain open. First topic: why Jensen Huang returned as NVIDIA CEO and what to expect next; see episodes/jensen-huang-comeback/BRIEF.md. Channel contents could not be retrieved during initial research.
+Audience, visual references, final runtime, and final composition/rendering tool remain open. First topic: why Jensen Huang returned as NVIDIA CEO and what to expect next; see episodes/jensen-huang-comeback/BRIEF.md. Channel contents could not be retrieved during initial research.
