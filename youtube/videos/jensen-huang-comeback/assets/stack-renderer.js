@@ -75,6 +75,9 @@ window.initStackScene = async function(canvas, chapters, duration) {
   }
   function ground(kind,pan=0) {
     const horizon=kind==='campus'?825:735;
+    const sky=ctx.createLinearGradient(0,0,0,horizon);
+    sky.addColorStop(0,'#0B1C24');sky.addColorStop(1,'#28494D');
+    ctx.fillStyle=sky;ctx.fillRect(0,0,1080,horizon);
     const glow=ctx.createLinearGradient(0,580,0,1920);
     glow.addColorStop(0,'#142329');glow.addColorStop(1,kind==='campus'?'#253A3A':'#10222B');
     ctx.fillStyle=glow;ctx.fillRect(0,horizon,1080,1920-horizon);
@@ -86,6 +89,13 @@ window.initStackScene = async function(canvas, chapters, duration) {
   }
   function campus(u,bright=true,pan=0) {
     ground('campus',pan);
+    // Tall peripheral architecture makes the set portrait-native, beyond the pavilion.
+    [[-80,120,210,870],[930,70,230,940]].forEach(([x,y,w,h])=>{
+      ctx.fillStyle='#173038';ctx.fillRect(x,y,w,h);
+      for(let yy=y+35;yy<y+h;yy+=62)for(let xx=x+22;xx<x+w-18;xx+=48){
+        ctx.fillStyle='#355A5D';ctx.fillRect(xx,yy,14,28);
+      }
+    });
     // A layered architectural pavilion, not a photo reconstruction of an office.
     ctx.save();ctx.translate(pan,0);
     shadow(510,1025,450);stack('campus',510,1000,5.4,-.06);
@@ -103,9 +113,10 @@ window.initStackScene = async function(canvas, chapters, duration) {
   function room(kind,u) {
     ground(kind);
     // Receding walls and ceiling define one consistent room, with a usable aisle.
-    poly([[0,590],[150,680],[150,1090],[0,1240]],'#182D36');
-    poly([[1080,590],[880,680],[880,1090],[1080,1240]],'#142832');
-    poly([[0,590],[1080,590],[880,680],[150,680]],'#20343B');
+    poly([[0,0],[150,680],[150,1090],[0,1600]],'#182D36');
+    poly([[1080,0],[880,680],[880,1090],[1080,1600]],'#142832');
+    poly([[0,0],[1080,0],[880,680],[150,680]],'#152B34');
+    [180,365,715,900].forEach(x=>line(x,0,mix(x,540,.7),600,'#436668',5));
     for(let y=0;y<3;y++){
       line(32,640+y*90,148,706+y*70,'#53746D',3);
       line(1048,640+y*90,882,706+y*70,'#3E635B',3);
@@ -155,58 +166,64 @@ window.initStackScene = async function(canvas, chapters, duration) {
     ctx.clearRect(0,0,1080,1920);
     ctx.save();
     if(i!==11){
-      const push=i===3?1.025-.025*ease(u/4):.99+.035*ease(u/Math.max(1,shot.end-shot.start));
-      ctx.translate(540,850);ctx.scale(push,push);ctx.translate(-540,-850);
+      const base=i===4?1.08:i===6||i===9?1.53:1.68;
+      const push=i===3?1.72-.10*ease(u/4):base+.065*ease(u/Math.max(1,shot.end-shot.start));
+      ctx.translate(540,1100);ctx.scale(push,push);ctx.translate(-540,-1100);
     }
     if(i===0) {
       campus(u,false,-10*ease(u/3));
       const leave=ease((u-.7)/2.0);
-      actor('leather',mix(590,65,leave),1075,4.8,u,leave>0,leave*-1.8);
-      if(u>1.1)stamp('RETURN RULED OUT',675,1070,'#EF806C');
+      actor('leather',mix(590,65,leave),1210,6.0,u,leave>0,leave*-1.8);
+
     } else if(i===1) {
       campus(u,true,16*ease(u/2));
       const enter=ease(u/.9);
-      actor('return',mix(900,550,enter),1085,5.2,u,u<1,1-enter);
-      if(u>.85)text('THE RETURN',510,1128,31,'#A9D866',700);
+      actor('return',mix(900,550,enter),1220,6.3,u,u<1,1-enter);
+
     } else if(i===2) {
-      room('boardroom',u);actor('return',680,1095,4.8,u);
+      room('boardroom',u);actor('return',680,1210,6.0,u);
       stack('folder',350,1020,3.4,-.5);
     } else if(i===3) {
       campus(u,false);
       const exit=ease((u-1.2)/2.4);
-      actor('leather',mix(610,-180,exit),1090,4.7,u,exit>0,-exit*2);
+      actor('leather',mix(610,-180,exit),1210,6.0,u,exit>0,-exit*2);
       const close=ease((u-2.2)/1.3);
       ctx.fillStyle='#293F44';ctx.fillRect(430,838,close*75,150);ctx.fillRect(590-close*75,838,close*75,150);
-      if(u>3)stamp('NO RETURN',510,1080,'#EF806C');
+      if(u>3)stamp('NO RETURN',510,1030,'#EF806C');
     } else if(i===4) {
       room('boardroom',u);
-      const items=[['coins',265,930,'INVESTORS'],['chip',510,948,'INDUSTRY'],['civic',760,930,'TRUMP']];
-      items.forEach(([name,x,y,label],j)=>{
-        const build=ease((u-j*1.1)/.65);
-        if(build>0){stack(name,x,y,3.1,-.25+j*.25,1,build);text(label,x,1010,30,'#D8E2CE');}
+      const items=[['coins',390,780,'INVESTORS',710],['chip',650,1015,'INDUSTRY',315],['civic',420,1240,'TRUMP',735]];
+      line(390,800,650,1015,'#5A826F',4);line(650,1015,420,1240,'#5A826F',4);
+      items.forEach(([name,x,y,label,lx],j)=>{
+        const cue=shot.pressureCues?shot.pressureCues[j]:j*1.1;
+        const build=ease((u-cue)/.45);
+        if(build>0){stack(name,x,y,4,-.25+j*.25,1,build);text(label,lx,y-35,40,'#D8E2CE');}
       });
     } else if(i===5) {
       room('boardroom',u);
-      actor('return',660,1095,4.7,u);
-      stack('folder',310,1005,3.5,-.4);
-      if(u>1.8)stamp('REINSTATED',330,1080,'#A9D866');
+      actor('return',660,1210,6.0,u);
+      const govAt=shot.govAt||4.7;
+      if(u<govAt){
+        stack('folder',310,1005,3.5,-.4);
+      }else{
+        stack('civic',325,980,3.7,-.2,1,ease((u-govAt)/.45));
+      }
     } else if(i===6) {
       room('factory',u);
-      actor('return',550,1085,4.8+ease(u/3)*.15,u);
+      actor('return',550,1265,6.0+ease(u/3)*.15,u);
     } else if(i===7) {
-      room('boardroom',u);actor('return',660,1090,4.8,u);
-      const badge=u<2.01?'COMEBACK: YES':u<3.01?'CLEAN SLATE?':'CLEAN SLATE: NO';
-      stamp(badge,300,1030,u<2.01?'#A9D866':u<3.01?'#FFBB59':'#EF806C');
+      room('boardroom',u);actor('return',660,1210,6.0,u);
+      // The headline asks the question; narration and captions answer without a competing overlay.
     } else if(i===8) {
-      room('boardroom',u);actor('return',720,1100,4.6,u);
+      room('boardroom',u);actor('return',680,1220,5.9,u);
       stack('folder',325,1025,5,-.15+u*.05,1+ease(u/1.4)*.3);
-      text('INVESTIGATION CONTINUES',430,1130,30,'#FFBB59',700);
+
     } else if(i===9) {
       room('factory',u);
-      actor('return',mix(600,530,ease(u/3)),1090,4.6+ease(u/4)*.35,u,u<2,.3);
+      actor('return',mix(600,530,ease(u/3)),1240,6.0+ease(u/4)*.25,u,u<2,.3);
     } else if(i===10) {
       campus(u,true);
-      actor('return',510,1090,4.9,u);
+      actor('return',510,1210,6.1,u);
       ctx.fillStyle='#FFBB59';ctx.font='700 150px Archivo Black';ctx.textAlign='center';
       if(u>.4)ctx.fillText('?',800,785);
     } else {
@@ -217,6 +234,9 @@ window.initStackScene = async function(canvas, chapters, duration) {
     ctx.restore();
     // Ground illumination continues below the platform's UI, where no essential copy lives.
     if(i!==11){
+      const upper=ctx.createLinearGradient(0,0,0,390);
+      upper.addColorStop(0,'rgba(5,15,21,.6)');upper.addColorStop(1,'rgba(5,15,21,0)');
+      ctx.fillStyle=upper;ctx.fillRect(0,0,1080,390);
       const shade=ctx.createLinearGradient(0,1140,0,1430);
       shade.addColorStop(0,'rgba(12,23,28,0)');shade.addColorStop(1,'rgba(12,23,28,.85)');
       ctx.fillStyle=shade;ctx.fillRect(0,1140,1080,780);

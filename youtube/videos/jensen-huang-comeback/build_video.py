@@ -12,12 +12,13 @@ from PIL import Image, ImageDraw
 P = Path(__file__).resolve().parent
 LOCAL = P.parents[1] / 'local'
 ASSETS = P / 'assets'
-META = json.loads((LOCAL / 'audio/episode-001-v2.json').read_text())
-GAPS = [.38, .50, .22, .28, .32, .35, .35, .35, .30, .35, .45, .80]
-HEADLINES = ['NOT COMING<br>BACK.', 'CEO AGAIN.', 'WHAT<br>CHANGED?',
-             'THE EXIT.', 'PRESSURE<br>BUILDS.', 'THE BOARD<br>REVERSES.',
-             '+31.5%', 'A COMEBACK?<br>CLEAN SLATE?', 'QUESTIONS<br>REMAIN.',
-             'THE HARDER<br>PART.', 'JOB BACK.<br>QUESTIONS STAY.', 'THE <b>WHY</b><br>BEHIND TECH']
+ALTERNATE = LOCAL / 'audio/narrator-v3/metadata.json'
+META = json.loads((ALTERNATE if ALTERNATE.exists() else LOCAL / 'audio/episode-001-v2.json').read_text())
+GAPS = [.12, .20, .08, .12, .12, .15, .12, .15, .10, .12, .15, .60]
+HEADLINES = ['NO COMEBACK.', "HE'S BACK.", 'WHAT CHANGED?', 'THE EXIT.',
+             'PRESSURE.', 'THE REVERSAL.', '+31.5%', 'A COMEBACK?<br>CLEAN SLATE?',
+             'STILL UNDER<br>SCRUTINY.', 'DELIVER.<br>REBUILD TRUST.',
+             'JOB BACK.<br>QUESTIONS STAY.', 'THE <b>WHY</b><br>BEHIND TECH']
 LABELS = ['JENSEN HUANG · NVIDIA', 'SIX DAYS LATER · NOV 23', 'THE REVERSAL',
           'THE DEPARTURE', 'REUTERS REPORTING', 'COMPANY STATEMENT',
           'RETURN-DAY CLOSING CHANGE', 'A TURN IN THE STORY', 'COMPANY STATEMENT',
@@ -25,8 +26,8 @@ LABELS = ['JENSEN HUANG · NVIDIA', 'SIX DAYS LATER · NOV 23', 'THE REVERSAL',
 parts, chapters = [], []
 clock = 0.0
 for i, chunk in enumerate(META['chunks']):
-    file = LOCAL / f'audio/episode-001-v2-{i+1:02}.wav'
-    if i in [2, 4]:
+    file = Path(chunk['file']) if ALTERNATE.exists() else LOCAL / f'audio/episode-001-v2-{i+1:02}.wav'
+    if i in [2, 4] and not ALTERNATE.exists():
         repair = LOCAL / f'audio/episode-001-v2-repair-{1 if i == 2 else 2:02}.wav'
         if repair.exists(): file = repair
     pcm, sr = sf.read(file, dtype='float32')
@@ -70,7 +71,7 @@ strip.save(ASSETS/'sprites/question.png')
 (ASSETS/'chapters.json').write_text(json.dumps(chapters,indent=2))
 (P/'compositions').mkdir(exist_ok=True)
 # Use measured Whisper word times when available; otherwise show short phrase estimates.
-transcript=LOCAL/'audio/episode-001-v2-final-transcript.json'
+transcript=LOCAL/('audio/narrator-v3-final-transcript.json' if ALTERNATE.exists() else 'audio/episode-001-v2-final-transcript.json')
 captions=[]
 if transcript.exists():
     import difflib
@@ -111,11 +112,21 @@ else:
             end=min(start+4,length)
             captions.append({'text':' '.join(words[start:end]),'start':ch['start']+ch['speech_duration']*start/length,
                              'end':ch['start']+ch['speech_duration']*end/length})
+if transcript.exists():
+    def cue(chapter,word,default):
+        matches=[r['start']-chapter['start'] for r in recognized
+                 if chapter['start']<=r['start']<chapter['end'] and norm(r['text'])==word]
+        return max(0,matches[0]-.1) if matches else default
+    chapters[4]['pressureCues']=[cue(chapters[4],word,1+j*1.1) for j,word in enumerate(['investors','industry','trump'])]
+    chapters[5]['govAt']=cue(chapters[5],'government',chapters[5]['speech_duration']*.62)
+    chapters[7]['cleanAt']=cue(chapters[7],'clean',chapters[7]['speech_duration']*.55)
+    chapters[7]['noAt']=cue(chapters[7],'no',chapters[7]['speech_duration']*.84)
+    (ASSETS/'chapters.json').write_text(json.dumps(chapters,indent=2))
 for i,c in enumerate(captions):
     c['end']=min(c['end'],captions[i+1]['start'] if i+1<len(captions) else DURATION)
 (ASSETS/'captions.json').write_text(json.dumps(captions,indent=2))
 shots='\n'.join(f'''<section id="shot-{i}" class="clip shot" data-start="{c['start']}" data-duration="{c['end']-c['start']:.3f}" data-track-index="2" data-beat="{c['start']}">
-<p class="eyebrow">{c['label']}</p><h1 class="headline {'market' if i==6 else 'brand' if i==11 else ''}">{c['headline']}</h1>
+<p class="eyebrow" data-layout-allow-safe-zone="true">{c['label']}</p><h1 data-layout-allow-safe-zone="true" class="headline {'market' if i==6 else 'brand' if i==11 else 'compact' if i in [7,8,9,10] else ''}">{c['headline']}</h1>
 </section>''' for i,c in enumerate(chapters))
 story=f'''<template>
 <style>
@@ -123,9 +134,10 @@ story=f'''<template>
 #story-ground {{position:absolute;inset:0;background:#141715;}}
 #stack-canvas {{position:absolute;inset:0;width:1080px;height:1920px;}}
 .shot {{position:absolute;inset:0;}}
-.eyebrow {{position:absolute;top:290px;left:110px;margin:0;width:800px;font:600 29px Inter;letter-spacing:3px;color:#C2CABB;text-align:center;}}
-.headline {{position:absolute;top:360px;left:105px;width:810px;font:80px/1.02 'Archivo Black';letter-spacing:-3px;text-align:center;margin:0;}}
-.market {{font-size:180px;color:#8DCE49;top:345px;}}
+.eyebrow {{position:absolute;top:96px;left:110px;margin:0;width:800px;font:600 29px Inter;letter-spacing:3px;color:#C2CABB;text-align:center;}}
+.headline {{position:absolute;top:162px;left:105px;width:810px;font:84px/1.02 'Archivo Black';letter-spacing:-3px;text-align:center;margin:0;}}
+.market {{font-size:170px;color:#8DCE49;top:160px;}}
+.compact {{font-size:68px;top:145px;line-height:1.03;}}
 .brand {{top:855px;font-size:76px;line-height:1.13;letter-spacing:-2px;}}
 .brand b {{color:#FFBB59;}}
 </style>
@@ -144,16 +156,16 @@ window.__hf.buildReady.story=document.fonts.ready.then(()=>window.initStackScene
 </script>
 </template>'''
 (P/'compositions/story.html').write_text(story)
-caphtml='\n'.join(f'<div id="cap-{i}" class="clip caption" data-start="{c["start"]:.3f}" data-duration="{max(.02,c["end"]-c["start"]):.3f}" data-track-index="0"><span>{html.escape(c["text"])}</span></div>' for i,c in enumerate(captions))
+caphtml='\n'.join(f'<div id="cap-{i}" class="clip caption" data-layout-allow-safe-zone="true" data-layout-allow-caption-zone="true" data-start="{c["start"]:.3f}" data-duration="{max(.02,c["end"]-c["start"]):.3f}" data-track-index="0"><span>{html.escape(c["text"])}</span></div>' for i,c in enumerate(captions))
 (P/'compositions/captions.html').write_text(f'''<template><style>
 #root {{position:absolute;inset:0;color:#F5F1E7;font-family:Inter;}}
-.caption {{position:absolute;left:110px;top:1170px;width:800px;text-align:center;font:600 49px/1.16 Inter;}}
+.caption {{position:absolute;left:110px;top:1450px;width:800px;text-align:center;font:600 54px/1.16 Inter;}}
 .caption span {{background:#141715;padding:10px 14px;box-decoration-break:clone;-webkit-box-decoration-break:clone;}}
 </style><div id="root" data-composition-id="captions" data-width="1080" data-height="1920">{caphtml}</div>
 <script>const tl=gsap.timeline({{paused:true}});tl.to({{}},{{duration:{DURATION}}},0);window.__timelines.captions=tl;</script></template>''')
 sfx='\n'.join(f'<audio id="sfx-{i}" class="clip" src="assets/sfx/{kind}.mp3" data-start="{at:.3f}" data-duration="{dur}" data-volume="{volume}" data-track-index="4"></audio>' for i,(at,kind,dur,volume) in enumerate([
     (chapters[1]['start'],'whoosh',.6,.10),(chapters[3]['start']+1.8,'click',.4,.13),
-    (chapters[5]['start'],'whoosh',.6,.08),(chapters[7]['start']+3.01,'click',.4,.12),
+    (chapters[5]['start'],'whoosh',.6,.08),(chapters[7]['start']+chapters[7].get('noAt',chapters[7]['speech_duration']*.84),'click',.4,.12),
     (chapters[11]['start']+.35,'click',.4,.15)]))
 (P/'index.html').write_text(f'''<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080,height=1920">
 <title>Why NVIDIA brought Jensen Huang back — The WHY Behind Tech</title>

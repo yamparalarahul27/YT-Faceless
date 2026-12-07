@@ -1,6 +1,6 @@
 # Jensen Huang comeback — character-led visual revision
 
-1080×1920, 30fps, 47.84-second composition. Approved English story, local cloned voice, music, effects, captions and series ending are retained.
+1080×1920, 30fps, approximately 47-second composition. Approved English reversal story, music, effects and series ending are retained. Owner selected local Michael narration after A/B samples.
 
 ## Character and outfit chronology
 
@@ -25,3 +25,9 @@ BANNED: fake documentary scenes, invented market graphs, generated corporate log
 ## Evidence and scope
 
 Follow ../../episodes/jensen-huang-comeback/SCRIPT.md. The 31.5% figure is return-day closing change. Company rationale and external reporting stay labeled separately. Refresh reporting before publication.
+
+## Full portrait layout, per owner direction
+
+Use the full 1080×1920 canvas for Instagram and YouTube. Scene architecture extends top to bottom; camera scale is around 1.7 for hero shots, with a larger foreground avatar. Overlaid headlines begin around y=162, source labels around y=96, captions around y=1450. No large empty header/footer is reserved for descriptions. User-requested safe-zone placement is annotated on text; this does not waive actual clipping or contrast errors. Pressure imagery moves down the vertical composition instead of forming a horizontal row.
+
+Narrator: Kokoro-82M am_michael, speed 1.10, explicitly selected by the owner. Twelve speech chunks plus short editorial pauses; measured timing drives scene changes. The clean-slate badge and government-input/pressure reveals follow word timestamps.

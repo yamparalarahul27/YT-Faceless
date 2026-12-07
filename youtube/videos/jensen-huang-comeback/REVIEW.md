@@ -1,26 +1,23 @@
-# Character-led revision review
+# Portrait-first / Michael narration review
 
-## What changed
+## Direction implemented
 
-Replaced the chair-as-protagonist treatment with an identifiable Jensen Huang caricature. The earlier look is a leather jacket; the return and later scenes use the matte navy collared jacket observed in the return-day reference. Original voice, narrative, music and series signature remain. The previous MP4 and review are preserved as v1.
+Owner selected Michael after A/B opening samples and requested full portrait use for Instagram and YouTube. The new cut keeps the factual reversal story, sourced NVIDIA logo, black-to-navy jacket change, layered environments, music and signature.
 
-Added a sourced NVIDIA mark and imagined campus, boardroom and server-hall settings. Investors, industry and political pressure now have distinct coins/chip/civic props. File-folder imagery accompanies continuing scrutiny. These are original illustrations, not documentary reconstructions of private events or real office architecture.
+The foreground character is larger. Campus/room architecture fills the full canvas. Headlines overlay the scene near the top, captions are lower around y=1450, and pressure props build down the portrait frame. Camera framing and motion were retimed to the new delivery. The prior centered strip and large empty header were removed.
 
-## Character/render choices
-
-The two four-view sheets were carved into 96-layer source volumes with the supplied repo. A hybrid delivery rig uses animated lower-body slices and a frontal identity/wardrobe decal. The original full-volume projection damaged glasses and collars; this preserves identity without pretending to have a fully articulated 3D character. Removed duplicate face/hand artifacts, scalp-color leakage and unwanted collar projection. The source volumes and raw carve previews remain available.
-
-Environment props were authored with upstream VoxelVolume/export_part. Room perspective, ground contact, restrained camera pushes and character entrances/exits add depth. Logo decals remain crisp and retain the source mark's proportions.
+Removed redundant board-confidence/government and clean-slate stamps that crossed the actor. Headlines, props and lower captions carry those beats with clear separation.
 
 ## Validation
 
-- HyperFrames full check: zero errors. Retained dense-story-composition warning and non-target TikTok caption-reserve warning; no YouTube Shorts safe-zone warning.
-- Inspected phone sheets across the full story, outfit changes, new environments, source labels, investigation turn and signature.
-- Inspected cut strips and corrected the comeback/clean-slate badge timing to measured narration words; no NO badge during the spoken YES.
-- Final video/audio measurements are recorded after export. The agent has not heard the audio; owner listening review remains relevant.
+Full HyperFrames check passed with zero errors in lint, runtime, layout, contrast, craft and audio. Only the intentional dense-story-composition lint warning remains. Phone-size frames and cut samples were inspected. Caption text is aligned from local transcription to canonical script wording. The full alternate narration transcribed in sequence; no doubled question or missing claim was detected.
 
-## Limits and next review
+At the owner's request, top titles/source labels and lower captions use explicit safe-zone placement annotations. Their visible layout was checked; these annotations do not disable actual text clipping or contrast checks. No speculative description overlay is drawn into the video.
 
-The avatar is an intentionally stylized 2.5D caricature, with restrained acting rather than lip sync. Its upper-body texture faces the viewer while the lower-body rig moves; a more complex multi-pose rig would be a future art upgrade. The environment is schematic. Current reporting still needs a publication-date refresh.
+The agent has not heard the sound. The owner chose the opening narrator sample; the exported mix measures -14.1 LUFS integrated and -1.0 dBFS true peak. V1/v2 with the clone remain available locally.
 
-Owner should review whether the character style, wardrobe distinction and environment are right for the series. No new story or voice approval is implied by the visual work.
+## Remaining creative limit
+
+The upper-body character uses a frontal identity/wardrobe decal over a slice-based rig; acting is restrained and not lip synced. The pressure sequence remains an illustrative diagram inside the boardroom. Future work could add more character poses. Reporting should be refreshed before publication.
+
+Final export: 47.066667 seconds, 1080×1920 H.264/AAC, 30 fps, 14.6 MB. Exported frame at 32s inspected after removing competing stamps. Repository lint and line checks pass.

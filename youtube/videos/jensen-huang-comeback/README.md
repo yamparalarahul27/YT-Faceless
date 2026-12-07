@@ -1,8 +1,8 @@
 # EP-001 — Jensen Huang comeback
 
-Current visual revision (v2): **47.87 seconds**, **1080×1920**, **30 fps**, H.264 video with AAC stereo audio. Local output: `renders/jensen-huang-comeback-v2.mp4`. The v1 render is preserved.
+Current portrait/narrator revision (v3): **47.07 seconds**, **1080×1920**, **30 fps**, H.264 video with AAC stereo audio. Local output: `renders/jensen-huang-comeback-v3.mp4`. The v1 and v2 clone-based renders are preserved.
 
-Contains the owner's Chatterbox narration of the approved revision 2, an original quiet synth tension bed, light bundled click/whoosh effects, captions, actual sprite-stacked props, and the recurring question-mark signature.
+Contains the owner-selected Michael narration of the approved reversal story, an original quiet synth tension bed, light bundled click/whoosh effects, captions, actual sprite-stacked props, and the recurring question-mark signature.
 
 ## Preview or render
 
@@ -12,7 +12,7 @@ From this folder:
 npx hyperframes preview --background
 npx hyperframes preview --status
 npx hyperframes check --json
-npx hyperframes render --quality high --fps 30 --output renders/jensen-huang-comeback-v2.mp4
+npx hyperframes render --quality high --fps 30 --output renders/jensen-huang-comeback-v3.mp4
 ```
 
 The local preview uses port 3002 on this machine. Source files are editable in HyperFrames. The audio and render are deliberately excluded from Git; they remain on the owner's MacBook.
@@ -65,3 +65,11 @@ Rebuild the additional artwork (from this directory, with the private local upst
 ```
 
 See source/ASSET-NOTES.md for outfit references, generated artwork and logo provenance. source/*-check.png shows raw carve previews; delivery includes documented texture/rig corrections. The reference photo itself stays local and is not rendered or committed.
+
+## Portrait / narrator revision (v3)
+
+Owner selected Michael after hearing local opening samples. generate_narrator.py uses installed Kokoro-82M am_michael at speed 1.10; no reference voice is supplied for this version. Build automatically prefers its ignored local metadata/chunks when available. Run it with ~/.venvs/prempta-voice/bin/python, then run build_video.py with the Chatterbox runtime Python (its soundfile/NumPy/Pillow environment is reused for assembly).
+
+The frame is now composed for Instagram Reels and YouTube Shorts using the full 9:16 area: larger foreground character, full-height architecture, overlay titles and captions around y=1450. Pressure reveals are arranged vertically. User explicitly requested this layout rather than large reserved UI/description areas; safe-zone annotations record that deliberate choice. Actual text clipping and contrast checks still run.
+
+Narrator word times drive pressure, government-input and clean-slate cues. Local audio and previous MP4 versions remain excluded from Git.

@@ -22,8 +22,8 @@ Sprite-stacking is a visual tool choice, not a confirmed first episode topic. Th
 
 - Format: YouTube Shorts. Proposed target: 45–60 seconds.
 - Narration language: English.
-- Voice: owner’s own cloned voice, using an existing local MacBook engine.
-- Local discovery found a ResembleAI Chatterbox model cache; executable setup and owner reference voice still need identification.
+- Voice: Michael (local Kokoro am_michael), selected by the owner after an A/B sample comparison. The Chatterbox clone remains available as an alternative.
+- Chatterbox setup and reference were recovered; the current episode switches to the selected stock narrator.
 
 ## Proposed production workflow
 
