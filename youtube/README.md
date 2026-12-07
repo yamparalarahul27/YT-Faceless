@@ -34,4 +34,4 @@ Use `episodes/<slug>/` for brief, research, script, storyboard, and render instr
 
 ## Details still to decide
 
-Audience, narration language, usual video length, visual references, voiceover method, and final composition/rendering tool remain open. First topic: Jensen Huang and NVIDIA leadership; the intended meaning of “best 2nd CEO” needs clarification. Channel contents could not be retrieved during initial research.
+Audience, narration language, usual video length, visual references, voiceover method, and final composition/rendering tool remain open. First topic: why Jensen Huang returned as NVIDIA CEO and what to expect next; see episodes/jensen-huang-comeback/BRIEF.md. Channel contents could not be retrieved during initial research.

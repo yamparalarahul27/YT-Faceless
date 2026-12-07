@@ -8,7 +8,7 @@ Updated: 2026-12-07
 | RESEARCH-01 | Assess sprite-stacking documentation | Done | See research/sprite-stacking.md; runtime remains untested |
 | PIPELINE-01 | Test one sprite asset through a short video clip | Open | Select a sample object and composition tool |
 | CHANNEL-01 | Establish channel production preferences | Open | Record channel reference, audience, language, length, voiceover |
-| EP-001 | First WHY-behind-tech episode | Open | Jensen Huang / NVIDIA leadership selected; clarify “best 2nd CEO” before scripting |
+| EP-001 | First WHY-behind-tech episode | Open | Comeback and what next; see episodes/jensen-huang-comeback/BRIEF.md; research in progress |
 | LEGACY-01 | Clean up old project | Deferred | Wait for owner direction |
 
 Statuses: Open → In progress → Review → Done; use Blocked with a reason when needed. Record episode-specific work in its own folder and link it here.

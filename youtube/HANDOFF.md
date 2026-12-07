@@ -15,7 +15,7 @@ Build faceless videos explaining the WHY behind technology, using sprite-stackin
 
 ## Next useful work
 
-Owner supplied channel https://www.youtube.com/channel/UCoACCH1y8abRcXLLlkTB25w and selected Jensen Huang / NVIDIA leadership for episode one. Clarify whether “best 2nd CEO” means second-best CEO (and who ranks first) or one of the best CEOs. Do not turn this into a factual ranking without criteria and evidence. Channel page retrieval failed, so its style and language have not been assessed. Then draft the brief and select a visual feasibility test.
+Owner clarified EP-001: explain Jensen Huang's comeback as NVIDIA CEO and what could follow. Read episodes/jensen-huang-comeback/BRIEF.md. NVIDIA's November 23, 2026 release confirms reinstatement; Reuters reports political and stakeholder pressure. Earlier assistant wording implying uninterrupted service missed the recent interruption and was corrected. Continue with a precise source ledger and current reporting; separate official statements, reported explanations, and analysis. Language and duration remain open. Channel page retrieval failed; style has not been assessed.
 
 ## Current limits
 
