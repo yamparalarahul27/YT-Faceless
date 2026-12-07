@@ -1,46 +1,52 @@
-# EP-001 narration draft
+# EP-001 narration — revision 2
 
-English · YouTube Short · target 45–60 seconds including a short branded ending.
-Status: first story draft for review; runtime will follow generated speech.
+English · YouTube Short · target approximately 50 seconds.
+Status: story rewrite for owner review; audio not regenerated. The existing 50.44-second audio belongs to SCRIPT-v1.md.
 
 ## Narration
 
-Why did NVIDIA bring Jensen Huang back—after its board had ruled out his return?
+NVIDIA said Jensen Huang wasn’t coming back.
 
-He’d resigned amid a personal-conduct controversy.
+Six days later, he was CEO again.
 
-The official explanation: the board regained confidence in his leadership, and said U.S. government input reassured it about national-security risks.
+What changed?
 
-But that is only part of the story. Reuters reported pressure from President Trump, plus support from investors and industry leaders.
+Huang had resigned amid a personal-conduct controversy. The board ruled out rehiring him.
 
-Here is the bigger question: how much does a company depend on one person?
+Then pressure built. Reuters reported support from investors and industry leaders—and intervention from President Trump.
 
-Bringing its founder back may restore continuity. It does not settle the questions about accountability. NVIDIA said its independent investigation would continue.
+The board reversed course, citing renewed confidence in Huang and U.S. government input on national-security risk.
 
-So what comes next? Watch the investigation, government scrutiny, and whether NVIDIA delivers on its commitments.
+On the day of his return, NVIDIA’s shares jumped thirty-one and a half percent.
 
-His return answers who leads NVIDIA. What it means for the company is still unfolding.
+A comeback? Yes. A clean slate? No.
+
+The company said its independent investigation would continue.
+
+Now comes the harder part: delivering NVIDIA’s promises while rebuilding trust.
+
+He got his job back. The questions didn’t go away.
 
 That’s the why behind tech.
 
+## Story structure and direction
+
+| Target time | Story beat | Delivery and visual |
+| --- | --- | --- |
+| 0–5s | Contradiction: ruled out, then back | Two firm lines; brief pause. Empty pixel-art chair, then return. |
+| 5–12s | Fall and apparent finality | Drop music intensity; board closes the door. What changed remains open. |
+| 12–23s | Pressure and reversal | Reveal investors, industry, government in sequence; switch from REUTERS REPORTING to COMPANY STATEMENT for board rationale. |
+| 23–30s | Visible high | Market reaction appears as one large 31.5% figure, labeled return-day close; this does not prove the decision was right. |
+| 30–37s | Second reversal: job restored, scrutiny persists | Pause after “A comeback?” and “A clean slate?”; remove celebratory sound and reveal continuing investigation. |
+| 37–47s | Stakes and payoff | Return to founder chair, surrounded by delivery and trust questions. Ending is editorial analysis, not an assertion of a new announced strategy. |
+| 47–50s | Signature | Pixel question mark assembles; “That’s the why behind tech.” |
+
+Timings are estimates, not measured speech. Use a curious opening, a restrained lift on the market reaction, and a quieter final line. Do not create sensational images depicting alleged misconduct.
+
 ## Source mapping
 
-- Hook and political/stakeholder context: Reuters report linked in BRIEF.md.
-- Board confidence, U.S. government input, continuing investigation: November 23 NVIDIA reinstatement release linked in BRIEF.md. Attribute these positions to the board; do not turn them into independent findings.
-- Founder dependence and continuity: explicitly framed as analysis and a question.
-- Future watchpoints: editorial scenarios, not confirmed decisions.
+- Board ruled out return November 17, then announced reinstatement November 23; departure, reported pressure, and 31.5% return-day closing gain: [Reuters, updated November 24](https://ca.investing.com/news/stock-market-news/nvidia-reinstates-jensen-huang-as-ceo-amid-pressure-from-president-trump-investors-4976255).
+- Board rationale and continuing independent investigation: [NVIDIA November 23 release](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/). Government input is the board’s stated basis for its risk assessment, not an independent exoneration.
+- Trust, delivery, and closing interpretation are editorial analysis. Market reaction is not a verdict on leadership quality.
 
-Refresh the investigation and subsequent developments before publishing; this draft is not publication-ready reporting.
-
-## Visual beats
-
-| Approximate share | Narration beat | Visual |
-| --- | --- | --- |
-| 0–7 seconds | The reversal | CEO chair moves out, then returns; large WHY? |
-| 7–18 seconds | Official explanation | Board layer and government layer; label COMPANY STATEMENT |
-| 18–28 seconds | Reported pressures | Three labeled nodes: government, investors, industry; label REUTERS REPORTING |
-| 28–39 seconds | Founder dependence | Original pixel-art server stack linked to one central node; question mark, not a claimed measurement |
-| 39–51 seconds | Accountability and what next | Three watchpoints reveal one by one |
-| Final 3 seconds | Series signature | Layers snap into a pixel-art question mark; series title and spoken signature |
-
-Timings are provisional. Cut redundant words rather than unnaturally accelerating the owner's voice.
+This story recounts the November reversal. Refresh investigation developments before publication; do not imply the investigation’s current status solely from a November announcement.

@@ -24,3 +24,7 @@ First story draft exists in episodes/jensen-huang-comeback/SCRIPT.md. Chatterbox
 ## Continuation protocol
 
 Read root AGENTS.md and CLAUDE.md. Keep evidence and decisions in the episode folder, update TRACKER.md, and replace stale next steps here after each meaningful session. Record actual validation and distinguish it from planned checks.
+
+## Story revision
+
+Owner requested highs and lows with stronger retention. SCRIPT.md is now revision 2: apparent finality → pressure → reversal → market lift → unresolved scrutiny. SCRIPT-v1.md preserves the previous narration. Existing local audio is v1; do not present it as the revised script. Review the new narrative before regenerating audio.
