@@ -1,0 +1,35 @@
+# Faceless tech YouTube workspace
+
+## Confirmed direction
+
+- Explain the **WHY behind tech**, using faceless videos.
+- Explore [Daniel White's sprite-stacking](https://github.com/danielwh2/sprite-stacking) as a tool for creating visuals for these videos.
+- Use [Yamparala-Letterboxd](https://github.com/yamparalarahul27/Yamparala-Letterboxd) for work, references, tracking, and agent continuity.
+- Defer cleanup of the old project.
+
+Sprite-stacking is a visual tool choice, not a confirmed first episode topic. The channel may cover any technology topic.
+
+## Start here
+
+- [Production tracker](TRACKER.md): current work and next actions.
+- [Agent handoff](HANDOFF.md): current state, decisions, and unresolved details.
+- [Sprite-stacking research](research/sprite-stacking.md): source capabilities and proposed video use.
+- [Episode template](episodes/TEMPLATE.md): copy into a new episode directory when a topic is selected.
+
+## Proposed production workflow
+
+1. Pick a specific WHY question and the viewer's takeaway.
+2. Research the causal explanation and record sources for claims.
+3. Write the narrative: hook, question, mechanism, tradeoff, payoff.
+4. Storyboard each beat with narration and a visual that explains it.
+5. Create reusable sprite assets where they clarify objects, layers, or movement; use diagrams and text where clearer.
+6. Compose scenes, voiceover, music, and captions in a video workflow selected for the episode.
+7. Review technical accuracy, pacing, readability, audio, and attribution; export and log the output.
+
+## Storage conventions
+
+Use `episodes/<slug>/` for brief, research, script, storyboard, and render instructions. Keep small source assets and scripts in Git. Store large renders externally and record their locations. Preserve source URLs, upstream revisions, and license notices when using third-party material.
+
+## Details still to decide
+
+Channel URL/name, audience, narration language, usual video length, first topic, visual references, voiceover method, and final composition/rendering tool. No defaults are approved yet.

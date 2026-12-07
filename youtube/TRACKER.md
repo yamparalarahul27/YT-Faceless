@@ -1,0 +1,14 @@
+# Production tracker
+
+Updated: 2026-12-07
+
+| ID | Work | Status | Next action |
+| --- | --- | --- | --- |
+| SETUP-01 | Create durable channel context and agent handoff | Done | Maintain these documents as decisions change |
+| RESEARCH-01 | Assess sprite-stacking documentation | Done | See research/sprite-stacking.md; runtime remains untested |
+| PIPELINE-01 | Test one sprite asset through a short video clip | Open | Select a sample object and composition tool |
+| CHANNEL-01 | Establish channel production preferences | Open | Record channel reference, audience, language, length, voiceover |
+| EP-001 | First WHY-behind-tech episode | Open | Select the question; no topic approved |
+| LEGACY-01 | Clean up old project | Deferred | Wait for owner direction |
+
+Statuses: Open → In progress → Review → Done; use Blocked with a reason when needed. Record episode-specific work in its own folder and link it here.
