@@ -47,3 +47,5 @@ Owner approved motion direction from the12s test and asked to combine it with th
 Reviewed7 integration frames,4 refinement frames and2 final frames. Reduced the lower dark gradient to retain leg detail. Contact poses keep palm bottom47/tabletop47 and pelvis bottom27/cushion27. Fixed logo and caption bounds remain separate. Likeness is still a stylized voxel interpretation; it does not reproduce the original illustration exactly or claim to match the reference film’s finished asset/lighting quality.
 
 Final likeness refinement: mapped original artwork landmarks to the curved head and extruded the glasses mask at those matching positions, eliminating the large independently placed frames. Latest two-frame likeness review is closer to the original illustration while yaw remains continuous.
+
+V7 final export verified:43.666667s,1080×1920,H.264/AAC,30fps,5.72MB. Latest full check zero errors; repository lint/line checks pass. Exported turn frame inspected after final landmark refinement. Audio is unchanged from the checked -14.2LUFS/-1.1dBFS mix. The agent has not auditioned the audio. Source and tracker synced to GitHub.
