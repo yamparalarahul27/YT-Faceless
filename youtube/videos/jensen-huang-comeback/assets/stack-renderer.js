@@ -19,6 +19,10 @@ window.initStackScene = async function(canvas, chapters, duration) {
   await Promise.all(['leather','return'].map(async outfit=>{
     const image=new Image();image.src=`assets/sprites/jensen-${outfit}-front.png`;await image.decode();faces[outfit]=image;
   }));
+  const directions={};
+  await Promise.all(['leather','return'].map(async outfit=>{
+    const image=new Image();image.src=`assets/sprites/jensen-${outfit}-side.png`;await image.decode();directions[outfit]=image;
+  }));
   const clamp=x=>Math.max(0,Math.min(1,x));
   const ease=x=>1-Math.pow(1-clamp(x),3);
   const mix=(a,b,t)=>a+(b-a)*t;
@@ -137,7 +141,7 @@ window.initStackScene = async function(canvas, chapters, duration) {
       ctx.fillStyle=`rgba(118,185,0,${.05+.025*Math.sin(u*1.6)})`;ctx.fillRect(0,680,1080,550);
     } else {
       stack('chair',210,930,2.3,-.7);stack('chair',810,930,2.3,.7);
-      shadow(510,1095,300);stack('table',510,1050,5.8,-.03);
+      // Table is drawn after the actor so the seated body is correctly occluded.
     }
   }
   // Jointed identity-texture rig over the sprite-stacked environment.
@@ -169,6 +173,21 @@ window.initStackScene = async function(canvas, chapters, duration) {
     part(14,46,36,48,-18,-46);
     part(0,0,64,49,-32,-93+(pose.nod||0));
     ctx.restore();ctx.restore();
+  }
+  function profileActor(outfit,x,floor,scale,phase,amount=1) {
+    const image=directions[outfit],k=scale*96/image.height;
+    const stride=Math.sin(phase),bob=Math.abs(Math.sin(phase))*1.2;
+    shadow(x,floor+6,scale*17);
+    ctx.save();ctx.globalAlpha=amount;ctx.translate(x,floor);ctx.scale(-k,k);
+    ctx.imageSmoothingEnabled=false;
+    // Matching side-view artwork: face, torso and feet all point along the exit path.
+    // Two offset legs articulate from the same hip, under the jacket overlap.
+    [-1,1].forEach(side=>{
+      ctx.save();ctx.translate(side*2,-35-bob);ctx.rotate(stride*side*.26);
+      ctx.drawImage(image,19,92,18,36,-9,0,18,36);ctx.restore();
+    });
+    ctx.drawImage(image,0,0,image.width,94,-image.width/2,-128-bob,image.width,94);
+    ctx.restore();
   }
   function renderAt(time) {
     const t=Math.max(0,Math.min(time,duration));
@@ -205,11 +224,11 @@ window.initStackScene = async function(canvas, chapters, duration) {
         if(i===1){
           const arrival=ease(u/1.65);
           x=mix(760,540,arrival);size=mix(7.7,9,arrival);floor=mix(1220,1345,arrival);
-          pose={walk:1-ease((u-1.1)/.55),phase:u*9};
+          pose={walk:1-ease((u-.95)/.5),phase:u*9};
         }
         if(i===3){
-          const leaving=clamp((u-1.5)/3.1);
-          x=mix(540,1330,leaving);pose={walk:leaving>0&&leaving<1?1:0,phase:(u-1.5)*10,lean:.04};
+          const leaving=clamp((u-1.4)/2.9);
+          x=mix(540,1330,leaving);pose={walk:leaving>0&&leaving<1?1:0,phase:(u-1.4)*10,lean:.02};
         }
         if([5,7,8].includes(i)){
           const sitting=i===5?ease((u-.35)/1.1):1;
@@ -221,10 +240,17 @@ window.initStackScene = async function(canvas, chapters, duration) {
         }
         if(i===2)pose={gesture:.3*ease(u/.5),lean:-.02};
         if(i===10)pose={lean:-.025*ease(u/.7),nod:ease(u/.7)};
-        actor([0,3].includes(i)?'leather':'return',x,floor,size,u,pose);
-        if([2,5,8].includes(i)) {
-          const civic=i===5&&u>(shot.govAt||4.7);
-          stack(civic?'civic':'folder',180,1190,civic?3.0:3.8,0);
+        const turn=i===3?ease((u-1.0)/.4):0;
+        if(turn<.5){
+          ctx.save();ctx.translate(x,0);ctx.scale(1-turn*.35,1);ctx.translate(-x,0);
+          actor([0,3].includes(i)?'leather':'return',x,floor,size,u,pose);ctx.restore();
+        }else profileActor('leather',x,floor,size,(u-1.4)*10,1);
+        if([2,5,7,8,9].includes(i)){
+          // Foreground tabletop covers the lap, hips and chair seat, as it would on set.
+          shadow(540,1370,350);
+          ctx.save();ctx.translate(0,1290);ctx.scale(1,.55);ctx.translate(0,-1290);
+          stack('table',540,1290,7.8,0);ctx.restore();
+          if([2,5,8].includes(i))stack('folder',320,1210,2.4,0);
         }
         if(i===10){
           ctx.fillStyle='#FFBB59';ctx.font='700 120px Archivo Black';ctx.textAlign='center';

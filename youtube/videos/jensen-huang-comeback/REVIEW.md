@@ -33,3 +33,9 @@ V4 validation: HyperFrames full check passed with zero errors; repository lint/l
 Owner requested physical actions rather than a static frontal actor. Added jointed head/torso/shoulder/hip/knee/foot texture rig, replacing the previous disjoint lower-body voxel rendering. Character remains a hybrid cutout over upstream sprite-stacked sets, not a fully articulated 3D human. Return has an approach and stop; flashback has one departure; board reversal has a sit; final challenge has a stand and arm gesture. Inspected9 acting samples then4 chair-contact/rise samples; corrected the overly wide seated knees. Full HyperFrames check passes with zero errors. Audio remains v3 mix.
 
 V5 export verified: 47.066667s, 1080×1920 H.264/AAC,6.21 MB. Exported20.8s chair-contact frame inspected. Repository checks pass. Frontal cutout rig has limited turning; a profile/back pose set is still needed for fully dimensional acting.
+
+## V6 depth, direction, alignment and pacing
+
+Owner flagged wrong side of table, missing face turn, cutout seams and slow pacing. Fixed table/actor painter order, adjusted table projection so torso remains visible, extracted matching profile artwork and rigged departure along facing direction. Removed a two-face crossfade found in frame inspection. Changed profile leg crop to avoid duplicated complete lower-body silhouettes. Twelve action/contact frames inspected over two passes. Michael narration is pitch-preserving8% faster; captions/cues retimed to match. This replaces v5 frontal-only departure limitation. Fully volumetric human rotation is still outside this cutout rig.
+
+V6 final validation: HyperFrames full check zero errors; repository lint and line limits pass. Export43.666667s,1080×1920 H.264/AAC,5.30 MB. Mix -14.2 LUFS integrated, true peak -1.1 dBFS. Exported8.05s anticipation and8.8s profile gait frames inspected; no transparent double face. Audio tempo change has not been auditioned by the agent.

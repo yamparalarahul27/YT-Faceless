@@ -2,117 +2,117 @@
   {
     "index": 0,
     "start": 0.0,
-    "speech_duration": 3.2853333333333334,
+    "speech_duration": 3.0555833333333333,
     "text": "NVIDIA said no. Jensen Huang wasn't coming back.",
     "headline": "NO COMEBACK.",
     "label": "JENSEN HUANG \u00b7 NVIDIA",
-    "end": 3.405
+    "end": 3.167
   },
   {
     "index": 1,
-    "start": 3.405,
-    "speech_duration": 2.56,
+    "start": 3.167,
+    "speech_duration": 2.3765416666666668,
     "text": "Six days later, he was CEO again.",
     "headline": "HE'S BACK.",
     "label": "SIX DAYS LATER \u00b7 NOV 23",
-    "end": 6.165
+    "end": 5.728
   },
   {
     "index": 2,
-    "start": 6.165,
-    "speech_duration": 1.28,
+    "start": 5.728,
+    "speech_duration": 1.1942916666666668,
     "text": "So, what changed?",
     "headline": "WHAT CHANGED?",
     "label": "THE REVERSAL",
-    "end": 7.525
+    "end": 6.997
   },
   {
     "index": 3,
-    "start": 7.525,
-    "speech_duration": 5.781333333333333,
+    "start": 6.997,
+    "speech_duration": 5.358791666666667,
     "text": "He had resigned amid a personal-conduct controversy. The board ruled out rehiring him.",
     "headline": "THE EXIT.",
     "label": "THE DEPARTURE",
-    "end": 13.427
+    "end": 12.467
   },
   {
     "index": 4,
-    "start": 13.427,
-    "speech_duration": 6.08,
+    "start": 12.467,
+    "speech_duration": 5.633291666666667,
     "text": "Then pressure built. Reuters reported support from investors, industry leaders, and President Trump.",
     "headline": "PRESSURE.",
     "label": "REUTERS REPORTING",
-    "end": 19.627,
+    "end": 18.211,
     "pressureCues": [
-      2.8430000000000013,
-      3.563,
-      5.613000000000001
+      2.590407407407406,
+      3.257074074074072,
+      5.155222222222221
     ]
   },
   {
     "index": 5,
-    "start": 19.627,
-    "speech_duration": 8.170666666666667,
+    "start": 18.211,
+    "speech_duration": 7.58075,
     "text": "The board reversed course. It cited renewed confidence in Huang, and U.S. government input on national-security risk.",
     "headline": "THE REVERSAL.",
     "label": "COMPANY STATEMENT",
-    "end": 27.947,
-    "govAt": 5.293000000000001
+    "end": 25.931,
+    "govAt": 4.855666666666666
   },
   {
     "index": 6,
-    "start": 27.947,
-    "speech_duration": 2.7306666666666666,
+    "start": 25.931,
+    "speech_duration": 2.5337916666666667,
     "text": "The stock jumped thirty-one and a half percent that day.",
     "headline": "+31.5%",
     "label": "RETURN-DAY CLOSING CHANGE",
-    "end": 30.798
+    "end": 28.576
   },
   {
     "index": 7,
-    "start": 30.798,
-    "speech_duration": 2.2613333333333334,
+    "start": 28.576,
+    "speech_duration": 2.09775,
     "text": "A comeback? Yes. A clean slate? No.",
     "headline": "A COMEBACK?<br>CLEAN SLATE?",
     "label": "A TURN IN THE STORY",
-    "end": 33.209,
-    "cleanAt": 0.8820000000000029,
-    "noAt": 1.7820000000000014
+    "end": 30.812,
+    "cleanAt": 0.7499259259259233,
+    "noAt": 1.5832592592592554
   },
   {
     "index": 8,
-    "start": 33.209,
-    "speech_duration": 3.776,
+    "start": 30.812,
+    "speech_duration": 3.512,
     "text": "NVIDIA said its independent investigation would continue.",
     "headline": "STILL UNDER<br>SCRUTINY.",
     "label": "COMPANY STATEMENT",
-    "end": 37.085
+    "end": 34.417
   },
   {
     "index": 9,
-    "start": 37.085,
-    "speech_duration": 4.16,
+    "start": 34.417,
+    "speech_duration": 3.853083333333333,
     "text": "Now, he has to deliver on NVIDIA's promises, and rebuild trust.",
     "headline": "DELIVER.<br>REBUILD TRUST.",
     "label": "WHAT TO WATCH \u00b7 ANALYSIS",
-    "end": 41.365
+    "end": 38.381
   },
   {
     "index": 10,
-    "start": 41.365,
-    "speech_duration": 3.1786666666666665,
+    "start": 38.381,
+    "speech_duration": 2.953375,
     "text": "He got his job back. The questions didn't disappear.",
     "headline": "JOB BACK.<br>QUESTIONS STAY.",
     "label": "THE TAKEAWAY",
-    "end": 44.694
+    "end": 41.473
   },
   {
     "index": 11,
-    "start": 44.694,
-    "speech_duration": 1.7493333333333334,
+    "start": 41.473,
+    "speech_duration": 1.631625,
     "text": "That's the why behind tech.",
     "headline": "THE <b>WHY</b><br>BEHIND TECH",
     "label": "A SERIES BY RAHUL",
-    "end": 47.043
+    "end": 43.661
   }
 ]

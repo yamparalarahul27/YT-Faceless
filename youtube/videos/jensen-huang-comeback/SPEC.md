@@ -39,3 +39,7 @@ Supersedes v3 staging: fixed centered actor at x540, baseline1345, scale9. No wa
 ## V5 character acting
 
 Supersedes static v4 blocking. Identity artwork is articulated into head/torso, independent shoulders, hips, knees and feet inside the same canvas renderer. Environments and chair remain upstream sprite stacks. Opening: small skeptical head/torso take. Return at3.405s: diagonal approach for1.65s, arm/leg gait settles at center. Flashback departure starts9.025s, walks off right over3.1s. Board reversal20s: lower onto chair over1.1s, knees bend, feet share floor baseline1345. Investigation: seated hold. Challenge37.085s: lean forward and rise over1.1s, then a restrained arm gesture. No gratuitous jump for stock price. No door animation. Logo and caption bounds retained.
+
+## V6 direction, depth and pace
+
+Profile/back textures extracted from the original four-view assets with prepare_direction_views.py. Departure uses a frontal anticipation, opaque directional-pose change, then right-facing profile gait; no crossfade ghosting. Foreground table is drawn after actor/chair, at baseline1290 with vertical projection0.55 to reveal seated torso while occluding lap. Folder lies on tabletop. Boardroom holds this depth order through the final stand. Narration receives pitch-preserving atempo1.08, all gaps and word timings scale by1/1.08; build duration43.661s. Michael voice and factual wording retained.

@@ -1,6 +1,6 @@
 # EP-001 — Jensen Huang comeback
 
-Current portrait/narrator revision (v3): **47.07 seconds**, **1080×1920**, **30 fps**, H.264 video with AAC stereo audio. Local output: `renders/jensen-huang-comeback-v5.mp4`. The v1 and v2 clone-based renders are preserved.
+Current portrait/narrator revision (v3): **43.67 seconds**, **1080×1920**, **30 fps**, H.264 video with AAC stereo audio. Local output: `renders/jensen-huang-comeback-v6.mp4`. The v1 and v2 clone-based renders are preserved.
 
 Contains the owner-selected Michael narration of the approved reversal story, an original quiet synth tension bed, light bundled click/whoosh effects, captions, actual sprite-stacked props, and the recurring question-mark signature.
 
@@ -12,7 +12,7 @@ From this folder:
 npx hyperframes preview --background
 npx hyperframes preview --status
 npx hyperframes check --json
-npx hyperframes render --quality high --fps 30 --output renders/jensen-huang-comeback-v5.mp4
+npx hyperframes render --quality high --fps 30 --output renders/jensen-huang-comeback-v6.mp4
 ```
 
 The local preview uses port 3002 on this machine. Source files are editable in HyperFrames. The audio and render are deliberately excluded from Git; they remain on the owner's MacBook.

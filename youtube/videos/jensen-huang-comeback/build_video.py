@@ -14,7 +14,8 @@ LOCAL = P.parents[1] / 'local'
 ASSETS = P / 'assets'
 ALTERNATE = LOCAL / 'audio/narrator-v3/metadata.json'
 META = json.loads((ALTERNATE if ALTERNATE.exists() else LOCAL / 'audio/episode-001-v2.json').read_text())
-GAPS = [.12, .20, .08, .12, .12, .15, .12, .15, .10, .12, .15, .60]
+PLAYBACK_RATE = 1.08
+GAPS = [g/PLAYBACK_RATE for g in [.12, .20, .08, .12, .12, .15, .12, .15, .10, .12, .15, .60]]
 HEADLINES = ['NO COMEBACK.', "HE'S BACK.", 'WHAT CHANGED?', 'THE EXIT.',
              'PRESSURE.', 'THE REVERSAL.', '+31.5%', 'A COMEBACK?<br>CLEAN SLATE?',
              'STILL UNDER<br>SCRUTINY.', 'DELIVER.<br>REBUILD TRUST.',
@@ -30,7 +31,9 @@ for i, chunk in enumerate(META['chunks']):
     if i in [2, 4] and not ALTERNATE.exists():
         repair = LOCAL / f'audio/episode-001-v2-repair-{1 if i == 2 else 2:02}.wav'
         if repair.exists(): file = repair
-    pcm, sr = sf.read(file, dtype='float32')
+    paced=LOCAL/f'audio/paced-{i:02}.wav'
+    subprocess.run(['ffmpeg','-y','-v','error','-i',str(file),'-af',f'atempo={PLAYBACK_RATE}',str(paced)],check=True)
+    pcm, sr = sf.read(paced, dtype='float32')
     chapter = {'index':i, 'start':round(clock,3), 'speech_duration':len(pcm)/sr,
                'text':chunk['text'], 'headline':HEADLINES[i], 'label':LABELS[i]}
     parts += [pcm, np.zeros(round(GAPS[i]*sr),dtype='float32')]
@@ -82,7 +85,7 @@ if transcript.exists():
     for seg in json.loads(transcript.read_text())['transcription']:
         text=seg['text'].strip()
         if text and not text.startswith('['):
-            recognized.append({'text':text,'start':seg['offsets']['from']/1000,'end':seg['offsets']['to']/1000})
+            recognized.append({'text':text,'start':seg['offsets']['from']/1000/PLAYBACK_RATE,'end':seg['offsets']['to']/1000/PLAYBACK_RATE})
     for ch in chapters:
         expected=ch['text'].split()
         heard=[r for r in recognized if ch['start'] <= (r['start']+r['end'])/2 < ch['start']+ch['speech_duration']]
