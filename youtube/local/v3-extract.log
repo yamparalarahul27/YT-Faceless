@@ -1,0 +1,47 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'youtube/videos/jensen-huang-comeback/renders/jensen-huang-comeback-v3.mp4':
+  Metadata:
+    minor_version   : 512;512
+    major_brand     : isom;isom
+    compatible_brands: isomiso2avc1mp41;isomiso2avc1mp41
+    hyperframes_version: 0.9.107
+    hyperframes_renderer: hyperframes
+    encoder         : Lavf63.1.101
+  Duration: 00:00:47.07, start: 0.000000, bitrate: 2488 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 2290 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.101 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 191 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> png (native))
+Press [q] to stop, [?] for help
+[swscaler @ 0x970cac000] No accelerated colorspace conversion found from yuv420p to rgb24.
+[swscaler @ 0x970cac000] [swscaler @ 0x970cbc000] No accelerated colorspace conversion found from yuv420p to rgb24.
+[swscaler @ 0x970cac000] [swscaler @ 0x970ccc000] No accelerated colorspace conversion found from yuv420p to rgb24.
+[swscaler @ 0x970cac000] [swscaler @ 0x970cdc000] No accelerated colorspace conversion found from yuv420p to rgb24.
+[swscaler @ 0x970cac000] [swscaler @ 0x970cec000] No accelerated colorspace conversion found from yuv420p to rgb24.
+[swscaler @ 0x970cac000] [swscaler @ 0x970cfc000] No accelerated colorspace conversion found from yuv420p to rgb24.
+[swscaler @ 0x970cac000] [swscaler @ 0x970d0c000] No accelerated colorspace conversion found from yuv420p to rgb24.
+[swscaler @ 0x970cac000] [swscaler @ 0x970d1c000] No accelerated colorspace conversion found from yuv420p to rgb24.
+[swscaler @ 0x970cac000] [swscaler @ 0x970d2c000] No accelerated colorspace conversion found from yuv420p to rgb24.
+[swscaler @ 0x970cac000] [swscaler @ 0x970d3c000] No accelerated colorspace conversion found from yuv420p to rgb24.
+[swscaler @ 0x970cac000] [swscaler @ 0x970d4c000] No accelerated colorspace conversion found from yuv420p to rgb24.
+[swscaler @ 0x970cac000] [swscaler @ 0x970d5c000] No accelerated colorspace conversion found from yuv420p to rgb24.
+[swscaler @ 0x970cac000] [swscaler @ 0x970d6c000] No accelerated colorspace conversion found from yuv420p to rgb24.
+[swscaler @ 0x970cac000] [swscaler @ 0x970d7c000] No accelerated colorspace conversion found from yuv420p to rgb24.
+Output #0, image2, to 'youtube/local/v3-export-32.png':
+  Metadata:
+    minor_version   : 512;512
+    major_brand     : isom;isom
+    compatible_brands: isomiso2avc1mp41;isomiso2avc1mp41
+    hyperframes_version: 0.9.107
+    hyperframes_renderer: hyperframes
+    encoder         : Lavf63.1.101
+  Stream #0:0(und): Video: png, rgb24(pc, gbr/bt709/bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.101 png
+      handler_name    : VideoHandler
+[out#0/image2 @ 0x96f02c3c0] video:461KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    1 fps=0.0 q=-0.0 Lsize=N/A time=00:00:00.03 bitrate=N/A speed=0.0713x elapsed=0:00:00.46    

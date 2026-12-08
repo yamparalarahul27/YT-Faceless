@@ -1,0 +1,14 @@
+
+> yamparala-favourites@0.1.0 check
+> npm run lint && npm run check:lines
+
+
+> yamparala-favourites@0.1.0 lint
+> eslint
+
+[BABEL] Note: The code generator has deoptimised the styling of /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/assets/volume-data.js as it exceeds the max of 500KB.
+
+> yamparala-favourites@0.1.0 check:lines
+> node scripts/check-lines.mjs
+
+✓ All non-JS files under 700 effective lines.

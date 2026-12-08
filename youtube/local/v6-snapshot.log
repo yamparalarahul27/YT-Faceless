@@ -1,0 +1,31 @@
+◆  Capturing 9 frames at [8.2s, 8.8s, 9.4s, 10.2s, 18.8s, 19.6s, 20.3s, 34.7s, 35.6s] from jensen-huang-comeback
+[INFO] [Compiler] Fetched 11 font face(s) for "Inter" from Google Fonts (cached to /Users/yamparalarahul/.cache/hyperframes/fonts/inter)
+[INFO] [Compiler] Fetched 1 font face(s) for "Archivo Black" from Google Fonts (cached to /Users/yamparalarahul/.cache/hyperframes/fonts/archivo-black)
+[INFO] [Compiler] font_resolution mode=open families=2 resolved=2 unresolved_required=0 unresolved_optional=0 bundled_faces_only=0 css_lookups=2 css_cache_hit=2 css_failed=0 files=12 files_cache_hit=12 files_fetched=0 files_failed=0 files_errored=0
+[INFO] [Compiler] Injected deterministic @font-face rules for 2 requested font families
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (Apple)" renderer="ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)")
+
+   Fonts: 10 loaded
+[hyperframes] snapshot: frame 1/9 at 8.2s
+[hyperframes] snapshot: frame 2/9 at 8.8s
+[hyperframes] snapshot: frame 3/9 at 9.4s
+[hyperframes] snapshot: frame 4/9 at 10.2s
+[hyperframes] snapshot: frame 5/9 at 18.8s
+[hyperframes] snapshot: frame 6/9 at 19.6s
+[hyperframes] snapshot: frame 7/9 at 20.3s
+[hyperframes] snapshot: frame 8/9 at 34.7s
+[hyperframes] snapshot: frame 9/9 at 35.6s
+   Revision: none (inputs-changed)
+   State: /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/.hyperframes/video-state.json
+
+◇  9 snapshots saved to /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/v6-depth
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/v6-depth/frame-00-at-8.2s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/v6-depth/frame-01-at-8.8s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/v6-depth/frame-02-at-9.4s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/v6-depth/frame-03-at-10.2s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/v6-depth/frame-04-at-18.8s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/v6-depth/frame-05-at-19.6s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/v6-depth/frame-06-at-20.3s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/v6-depth/frame-07-at-34.7s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/v6-depth/frame-08-at-35.6s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/v6-depth/contact-sheet.jpg (grid view for AI review)

@@ -1,0 +1,609 @@
+[hyperframes] check: the report is saved to /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/.hyperframes/artifacts/checks/6a4e3972-2eb4-4341-97a3-10b6dd0df6b9.json when the check ends, unless a warning says it could not be saved
+[INFO] [Compiler] Fetched 11 font face(s) for "Inter" from Google Fonts (cached to /Users/yamparalarahul/.cache/hyperframes/fonts/inter)
+[INFO] [Compiler] Fetched 1 font face(s) for "Archivo Black" from Google Fonts (cached to /Users/yamparalarahul/.cache/hyperframes/fonts/archivo-black)
+[INFO] [Compiler] font_resolution mode=open families=2 resolved=2 unresolved_required=0 unresolved_optional=0 bundled_faces_only=0 css_lookups=2 css_cache_hit=2 css_failed=0 files=12 files_cache_hit=12 files_fetched=0 files_failed=0 files_errored=0
+[INFO] [Compiler] Injected deterministic @font-face rules for 2 requested font families
+[hyperframes] check: starting Chrome
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (Apple)" renderer="ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)")
+[hyperframes] check: loading the page
+[hyperframes] check: waiting for the page to be ready
+[hyperframes] check: checking samples
+[hyperframes] check: samples 1/9
+[hyperframes] check: samples 2/9
+[hyperframes] check: samples 3/9
+[hyperframes] check: samples 4/9
+[hyperframes] check: samples 5/9
+[hyperframes] check: samples 6/9
+[hyperframes] check: samples 7/9
+[hyperframes] check: samples 8/9
+[hyperframes] check: samples 9/9
+[hyperframes] check: running the overlap pass
+[hyperframes] check: craft 1/383
+[hyperframes] check: craft 2/383
+[hyperframes] check: craft 3/383
+[hyperframes] check: craft 4/383
+[hyperframes] check: craft 5/383
+[hyperframes] check: craft 6/383
+[hyperframes] check: craft 7/383
+[hyperframes] check: craft 8/383
+[hyperframes] check: craft 9/383
+[hyperframes] check: craft 10/383
+[hyperframes] check: craft 11/383
+[hyperframes] check: craft 12/383
+[hyperframes] check: craft 13/383
+[hyperframes] check: craft 14/383
+[hyperframes] check: craft 15/383
+[hyperframes] check: craft 16/383
+[hyperframes] check: craft 17/383
+[hyperframes] check: craft 18/383
+[hyperframes] check: craft 19/383
+[hyperframes] check: craft 20/383
+[hyperframes] check: craft 21/383
+[hyperframes] check: craft 22/383
+[hyperframes] check: craft 23/383
+[hyperframes] check: craft 24/383
+[hyperframes] check: craft 25/383
+[hyperframes] check: craft 26/383
+[hyperframes] check: craft 27/383
+[hyperframes] check: craft 28/383
+[hyperframes] check: craft 29/383
+[hyperframes] check: craft 30/383
+[hyperframes] check: craft 31/383
+[hyperframes] check: craft 32/383
+[hyperframes] check: craft 33/383
+[hyperframes] check: craft 34/383
+[hyperframes] check: craft 35/383
+[hyperframes] check: craft 36/383
+[hyperframes] check: craft 37/383
+[hyperframes] check: craft 38/383
+[hyperframes] check: craft 39/383
+[hyperframes] check: craft 40/383
+[hyperframes] check: craft 41/383
+[hyperframes] check: craft 42/383
+[hyperframes] check: craft 43/383
+[hyperframes] check: craft 44/383
+[hyperframes] check: craft 45/383
+[hyperframes] check: craft 46/383
+[hyperframes] check: craft 47/383
+[hyperframes] check: craft 48/383
+[hyperframes] check: craft 49/383
+[hyperframes] check: craft 50/383
+[hyperframes] check: craft 51/383
+[hyperframes] check: craft 52/383
+[hyperframes] check: craft 53/383
+[hyperframes] check: craft 54/383
+[hyperframes] check: craft 55/383
+[hyperframes] check: craft 56/383
+[hyperframes] check: craft 57/383
+[hyperframes] check: craft 58/383
+[hyperframes] check: craft 59/383
+[hyperframes] check: craft 60/383
+[hyperframes] check: craft 61/383
+[hyperframes] check: craft 62/383
+[hyperframes] check: craft 63/383
+[hyperframes] check: craft 64/383
+[hyperframes] check: craft 65/383
+[hyperframes] check: craft 66/383
+[hyperframes] check: craft 67/383
+[hyperframes] check: craft 68/383
+[hyperframes] check: craft 69/383
+[hyperframes] check: craft 70/383
+[hyperframes] check: craft 71/383
+[hyperframes] check: craft 72/383
+[hyperframes] check: craft 73/383
+[hyperframes] check: craft 74/383
+[hyperframes] check: craft 75/383
+[hyperframes] check: craft 76/383
+[hyperframes] check: craft 77/383
+[hyperframes] check: craft 78/383
+[hyperframes] check: craft 79/383
+[hyperframes] check: craft 80/383
+[hyperframes] check: craft 81/383
+[hyperframes] check: craft 82/383
+[hyperframes] check: craft 83/383
+[hyperframes] check: craft 84/383
+[hyperframes] check: craft 85/383
+[hyperframes] check: craft 86/383
+[hyperframes] check: craft 87/383
+[hyperframes] check: craft 88/383
+[hyperframes] check: craft 89/383
+[hyperframes] check: craft 90/383
+[hyperframes] check: craft 91/383
+[hyperframes] check: craft 92/383
+[hyperframes] check: craft 93/383
+[hyperframes] check: craft 94/383
+[hyperframes] check: craft 95/383
+[hyperframes] check: craft 96/383
+[hyperframes] check: craft 97/383
+[hyperframes] check: craft 98/383
+[hyperframes] check: craft 99/383
+[hyperframes] check: craft 100/383
+[hyperframes] check: craft 101/383
+[hyperframes] check: craft 102/383
+[hyperframes] check: craft 103/383
+[hyperframes] check: craft 104/383
+[hyperframes] check: craft 105/383
+[hyperframes] check: craft 106/383
+[hyperframes] check: craft 107/383
+[hyperframes] check: craft 108/383
+[hyperframes] check: craft 109/383
+[hyperframes] check: craft 110/383
+[hyperframes] check: craft 111/383
+[hyperframes] check: craft 112/383
+[hyperframes] check: craft 113/383
+[hyperframes] check: craft 114/383
+[hyperframes] check: craft 115/383
+[hyperframes] check: craft 116/383
+[hyperframes] check: craft 117/383
+[hyperframes] check: craft 118/383
+[hyperframes] check: craft 119/383
+[hyperframes] check: craft 120/383
+[hyperframes] check: craft 121/383
+[hyperframes] check: craft 122/383
+[hyperframes] check: craft 123/383
+[hyperframes] check: craft 124/383
+[hyperframes] check: craft 125/383
+[hyperframes] check: craft 126/383
+[hyperframes] check: craft 127/383
+[hyperframes] check: craft 128/383
+[hyperframes] check: craft 129/383
+[hyperframes] check: craft 130/383
+[hyperframes] check: craft 131/383
+[hyperframes] check: craft 132/383
+[hyperframes] check: craft 133/383
+[hyperframes] check: craft 134/383
+[hyperframes] check: craft 135/383
+[hyperframes] check: craft 136/383
+[hyperframes] check: craft 137/383
+[hyperframes] check: craft 138/383
+[hyperframes] check: craft 139/383
+[hyperframes] check: craft 140/383
+[hyperframes] check: craft 141/383
+[hyperframes] check: craft 142/383
+[hyperframes] check: craft 143/383
+[hyperframes] check: craft 144/383
+[hyperframes] check: craft 145/383
+[hyperframes] check: craft 146/383
+[hyperframes] check: craft 147/383
+[hyperframes] check: craft 148/383
+[hyperframes] check: craft 149/383
+[hyperframes] check: craft 150/383
+[hyperframes] check: craft 151/383
+[hyperframes] check: craft 152/383
+[hyperframes] check: craft 153/383
+[hyperframes] check: craft 154/383
+[hyperframes] check: craft 155/383
+[hyperframes] check: craft 156/383
+[hyperframes] check: craft 157/383
+[hyperframes] check: craft 158/383
+[hyperframes] check: craft 159/383
+[hyperframes] check: craft 160/383
+[hyperframes] check: craft 161/383
+[hyperframes] check: craft 162/383
+[hyperframes] check: craft 163/383
+[hyperframes] check: craft 164/383
+[hyperframes] check: craft 165/383
+[hyperframes] check: craft 166/383
+[hyperframes] check: craft 167/383
+[hyperframes] check: craft 168/383
+[hyperframes] check: craft 169/383
+[hyperframes] check: craft 170/383
+[hyperframes] check: craft 171/383
+[hyperframes] check: craft 172/383
+[hyperframes] check: craft 173/383
+[hyperframes] check: craft 174/383
+[hyperframes] check: craft 175/383
+[hyperframes] check: craft 176/383
+[hyperframes] check: craft 177/383
+[hyperframes] check: craft 178/383
+[hyperframes] check: craft 179/383
+[hyperframes] check: craft 180/383
+[hyperframes] check: craft 181/383
+[hyperframes] check: craft 182/383
+[hyperframes] check: craft 183/383
+[hyperframes] check: craft 184/383
+[hyperframes] check: craft 185/383
+[hyperframes] check: craft 186/383
+[hyperframes] check: craft 187/383
+[hyperframes] check: craft 188/383
+[hyperframes] check: craft 189/383
+[hyperframes] check: craft 190/383
+[hyperframes] check: craft 191/383
+[hyperframes] check: craft 192/383
+[hyperframes] check: craft 193/383
+[hyperframes] check: craft 194/383
+[hyperframes] check: craft 195/383
+[hyperframes] check: craft 196/383
+[hyperframes] check: craft 197/383
+[hyperframes] check: craft 198/383
+[hyperframes] check: craft 199/383
+[hyperframes] check: craft 200/383
+[hyperframes] check: craft 201/383
+[hyperframes] check: craft 202/383
+[hyperframes] check: craft 203/383
+[hyperframes] check: craft 204/383
+[hyperframes] check: craft 205/383
+[hyperframes] check: craft 206/383
+[hyperframes] check: craft 207/383
+[hyperframes] check: craft 208/383
+[hyperframes] check: craft 209/383
+[hyperframes] check: craft 210/383
+[hyperframes] check: craft 211/383
+[hyperframes] check: craft 212/383
+[hyperframes] check: craft 213/383
+[hyperframes] check: craft 214/383
+[hyperframes] check: craft 215/383
+[hyperframes] check: craft 216/383
+[hyperframes] check: craft 217/383
+[hyperframes] check: craft 218/383
+[hyperframes] check: craft 219/383
+[hyperframes] check: craft 220/383
+[hyperframes] check: craft 221/383
+[hyperframes] check: craft 222/383
+[hyperframes] check: craft 223/383
+[hyperframes] check: craft 224/383
+[hyperframes] check: craft 225/383
+[hyperframes] check: craft 226/383
+[hyperframes] check: craft 227/383
+[hyperframes] check: craft 228/383
+[hyperframes] check: craft 229/383
+[hyperframes] check: craft 230/383
+[hyperframes] check: craft 231/383
+[hyperframes] check: craft 232/383
+[hyperframes] check: craft 233/383
+[hyperframes] check: craft 234/383
+[hyperframes] check: craft 235/383
+[hyperframes] check: craft 236/383
+[hyperframes] check: craft 237/383
+[hyperframes] check: craft 238/383
+[hyperframes] check: craft 239/383
+[hyperframes] check: craft 240/383
+[hyperframes] check: craft 241/383
+[hyperframes] check: craft 242/383
+[hyperframes] check: craft 243/383
+[hyperframes] check: craft 244/383
+[hyperframes] check: craft 245/383
+[hyperframes] check: craft 246/383
+[hyperframes] check: craft 247/383
+[hyperframes] check: craft 248/383
+[hyperframes] check: craft 249/383
+[hyperframes] check: craft 250/383
+[hyperframes] check: craft 251/383
+[hyperframes] check: craft 252/383
+[hyperframes] check: craft 253/383
+[hyperframes] check: craft 254/383
+[hyperframes] check: craft 255/383
+[hyperframes] check: craft 256/383
+[hyperframes] check: craft 257/383
+[hyperframes] check: craft 258/383
+[hyperframes] check: craft 259/383
+[hyperframes] check: craft 260/383
+[hyperframes] check: craft 261/383
+[hyperframes] check: craft 262/383
+[hyperframes] check: craft 263/383
+[hyperframes] check: craft 264/383
+[hyperframes] check: craft 265/383
+[hyperframes] check: craft 266/383
+[hyperframes] check: craft 267/383
+[hyperframes] check: craft 268/383
+[hyperframes] check: craft 269/383
+[hyperframes] check: craft 270/383
+[hyperframes] check: craft 271/383
+[hyperframes] check: craft 272/383
+[hyperframes] check: craft 273/383
+[hyperframes] check: craft 274/383
+[hyperframes] check: craft 275/383
+[hyperframes] check: craft 276/383
+[hyperframes] check: craft 277/383
+[hyperframes] check: craft 278/383
+[hyperframes] check: craft 279/383
+[hyperframes] check: craft 280/383
+[hyperframes] check: craft 281/383
+[hyperframes] check: craft 282/383
+[hyperframes] check: craft 283/383
+[hyperframes] check: craft 284/383
+[hyperframes] check: craft 285/383
+[hyperframes] check: craft 286/383
+[hyperframes] check: craft 287/383
+[hyperframes] check: craft 288/383
+[hyperframes] check: craft 289/383
+[hyperframes] check: craft 290/383
+[hyperframes] check: craft 291/383
+[hyperframes] check: craft 292/383
+[hyperframes] check: craft 293/383
+[hyperframes] check: craft 294/383
+[hyperframes] check: craft 295/383
+[hyperframes] check: craft 296/383
+[hyperframes] check: craft 297/383
+[hyperframes] check: craft 298/383
+[hyperframes] check: craft 299/383
+[hyperframes] check: craft 300/383
+[hyperframes] check: craft 301/383
+[hyperframes] check: craft 302/383
+[hyperframes] check: craft 303/383
+[hyperframes] check: craft 304/383
+[hyperframes] check: craft 305/383
+[hyperframes] check: craft 306/383
+[hyperframes] check: craft 307/383
+[hyperframes] check: craft 308/383
+[hyperframes] check: craft 309/383
+[hyperframes] check: craft 310/383
+[hyperframes] check: craft 311/383
+[hyperframes] check: craft 312/383
+[hyperframes] check: craft 313/383
+[hyperframes] check: craft 314/383
+[hyperframes] check: craft 315/383
+[hyperframes] check: craft 316/383
+[hyperframes] check: craft 317/383
+[hyperframes] check: craft 318/383
+[hyperframes] check: craft 319/383
+[hyperframes] check: craft 320/383
+[hyperframes] check: craft 321/383
+[hyperframes] check: craft 322/383
+[hyperframes] check: craft 323/383
+[hyperframes] check: craft 324/383
+[hyperframes] check: craft 325/383
+[hyperframes] check: craft 326/383
+[hyperframes] check: craft 327/383
+[hyperframes] check: craft 328/383
+[hyperframes] check: craft 329/383
+[hyperframes] check: craft 330/383
+[hyperframes] check: craft 331/383
+[hyperframes] check: craft 332/383
+[hyperframes] check: craft 333/383
+[hyperframes] check: craft 334/383
+[hyperframes] check: craft 335/383
+[hyperframes] check: craft 336/383
+[hyperframes] check: craft 337/383
+[hyperframes] check: craft 338/383
+[hyperframes] check: craft 339/383
+[hyperframes] check: craft 340/383
+[hyperframes] check: craft 341/383
+[hyperframes] check: craft 342/383
+[hyperframes] check: craft 343/383
+[hyperframes] check: craft 344/383
+[hyperframes] check: craft 345/383
+[hyperframes] check: craft 346/383
+[hyperframes] check: craft 347/383
+[hyperframes] check: craft 348/383
+[hyperframes] check: craft 349/383
+[hyperframes] check: craft 350/383
+[hyperframes] check: craft 351/383
+[hyperframes] check: craft 352/383
+[hyperframes] check: craft 353/383
+[hyperframes] check: craft 354/383
+[hyperframes] check: craft 355/383
+[hyperframes] check: craft 356/383
+[hyperframes] check: craft 357/383
+[hyperframes] check: craft 358/383
+[hyperframes] check: craft 359/383
+[hyperframes] check: craft 360/383
+[hyperframes] check: craft 361/383
+[hyperframes] check: craft 362/383
+[hyperframes] check: craft 363/383
+[hyperframes] check: craft 364/383
+[hyperframes] check: craft 365/383
+[hyperframes] check: craft 366/383
+[hyperframes] check: craft 367/383
+[hyperframes] check: craft 368/383
+[hyperframes] check: craft 369/383
+[hyperframes] check: craft 370/383
+[hyperframes] check: craft 371/383
+[hyperframes] check: craft 372/383
+[hyperframes] check: craft 373/383
+[hyperframes] check: craft 374/383
+[hyperframes] check: craft 375/383
+[hyperframes] check: craft 376/383
+[hyperframes] check: craft 377/383
+[hyperframes] check: craft 378/383
+[hyperframes] check: craft 379/383
+[hyperframes] check: craft 380/383
+[hyperframes] check: craft 381/383
+[hyperframes] check: craft 382/383
+[hyperframes] check: craft 383/383
+[hyperframes] check: overlap 1/23
+[hyperframes] check: overlap 2/23
+[hyperframes] check: overlap 3/23
+[hyperframes] check: overlap 4/23
+[hyperframes] check: overlap 5/23
+[hyperframes] check: overlap 6/23
+[hyperframes] check: overlap 7/23
+[hyperframes] check: overlap 8/23
+[hyperframes] check: overlap 9/23
+[hyperframes] check: overlap 10/23
+[hyperframes] check: overlap 11/23
+[hyperframes] check: overlap 12/23
+[hyperframes] check: overlap 13/23
+[hyperframes] check: overlap 14/23
+[hyperframes] check: overlap 15/23
+[hyperframes] check: overlap 16/23
+[hyperframes] check: overlap 17/23
+[hyperframes] check: overlap 18/23
+[hyperframes] check: overlap 19/23
+[hyperframes] check: overlap 20/23
+[hyperframes] check: overlap 21/23
+[hyperframes] check: overlap 22/23
+[hyperframes] check: overlap 23/23
+[hyperframes] check: checking samples
+[hyperframes] check: analyze 0/3
+[hyperframes] check: analyzing the samples
+[hyperframes] check: analyze 1/3
+[hyperframes] check: analyze 2/3
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 14 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/compositions/story.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#captions",
+        "dataAttributes": {
+          "data-composition-file": "compositions/captions.html",
+          "data-composition-id": "captions",
+          "data-start": "0",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-track-index": "1",
+          "data-track-kind": "captions",
+          "data-hf-authored-duration": "47.84"
+        },
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 208,
+          "y": 1168,
+          "width": 604,
+          "height": 59
+        },
+        "time": 7.973,
+        "rect": {
+          "left": 208,
+          "top": 1168,
+          "right": 812,
+          "bottom": 1227,
+          "width": 604,
+          "height": 59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Huang had resigned amid",
+        "message": "<div> \"Huang had resigned amid\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.973,
+        "lastSeen": 39.867,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          7.973,
+          23.92,
+          39.867
+        ]
+      }
+    ],
+    "duration": 47.84,
+    "samples": [
+      2.658,
+      7.973,
+      13.289,
+      18.604,
+      23.92,
+      29.236,
+      34.551,
+      39.867,
+      45.182
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 1,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.658,
+      13.289,
+      23.92,
+      34.551,
+      45.182
+    ],
+    "checked": 14,
+    "passed": 14
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 383
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "6a4e3972-2eb4-4341-97a3-10b6dd0df6b9",
+    "revision": "8bd29d55-4624-42c4-945f-953927fb2914",
+    "report": "/Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/.hyperframes/artifacts/checks/6a4e3972-2eb4-4341-97a3-10b6dd0df6b9.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.107",
+    "latestVersion": "0.10.17",
+    "updateAvailable": true,
+    "checkedAt": "2026-12-07T05:20:53.848Z",
+    "skillsOutdated": 6,
+    "skillsMissing": 0
+  }
+}
+[hyperframes] check: report saved to /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/.hyperframes/artifacts/checks/6a4e3972-2eb4-4341-97a3-10b6dd0df6b9.json

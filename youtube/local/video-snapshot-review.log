@@ -1,0 +1,50 @@
+◆  Capturing review frames (beats, seams, phone) from jensen-huang-comeback
+[INFO] [Compiler] Fetched 11 font face(s) for "Inter" from Google Fonts (cached to /Users/yamparalarahul/.cache/hyperframes/fonts/inter)
+[INFO] [Compiler] Fetched 1 font face(s) for "Archivo Black" from Google Fonts (cached to /Users/yamparalarahul/.cache/hyperframes/fonts/archivo-black)
+[INFO] [Compiler] font_resolution mode=open families=2 resolved=2 unresolved_required=0 unresolved_optional=0 bundled_faces_only=0 css_lookups=2 css_cache_hit=2 css_failed=0 files=12 files_cache_hit=12 files_fetched=0 files_failed=0 files_errored=0
+[INFO] [Compiler] Injected deterministic @font-face rules for 2 requested font families
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (Apple)" renderer="ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)")
+
+   Fonts: 10 loaded
+   Review: 16 beat(s) and 0 seam(s) within 0–47.84s
+[hyperframes] snapshot: frame 1/16 at 0.3s
+[hyperframes] snapshot: frame 2/16 at 3.48s
+[hyperframes] snapshot: frame 3/16 at 4.784s
+[hyperframes] snapshot: frame 4/16 at 6.5s
+[hyperframes] snapshot: frame 5/16 at 7.63s
+[hyperframes] snapshot: frame 6/16 at 12.79s
+[hyperframes] snapshot: frame 7/16 at 14.352s
+[hyperframes] snapshot: frame 8/16 at 19.11s
+[hyperframes] snapshot: frame 9/16 at 23.92s
+[hyperframes] snapshot: frame 10/16 at 25.34s
+[hyperframes] snapshot: frame 11/16 at 29.89s
+[hyperframes] snapshot: frame 12/16 at 33.488s
+[hyperframes] snapshot: frame 13/16 at 37.22s
+[hyperframes] snapshot: frame 14/16 at 42.33s
+[hyperframes] snapshot: frame 15/16 at 43.056s
+[hyperframes] snapshot: frame 16/16 at 45.74s
+   Revision: none (inputs-changed)
+   State: /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/.hyperframes/video-state.json
+
+◇  16 snapshots saved to /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/beat-01-at-0.3s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/beat-02-at-3.48s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/beat-03-at-4.784s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/beat-04-at-6.5s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/beat-05-at-7.63s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/beat-06-at-12.79s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/beat-07-at-14.352s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/beat-08-at-19.11s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/beat-09-at-23.92s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/beat-10-at-25.34s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/beat-11-at-29.89s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/beat-12-at-33.488s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/beat-13-at-37.22s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/beat-14-at-42.33s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/beat-15-at-43.056s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/beat-16-at-45.74s.png
+   Beat sheet (settled frame per scene): /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/review-beats.jpg
+     0.3s beat:0.0 · 3.48s beat:3.18 · 4.784s t=4.784 · 6.5s beat:6.2 · 7.63s beat:7.33 · 12.79s beat:12.49 · 14.352s t=14.352 · 19.11s beat:18.81 · 23.92s t=23.92 · 25.34s beat:25.04 · 29.89s beat:29.59 · 33.488s t=33.488 + beat:33.22 · 37.22s beat:36.92 · 42.33s beat:42.03 · 43.056s t=43.056 · 45.74s beat:45.44
+   Phone sheet (beats at 360 px wide): /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/review/review-phone.jpg
+   story holds several timed clips; run --review --composition story to review its cuts.
+   Fewer than two scene starts; 5 beats are spread evenly instead. Time scenes as sub-composition hosts or clips to review each one.

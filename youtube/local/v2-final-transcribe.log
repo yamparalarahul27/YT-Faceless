@@ -1,0 +1,198 @@
+load_backend: loaded BLAS backend from /opt/homebrew/Cellar/ggml/0.20.0/libexec/libggml-blas.so
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_init: loaded in 0.008 sec
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M4 Pro)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple9  (1009)
+ggml_metal_device_init: GPU family: MTLGPUFamilyCommon3 (3003)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 19069.67 MB
+load_backend: loaded MTL backend from /opt/homebrew/Cellar/ggml/0.20.0/libexec/libggml-metal.so
+load_backend: loaded CPU backend from /opt/homebrew/Cellar/ggml/0.20.0/libexec/libggml-cpu-apple_m4.so
+whisper_init_from_file_with_params_no_state: loading model from '/Users/yamparalarahul/.cache/whisper-cpp/ggml-large-v3-turbo-q5_0.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51866
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 1280
+whisper_model_load: n_audio_head  = 20
+whisper_model_load: n_audio_layer = 32
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 1280
+whisper_model_load: n_text_head   = 20
+whisper_model_load: n_text_layer  = 4
+whisper_model_load: n_mels        = 128
+whisper_model_load: ftype         = 8
+whisper_model_load: qntvr         = 2
+whisper_model_load: type          = 5 (large v3)
+whisper_model_load: adding 1609 extra tokens
+whisper_model_load: n_langs       = 100
+whisper_model_load:         MTL0 total size =   573.40 MB
+whisper_model_load: model size    =  573.40 MB
+whisper_backend_init_gpu: device 0: BLAS (type: 3)
+whisper_backend_init_gpu: device 1: MTL0 (type: 1)
+whisper_backend_init_gpu: found GPU device 1: MTL0 (type: 1, cnt: 0)
+whisper_backend_init_gpu: using MTL0 backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M4 Pro
+ggml_metal_init: picking default device: Apple M4 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =   10.49 MB
+whisper_init_state: kv cross size =   31.46 MB
+whisper_init_state: kv pad  size  =    7.86 MB
+whisper_init_state: compute buffer (conv)   =   37.69 MB
+whisper_init_state: compute buffer (encode) =   67.31 MB
+whisper_init_state: compute buffer (cross)  =   63.03 MB
+whisper_init_state: compute buffer (decode) =  100.04 MB
+read_audio_data: reading audio data from 'youtube/local/audio/v2-final-check.wav' ...
+read_audio_data: trying to decode with miniaudio
+
+system_info: n_threads = 4 / 12 | WHISPER : COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | 
+
+main: processing 'youtube/local/audio/v2-final-check.wav' (765440 samples, 47.8 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:00.170]  
+[00:00:00.170 --> 00:00:00.510]   Nvidia
+[00:00:00.510 --> 00:00:00.850]   said
+[00:00:00.850 --> 00:00:01.360]   Jensen
+[00:00:01.360 --> 00:00:01.790]   Huang
+[00:00:01.790 --> 00:00:02.300]   wasn't
+[00:00:02.300 --> 00:00:03.200]   coming
+[00:00:03.200 --> 00:00:03.280]   back.
+[00:00:03.280 --> 00:00:03.610]   Six
+[00:00:03.610 --> 00:00:04.060]   days
+[00:00:04.060 --> 00:00:04.840]   later,
+[00:00:04.840 --> 00:00:05.060]   he
+[00:00:05.060 --> 00:00:05.390]   was
+[00:00:05.390 --> 00:00:05.720]   CEO
+[00:00:05.720 --> 00:00:06.440]   again.
+[00:00:06.440 --> 00:00:06.800]   What
+[00:00:06.800 --> 00:00:07.440]   changed?
+[00:00:07.440 --> 00:00:07.740]   Huang
+[00:00:07.740 --> 00:00:07.920]   had
+[00:00:07.920 --> 00:00:08.390]   resigned
+[00:00:08.390 --> 00:00:08.700]   amid
+[00:00:08.700 --> 00:00:08.700]   a
+[00:00:08.700 --> 00:00:09.180]   personal
+[00:00:09.180 --> 00:00:09.600]   conduct
+[00:00:09.600 --> 00:00:10.480]   controversy.
+[00:00:10.480 --> 00:00:10.700]   The
+[00:00:10.700 --> 00:00:11.070]   board
+[00:00:11.070 --> 00:00:11.430]   ruled
+[00:00:11.430 --> 00:00:11.660]   out
+[00:00:11.660 --> 00:00:12.250]   rehiring
+[00:00:12.250 --> 00:00:12.720]   him.
+[00:00:12.720 --> 00:00:12.920]   Then
+[00:00:12.920 --> 00:00:13.310]   pressure
+[00:00:13.310 --> 00:00:13.720]   built.
+[00:00:13.720 --> 00:00:14.130]   Reuters
+[00:00:14.130 --> 00:00:14.600]   reported
+[00:00:14.600 --> 00:00:15.010]   support
+[00:00:15.010 --> 00:00:15.250]   from
+[00:00:15.250 --> 00:00:15.780]   investors
+[00:00:15.780 --> 00:00:15.960]   and
+[00:00:15.960 --> 00:00:16.480]   industry
+[00:00:16.480 --> 00:00:17.010]   leaders
+[00:00:17.010 --> 00:00:17.110]   and
+[00:00:17.110 --> 00:00:17.540]   intervention
+[00:00:17.540 --> 00:00:17.680]   from
+[00:00:17.680 --> 00:00:18.080]   President
+[00:00:18.080 --> 00:00:19.020]   Trump.
+[00:00:19.020 --> 00:00:19.190]   The
+[00:00:19.190 --> 00:00:19.450]   board
+[00:00:19.450 --> 00:00:19.890]   reversed
+[00:00:19.890 --> 00:00:20.330]   course,
+[00:00:20.330 --> 00:00:20.660]   citing
+[00:00:20.660 --> 00:00:21.040]   renewed
+[00:00:21.040 --> 00:00:21.560]   confidence
+[00:00:21.560 --> 00:00:21.640]   in
+[00:00:21.640 --> 00:00:22.130]   Huang
+[00:00:22.130 --> 00:00:22.220]   and
+[00:00:22.220 --> 00:00:22.410]   US
+[00:00:22.410 --> 00:00:22.790]   government
+[00:00:22.790 --> 00:00:23.120]   input
+[00:00:23.120 --> 00:00:23.290]   on
+[00:00:23.290 --> 00:00:23.980]   national
+[00:00:23.980 --> 00:00:24.670]   security
+[00:00:24.670 --> 00:00:25.280]   risk.
+[00:00:25.280 --> 00:00:25.430]  
+[00:00:25.430 --> 00:00:25.450]   On
+[00:00:25.450 --> 00:00:25.650]   the
+[00:00:25.650 --> 00:00:25.870]   day
+[00:00:25.870 --> 00:00:26.020]   of
+[00:00:26.020 --> 00:00:26.240]   his
+[00:00:26.240 --> 00:00:26.840]   return,
+[00:00:26.840 --> 00:00:27.440]   Nvidia's
+[00:00:27.440 --> 00:00:27.830]   shares
+[00:00:27.830 --> 00:00:28.570]   jumped
+[00:00:28.570 --> 00:00:29.600]   31.5%.
+[00:00:29.600 --> 00:00:29.770]   A
+[00:00:29.770 --> 00:00:30.600]   comeback?
+[00:00:30.600 --> 00:00:31.600]   Yes.
+[00:00:31.600 --> 00:00:31.770]   A
+[00:00:31.770 --> 00:00:32.020]   clean
+[00:00:32.020 --> 00:00:32.600]   slate?
+[00:00:32.600 --> 00:00:33.600]   No.
+[00:00:33.600 --> 00:00:33.780]   The
+[00:00:33.780 --> 00:00:34.200]   company
+[00:00:34.200 --> 00:00:34.440]   said
+[00:00:34.440 --> 00:00:34.630]   its
+[00:00:34.630 --> 00:00:35.290]   independent
+[00:00:35.290 --> 00:00:36.150]   investigation
+[00:00:36.150 --> 00:00:36.380]   would
+[00:00:36.380 --> 00:00:37.080]   continue.
+[00:00:37.080 --> 00:00:37.290]   Now
+[00:00:37.290 --> 00:00:37.640]   comes
+[00:00:37.640 --> 00:00:37.850]   the
+[00:00:37.850 --> 00:00:38.270]   harder
+[00:00:38.270 --> 00:00:38.690]   part,
+[00:00:38.690 --> 00:00:39.390]   delivering
+[00:00:39.390 --> 00:00:40.370]   Nvidia's
+[00:00:40.370 --> 00:00:40.530]   promises
+[00:00:40.530 --> 00:00:40.880]   while
+[00:00:40.880 --> 00:00:41.590]   rebuilding
+[00:00:41.590 --> 00:00:42.220]   trust.
+[00:00:42.220 --> 00:00:42.390]   He
+[00:00:42.390 --> 00:00:42.650]   got
+[00:00:42.650 --> 00:00:42.960]   his
+[00:00:42.960 --> 00:00:43.170]   job
+[00:00:43.170 --> 00:00:43.780]   back.
+[00:00:43.780 --> 00:00:43.950]   The
+[00:00:43.950 --> 00:00:44.410]   questions
+[00:00:44.410 --> 00:00:44.720]   didn't
+[00:00:44.720 --> 00:00:44.820]   go
+[00:00:44.820 --> 00:00:45.220]   away.
+[00:00:45.220 --> 00:00:45.710]   That's
+[00:00:45.710 --> 00:00:45.960]   the
+[00:00:45.960 --> 00:00:46.190]   why
+[00:00:46.190 --> 00:00:46.680]   behind
+[00:00:46.680 --> 00:00:47.040]   tech.
+output_json: saving output to 'youtube/local/audio/episode-001-v2-final-transcript.json'
+
+whisper_print_timings:     load time =   130.50 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    13.27 ms
+whisper_print_timings:   sample time =   159.59 ms /   963 runs (     0.17 ms per run)
+whisper_print_timings:   encode time =  1129.43 ms /     2 runs (   564.72 ms per run)
+whisper_print_timings:   decode time =    31.41 ms /    16 runs (     1.96 ms per run)
+whisper_print_timings:   batchd time =   739.03 ms /   940 runs (     0.79 ms per run)
+whisper_print_timings:   prompt time =    12.31 ms /   102 runs (     0.12 ms per run)
+whisper_print_timings:    total time =  2248.86 ms
+ggml_metal_free: deallocating

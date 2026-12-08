@@ -1,0 +1,21 @@
+◆  Capturing 7 frames at [0.8s, 2.6s, 4.8s, 6.5s, 7.8s, 9.4s, 10.8s] from huang-volume-test
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (Apple)" renderer="ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)")
+[hyperframes] snapshot: frame 1/7 at 0.8s
+[hyperframes] snapshot: frame 2/7 at 2.6s
+[hyperframes] snapshot: frame 3/7 at 4.8s
+[hyperframes] snapshot: frame 4/7 at 6.5s
+[hyperframes] snapshot: frame 5/7 at 7.8s
+[hyperframes] snapshot: frame 6/7 at 9.4s
+[hyperframes] snapshot: frame 7/7 at 10.8s
+   Revision: none (inputs-changed)
+   State: /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/huang-volume-test/.hyperframes/video-state.json
+
+◇  7 snapshots saved to /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/huang-volume-test/snapshots/first
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/huang-volume-test/snapshots/first/frame-00-at-0.8s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/huang-volume-test/snapshots/first/frame-01-at-2.6s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/huang-volume-test/snapshots/first/frame-02-at-4.8s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/huang-volume-test/snapshots/first/frame-03-at-6.5s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/huang-volume-test/snapshots/first/frame-04-at-7.8s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/huang-volume-test/snapshots/first/frame-05-at-9.4s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/huang-volume-test/snapshots/first/frame-06-at-10.8s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/huang-volume-test/snapshots/first/contact-sheet.jpg (grid view for AI review)

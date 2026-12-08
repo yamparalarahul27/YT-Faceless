@@ -1,0 +1,25 @@
+◆  Capturing 6 frames at [7.8s, 8s, 8.2s, 8.4s, 8.6s, 8.8s] from jensen-huang-comeback
+[INFO] [Compiler] Fetched 11 font face(s) for "Inter" from Google Fonts (cached to /Users/yamparalarahul/.cache/hyperframes/fonts/inter)
+[INFO] [Compiler] Fetched 1 font face(s) for "Archivo Black" from Google Fonts (cached to /Users/yamparalarahul/.cache/hyperframes/fonts/archivo-black)
+[INFO] [Compiler] font_resolution mode=open families=2 resolved=2 unresolved_required=0 unresolved_optional=0 bundled_faces_only=0 css_lookups=2 css_cache_hit=2 css_failed=0 files=12 files_cache_hit=12 files_fetched=0 files_failed=0 files_errored=0
+[INFO] [Compiler] Injected deterministic @font-face rules for 2 requested font families
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (Apple)" renderer="ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)")
+
+   Fonts: 10 loaded
+[hyperframes] snapshot: frame 1/6 at 7.8s
+[hyperframes] snapshot: frame 2/6 at 8s
+[hyperframes] snapshot: frame 3/6 at 8.2s
+[hyperframes] snapshot: frame 4/6 at 8.4s
+[hyperframes] snapshot: frame 5/6 at 8.6s
+[hyperframes] snapshot: frame 6/6 at 8.8s
+   Revision: 695d5dfe-c591-4a2e-b3a3-d44179f87a62 (recorded-revision)
+   State: /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/.hyperframes/video-state.json
+
+◇  6 snapshots saved to /Users/yamparalarahul/Desktop/YRahulYT/snapshots/v7-turn
+   /Users/yamparalarahul/Desktop/YRahulYT/snapshots/v7-turn/frame-00-at-7.8s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/snapshots/v7-turn/frame-01-at-8s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/snapshots/v7-turn/frame-02-at-8.2s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/snapshots/v7-turn/frame-03-at-8.4s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/snapshots/v7-turn/frame-04-at-8.6s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/snapshots/v7-turn/frame-05-at-8.8s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/snapshots/v7-turn/contact-sheet.jpg (grid view for AI review)

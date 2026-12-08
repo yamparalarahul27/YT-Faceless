@@ -1,0 +1,23 @@
+
+> yamparala-favourites@0.1.0 check
+> npm run lint && npm run check:lines
+
+
+> yamparala-favourites@0.1.0 lint
+> eslint
+
+[BABEL] Note: The code generator has deoptimised the styling of /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/assets/volume-data.js as it exceeds the max of 500KB.
+
+/Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/assets/stack-renderer.js
+  81:24  warning  'pan' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+/Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/assets/volume-renderer.js
+  53:22  warning  't' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 2 problems (0 errors, 2 warnings)
+
+
+> yamparala-favourites@0.1.0 check:lines
+> node scripts/check-lines.mjs
+
+✓ All non-JS files under 700 effective lines.

@@ -1,0 +1,12 @@
+┌  hyperframes preview
+
+  Project   huang-volume-test
+  Studio    http://localhost:3003/#project/huang-volume-test
+  Server    http://localhost:3003
+  Desktop   Keep editing by chatting with Framey in the HyperFrames desktop app → https://hyperframes.studio/studio/download?src=cli
+
+  Running in the background. Log: /Users/yamparalarahul/.local/state/hyperframes/previews/482696b53759a2ef.log
+  Changes reload automatically in the studio.
+
+  Stop with: hyperframes preview /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/huang-volume-test --stop
+
