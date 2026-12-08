@@ -1,0 +1,44 @@
+{
+  "engine": "chatterbox-tts 0.1.2",
+  "device": "mps",
+  "sample_rate": 24000,
+  "duration": 50.44,
+  "chunks": [
+    {
+      "text": "Why did NVIDIA bring Jensen Huang back\u2014after its board had ruled out his return?",
+      "duration": 4.96
+    },
+    {
+      "text": "He\u2019d resigned amid a personal-conduct controversy.",
+      "duration": 2.72
+    },
+    {
+      "text": "The official explanation: the board regained confidence in his leadership, and said U.S. government input reassured it about national-security risks.",
+      "duration": 8.36
+    },
+    {
+      "text": "But that is only part of the story. Reuters reported pressure from President Trump, plus support from investors and industry leaders.",
+      "duration": 6.96
+    },
+    {
+      "text": "Here is the bigger question: how much does a company depend on one person?",
+      "duration": 4.52
+    },
+    {
+      "text": "Bringing its founder back may restore continuity. It does not settle the questions about accountability. NVIDIA said its independent investigation would continue.",
+      "duration": 8.8
+    },
+    {
+      "text": "So what comes next? Watch the investigation, government scrutiny, and whether NVIDIA delivers on its commitments.",
+      "duration": 6.48
+    },
+    {
+      "text": "His return answers who leads NVIDIA. What it means for the company is still unfolding.",
+      "duration": 4.64
+    },
+    {
+      "text": "That\u2019s the why behind tech.",
+      "duration": 1.56
+    }
+  ]
+}
