@@ -1,0 +1,420 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 14 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/compositions/story.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into smaller .html files and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      }
+    ],
+    "filesScanned": 3
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 9,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#shot-0 > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 301.28,
+          "y": 249,
+          "width": 417.42,
+          "height": 35
+        },
+        "time": 2.716,
+        "rect": {
+          "left": 301.28,
+          "top": 249,
+          "right": 718.7,
+          "bottom": 284,
+          "width": 417.42,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "JENSEN HUANG · NVIDIA",
+        "message": "<p> \"JENSEN HUANG · NVIDIA\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 2.716,
+        "lastSeen": 2.716,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.716
+        ]
+      },
+      {
+        "selector": "#shot-2 > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 384.13,
+          "y": 249,
+          "width": 251.75,
+          "height": 35
+        },
+        "time": 8.148,
+        "rect": {
+          "left": 384.13,
+          "top": 249,
+          "right": 635.88,
+          "bottom": 284,
+          "width": 251.75,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "THE REVERSAL",
+        "message": "<p> \"THE REVERSAL\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.148,
+        "lastSeen": 8.148,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.148
+        ]
+      },
+      {
+        "selector": "#shot-4 > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 331.05,
+          "y": 249,
+          "width": 357.89,
+          "height": 35
+        },
+        "time": 13.581,
+        "rect": {
+          "left": 331.05,
+          "top": 249,
+          "right": 688.94,
+          "bottom": 284,
+          "width": 357.89,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "REUTERS REPORTING",
+        "message": "<p> \"REUTERS REPORTING\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.581,
+        "lastSeen": 19.013,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          13.581,
+          19.013
+        ]
+      },
+      {
+        "selector": "#captions",
+        "dataAttributes": {
+          "data-composition-file": "compositions/captions.html",
+          "data-composition-id": "captions",
+          "data-start": "0",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-track-index": "1",
+          "data-track-kind": "captions",
+          "data-hf-authored-duration": "48.89"
+        },
+        "sourceFile": "compositions/captions.html",
+        "bbox": {
+          "x": 175.58,
+          "y": 1168,
+          "width": 668.84,
+          "height": 59
+        },
+        "time": 13.581,
+        "rect": {
+          "left": 175.58,
+          "top": 1168,
+          "right": 844.42,
+          "bottom": 1227,
+          "width": 668.84,
+          "height": 59
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Then pressure built. Reuters",
+        "message": "<div> \"Then pressure built. Reuters\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.581,
+        "lastSeen": 40.742,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          13.581,
+          24.445,
+          40.742
+        ]
+      },
+      {
+        "selector": "#shot-5 > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 317.55,
+          "y": 249,
+          "width": 384.9,
+          "height": 35
+        },
+        "time": 24.445,
+        "rect": {
+          "left": 317.55,
+          "top": 249,
+          "right": 702.45,
+          "bottom": 284,
+          "width": 384.9,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "COMPANY STATEMENT",
+        "message": "<p> \"COMPANY STATEMENT\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 24.445,
+        "lastSeen": 24.445,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.445
+        ]
+      },
+      {
+        "selector": "#shot-6 > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 242.2,
+          "y": 249,
+          "width": 535.6,
+          "height": 35
+        },
+        "time": 29.877,
+        "rect": {
+          "left": 242.2,
+          "top": 249,
+          "right": 777.8,
+          "bottom": 284,
+          "width": 535.6,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "RETURN-DAY CLOSING CHANGE",
+        "message": "<p> \"RETURN-DAY CLOSING CHANGE\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 29.877,
+        "lastSeen": 29.877,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          29.877
+        ]
+      },
+      {
+        "selector": "#shot-8 > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 317.55,
+          "y": 249,
+          "width": 384.9,
+          "height": 35
+        },
+        "time": 35.309,
+        "rect": {
+          "left": 317.55,
+          "top": 249,
+          "right": 702.45,
+          "bottom": 284,
+          "width": 384.9,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "COMPANY STATEMENT",
+        "message": "<p> \"COMPANY STATEMENT\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 35.309,
+        "lastSeen": 35.309,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          35.309
+        ]
+      },
+      {
+        "selector": "#shot-9 > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 263.8,
+          "y": 249,
+          "width": 492.39,
+          "height": 35
+        },
+        "time": 40.742,
+        "rect": {
+          "left": 263.8,
+          "top": 249,
+          "right": 756.19,
+          "bottom": 284,
+          "width": 492.39,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "WHAT TO WATCH · ANALYSIS",
+        "message": "<p> \"WHAT TO WATCH · ANALYSIS\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 40.742,
+        "lastSeen": 40.742,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          40.742
+        ]
+      },
+      {
+        "selector": "#shot-10 > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/story.html",
+        "bbox": {
+          "x": 378.16,
+          "y": 249,
+          "width": 263.67,
+          "height": 35
+        },
+        "time": 46.174,
+        "rect": {
+          "left": 378.16,
+          "top": 249,
+          "right": 641.83,
+          "bottom": 284,
+          "width": 263.67,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "THE TAKEAWAY",
+        "message": "<p> \"THE TAKEAWAY\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 46.174,
+        "lastSeen": 46.174,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.174
+        ]
+      }
+    ],
+    "duration": 48.89,
+    "samples": [
+      2.716,
+      8.148,
+      13.581,
+      19.013,
+      24.445,
+      29.877,
+      35.309,
+      40.742,
+      46.174
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 9,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      2.716,
+      13.581,
+      24.445,
+      35.309,
+      46.174
+    ],
+    "checked": 14,
+    "passed": 14
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 392
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}
