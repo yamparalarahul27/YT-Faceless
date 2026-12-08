@@ -1,0 +1,185 @@
+◆  Capturing review frames (beats, seams, phone) from jensen-huang-comeback
+[INFO] [Compiler] Fetched 11 font face(s) for "Inter" from Google Fonts (cached to /Users/yamparalarahul/.cache/hyperframes/fonts/inter)
+[INFO] [Compiler] Fetched 1 font face(s) for "Archivo Black" from Google Fonts (cached to /Users/yamparalarahul/.cache/hyperframes/fonts/archivo-black)
+[INFO] [Compiler] font_resolution mode=open families=2 resolved=2 unresolved_required=0 unresolved_optional=0 bundled_faces_only=0 css_lookups=2 css_cache_hit=2 css_failed=0 files=12 files_cache_hit=12 files_fetched=0 files_failed=0 files_errored=0
+[INFO] [Compiler] Injected deterministic @font-face rules for 2 requested font families
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (Apple)" renderer="ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)")
+
+   Fonts: 10 loaded
+   Review: 24 beat(s) and 11 seam(s) within 0–47.84s (composition story)
+[hyperframes] snapshot: frame 1/79 at 0.3s
+[hyperframes] snapshot: frame 2/79 at 1.59s
+[hyperframes] snapshot: frame 3/79 at 3.48s
+[hyperframes] snapshot: frame 4/79 at 4.69s
+[hyperframes] snapshot: frame 5/79 at 6.5s
+[hyperframes] snapshot: frame 6/79 at 7.63s
+[hyperframes] snapshot: frame 7/79 at 9.91s
+[hyperframes] snapshot: frame 8/79 at 12.79s
+[hyperframes] snapshot: frame 9/79 at 15.65s
+[hyperframes] snapshot: frame 10/79 at 19.11s
+[hyperframes] snapshot: frame 11/79 at 21.925s
+[hyperframes] snapshot: frame 12/79 at 23.92s
+[hyperframes] snapshot: frame 13/79 at 25.34s
+[hyperframes] snapshot: frame 14/79 at 27.315s
+[hyperframes] snapshot: frame 15/79 at 29.89s
+[hyperframes] snapshot: frame 16/79 at 31.405s
+[hyperframes] snapshot: frame 17/79 at 33.52s
+[hyperframes] snapshot: frame 18/79 at 35.07s
+[hyperframes] snapshot: frame 19/79 at 37.22s
+[hyperframes] snapshot: frame 20/79 at 39.475s
+[hyperframes] snapshot: frame 21/79 at 42.33s
+[hyperframes] snapshot: frame 22/79 at 43.735s
+[hyperframes] snapshot: frame 23/79 at 45.74s
+[hyperframes] snapshot: frame 24/79 at 46.64s
+[hyperframes] snapshot: frame 25/79 at 2.98s
+[hyperframes] snapshot: frame 26/79 at 3.08s
+[hyperframes] snapshot: frame 27/79 at 3.18s
+[hyperframes] snapshot: frame 28/79 at 3.28s
+[hyperframes] snapshot: frame 29/79 at 3.38s
+[hyperframes] snapshot: frame 30/79 at 6s
+[hyperframes] snapshot: frame 31/79 at 6.1s
+[hyperframes] snapshot: frame 32/79 at 6.2s
+[hyperframes] snapshot: frame 33/79 at 6.3s
+[hyperframes] snapshot: frame 34/79 at 6.4s
+[hyperframes] snapshot: frame 35/79 at 7.13s
+[hyperframes] snapshot: frame 36/79 at 7.23s
+[hyperframes] snapshot: frame 37/79 at 7.33s
+[hyperframes] snapshot: frame 38/79 at 7.43s
+[hyperframes] snapshot: frame 39/79 at 7.53s
+[hyperframes] snapshot: frame 40/79 at 12.29s
+[hyperframes] snapshot: frame 41/79 at 12.39s
+[hyperframes] snapshot: frame 42/79 at 12.49s
+[hyperframes] snapshot: frame 43/79 at 12.59s
+[hyperframes] snapshot: frame 44/79 at 12.69s
+[hyperframes] snapshot: frame 45/79 at 18.61s
+[hyperframes] snapshot: frame 46/79 at 18.71s
+[hyperframes] snapshot: frame 47/79 at 18.81s
+[hyperframes] snapshot: frame 48/79 at 18.91s
+[hyperframes] snapshot: frame 49/79 at 19.01s
+[hyperframes] snapshot: frame 50/79 at 24.84s
+[hyperframes] snapshot: frame 51/79 at 24.94s
+[hyperframes] snapshot: frame 52/79 at 25.04s
+[hyperframes] snapshot: frame 53/79 at 25.14s
+[hyperframes] snapshot: frame 54/79 at 25.24s
+[hyperframes] snapshot: frame 55/79 at 29.39s
+[hyperframes] snapshot: frame 56/79 at 29.49s
+[hyperframes] snapshot: frame 57/79 at 29.59s
+[hyperframes] snapshot: frame 58/79 at 29.69s
+[hyperframes] snapshot: frame 59/79 at 29.79s
+[hyperframes] snapshot: frame 60/79 at 33.02s
+[hyperframes] snapshot: frame 61/79 at 33.12s
+[hyperframes] snapshot: frame 62/79 at 33.22s
+[hyperframes] snapshot: frame 63/79 at 33.32s
+[hyperframes] snapshot: frame 64/79 at 33.42s
+[hyperframes] snapshot: frame 65/79 at 36.72s
+[hyperframes] snapshot: frame 66/79 at 36.82s
+[hyperframes] snapshot: frame 67/79 at 36.92s
+[hyperframes] snapshot: frame 68/79 at 37.02s
+[hyperframes] snapshot: frame 69/79 at 37.12s
+[hyperframes] snapshot: frame 70/79 at 41.83s
+[hyperframes] snapshot: frame 71/79 at 41.93s
+[hyperframes] snapshot: frame 72/79 at 42.03s
+[hyperframes] snapshot: frame 73/79 at 42.13s
+[hyperframes] snapshot: frame 74/79 at 42.23s
+[hyperframes] snapshot: frame 75/79 at 45.24s
+[hyperframes] snapshot: frame 76/79 at 45.34s
+[hyperframes] snapshot: frame 77/79 at 45.44s
+[hyperframes] snapshot: frame 78/79 at 45.54s
+[hyperframes] snapshot: frame 79/79 at 45.64s
+   Revision: none (inputs-changed)
+   State: /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/.hyperframes/video-state.json
+
+◇  79 snapshots saved to /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-01-at-0.3s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-02-at-1.59s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-03-at-3.48s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-04-at-4.69s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-05-at-6.5s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-06-at-7.63s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-07-at-9.91s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-08-at-12.79s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-09-at-15.65s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-10-at-19.11s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-11-at-21.925s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-12-at-23.92s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-13-at-25.34s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-14-at-27.315s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-15-at-29.89s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-16-at-31.405s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-17-at-33.52s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-18-at-35.07s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-19-at-37.22s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-20-at-39.475s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-21-at-42.33s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-22-at-43.735s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-23-at-45.74s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/beat-24-at-46.64s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-01-1-at-2.98s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-01-2-at-3.08s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-01-3-at-3.18s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-01-4-at-3.28s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-01-5-at-3.38s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-02-1-at-6s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-02-2-at-6.1s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-02-3-at-6.2s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-02-4-at-6.3s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-02-5-at-6.4s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-03-1-at-7.13s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-03-2-at-7.23s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-03-3-at-7.33s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-03-4-at-7.43s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-03-5-at-7.53s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-04-1-at-12.29s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-04-2-at-12.39s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-04-3-at-12.49s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-04-4-at-12.59s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-04-5-at-12.69s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-05-1-at-18.61s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-05-2-at-18.71s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-05-3-at-18.81s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-05-4-at-18.91s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-05-5-at-19.01s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-06-1-at-24.84s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-06-2-at-24.94s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-06-3-at-25.04s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-06-4-at-25.14s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-06-5-at-25.24s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-07-1-at-29.39s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-07-2-at-29.49s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-07-3-at-29.59s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-07-4-at-29.69s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-07-5-at-29.79s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-08-1-at-33.02s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-08-2-at-33.12s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-08-3-at-33.22s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-08-4-at-33.32s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-08-5-at-33.42s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-09-1-at-36.72s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-09-2-at-36.82s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-09-3-at-36.92s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-09-4-at-37.02s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-09-5-at-37.12s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-10-1-at-41.83s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-10-2-at-41.93s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-10-3-at-42.03s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-10-4-at-42.13s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-10-5-at-42.23s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-11-1-at-45.24s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-11-2-at-45.34s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-11-3-at-45.44s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-11-4-at-45.54s.png
+   /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/seam-11-5-at-45.64s.png
+   Beat sheet (settled frame per scene): /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/review-beats-1.jpg, /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/review-beats-2.jpg
+     0.3s shot-0 + story-ground + stack-canvas + beat:0.0 · 1.59s shot-0 mid · 3.48s shot-1 + beat:3.18 · 4.69s shot-1 mid · 6.5s shot-2 + beat:6.2 · 7.63s shot-3 + beat:7.33 · 9.91s shot-3 mid · 12.79s shot-4 + beat:12.49 · 15.65s shot-4 mid · 19.11s shot-5 + beat:18.81 · 21.925s shot-5 mid · 23.92s story-ground mid + stack-canvas mid · 25.34s shot-6 + beat:25.04 · 27.315s shot-6 mid · 29.89s shot-7 + beat:29.59 · 31.405s shot-7 mid · 33.52s shot-8 + beat:33.22 · 35.07s shot-8 mid · 37.22s shot-9 + beat:36.92 · 39.475s shot-9 mid · 42.33s shot-10 + beat:42.03 · 43.735s shot-10 mid · 45.74s shot-11 + beat:45.44 · 46.64s shot-11 mid
+   Seam 1 at 3.18s (shot-0 -> shot-1): /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/review-seam-01.jpg
+   Seam 2 at 6.2s (shot-1 -> shot-2): /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/review-seam-02.jpg
+   Seam 3 at 7.33s (shot-2 -> shot-3): /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/review-seam-03.jpg
+   Seam 4 at 12.49s (shot-3 -> shot-4): /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/review-seam-04.jpg
+   Seam 5 at 18.81s (shot-4 -> shot-5): /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/review-seam-05.jpg
+   Seam 6 at 25.04s (shot-5 -> shot-6): /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/review-seam-06.jpg
+   Seam 7 at 29.59s (shot-6 -> shot-7): /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/review-seam-07.jpg
+   Seam 8 at 33.22s (shot-7 -> shot-8): /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/review-seam-08.jpg
+   Seam 9 at 36.92s (shot-8 -> shot-9): /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/review-seam-09.jpg
+   Seam 10 at 42.03s (shot-9 -> shot-10): /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/review-seam-10.jpg
+   Seam 11 at 45.44s (shot-10 -> shot-11): /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/review-seam-11.jpg
+   Phone sheet (beats at 360 px wide): /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/review-phone-1.jpg, /Users/yamparalarahul/Desktop/YRahulYT/youtube/videos/jensen-huang-comeback/snapshots/cuts/review-phone-2.jpg

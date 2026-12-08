@@ -1,0 +1,16 @@
+{
+  "engine": "chatterbox-tts 0.1.2",
+  "device": "mps",
+  "sample_rate": 24000,
+  "duration": 4.34,
+  "chunks": [
+    {
+      "text": "Why did NVIDIA bring Jensen Huang back?",
+      "duration": 2.44
+    },
+    {
+      "text": "That\u2019s the why behind tech.",
+      "duration": 1.72
+    }
+  ]
+}

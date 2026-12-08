@@ -1,0 +1,7 @@
+{
+  "source": "/Users/yamparalarahul/Desktop/Yamparala Media/2026-11-07 Weekly Build Update/Files/Voice-review/Original-voice-sample.m4a",
+  "sha256": "f1019ecf167fe6c4fb9da4aa476ab949d2c3722dc3eabdc163514cae9273ae5a",
+  "duration_seconds": 12,
+  "conversion": "ffmpeg -i SOURCE -ac 1 -ar 24000 voice-reference.wav",
+  "identity_status": "From owner video project; likeness review pending"
+}

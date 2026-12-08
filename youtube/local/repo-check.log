@@ -1,0 +1,13 @@
+
+> yamparala-favourites@0.1.0 check
+> npm run lint && npm run check:lines
+
+
+> yamparala-favourites@0.1.0 lint
+> eslint
+
+
+> yamparala-favourites@0.1.0 check:lines
+> node scripts/check-lines.mjs
+
+✓ All non-JS files under 700 effective lines.
