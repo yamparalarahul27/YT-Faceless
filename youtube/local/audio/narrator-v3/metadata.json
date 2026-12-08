@@ -1,0 +1,90 @@
+{
+  "engine": "Kokoro-82M",
+  "voice": "am_michael",
+  "chunks": [
+    {
+      "text": "NVIDIA said no. Jensen Huang wasn't coming back.",
+      "duration": 3.2853333333333334,
+      "file": "/Users/yamparalarahul/Desktop/YRahulYT/youtube/local/audio/narrator-v3/line-01.wav",
+      "voice": "am_michael",
+      "speed": 1.1
+    },
+    {
+      "text": "Six days later, he was CEO again.",
+      "duration": 2.56,
+      "file": "/Users/yamparalarahul/Desktop/YRahulYT/youtube/local/audio/narrator-v3/line-02.wav",
+      "voice": "am_michael",
+      "speed": 1.1
+    },
+    {
+      "text": "So, what changed?",
+      "duration": 1.28,
+      "file": "/Users/yamparalarahul/Desktop/YRahulYT/youtube/local/audio/narrator-v3/line-03.wav",
+      "voice": "am_michael",
+      "speed": 1.1
+    },
+    {
+      "text": "He had resigned amid a personal-conduct controversy. The board ruled out rehiring him.",
+      "duration": 5.781333333333333,
+      "file": "/Users/yamparalarahul/Desktop/YRahulYT/youtube/local/audio/narrator-v3/line-04.wav",
+      "voice": "am_michael",
+      "speed": 1.1
+    },
+    {
+      "text": "Then pressure built. Reuters reported support from investors, industry leaders, and President Trump.",
+      "duration": 6.08,
+      "file": "/Users/yamparalarahul/Desktop/YRahulYT/youtube/local/audio/narrator-v3/line-05.wav",
+      "voice": "am_michael",
+      "speed": 1.1
+    },
+    {
+      "text": "The board reversed course. It cited renewed confidence in Huang, and U.S. government input on national-security risk.",
+      "duration": 8.170666666666667,
+      "file": "/Users/yamparalarahul/Desktop/YRahulYT/youtube/local/audio/narrator-v3/line-06.wav",
+      "voice": "am_michael",
+      "speed": 1.1
+    },
+    {
+      "text": "The stock jumped thirty-one and a half percent that day.",
+      "duration": 2.7306666666666666,
+      "file": "/Users/yamparalarahul/Desktop/YRahulYT/youtube/local/audio/narrator-v3/line-07.wav",
+      "voice": "am_michael",
+      "speed": 1.1
+    },
+    {
+      "text": "A comeback? Yes. A clean slate? No.",
+      "duration": 2.2613333333333334,
+      "file": "/Users/yamparalarahul/Desktop/YRahulYT/youtube/local/audio/narrator-v3/line-08.wav",
+      "voice": "am_michael",
+      "speed": 1.1
+    },
+    {
+      "text": "NVIDIA said its independent investigation would continue.",
+      "duration": 3.776,
+      "file": "/Users/yamparalarahul/Desktop/YRahulYT/youtube/local/audio/narrator-v3/line-09.wav",
+      "voice": "am_michael",
+      "speed": 1.1
+    },
+    {
+      "text": "Now, he has to deliver on NVIDIA's promises, and rebuild trust.",
+      "duration": 4.16,
+      "file": "/Users/yamparalarahul/Desktop/YRahulYT/youtube/local/audio/narrator-v3/line-10.wav",
+      "voice": "am_michael",
+      "speed": 1.1
+    },
+    {
+      "text": "He got his job back. The questions didn't disappear.",
+      "duration": 3.1786666666666665,
+      "file": "/Users/yamparalarahul/Desktop/YRahulYT/youtube/local/audio/narrator-v3/line-11.wav",
+      "voice": "am_michael",
+      "speed": 1.1
+    },
+    {
+      "text": "That's the why behind tech.",
+      "duration": 1.7493333333333334,
+      "file": "/Users/yamparalarahul/Desktop/YRahulYT/youtube/local/audio/narrator-v3/line-12.wav",
+      "voice": "am_michael",
+      "speed": 1.1
+    }
+  ]
+}

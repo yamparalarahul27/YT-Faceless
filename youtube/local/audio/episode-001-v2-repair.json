@@ -1,0 +1,16 @@
+{
+  "engine": "chatterbox-tts 0.1.2",
+  "device": "mps",
+  "sample_rate": 24000,
+  "duration": 8.14,
+  "chunks": [
+    {
+      "text": "What changed?",
+      "duration": 1.96
+    },
+    {
+      "text": "Then pressure built. Royters reported support from investors and industry leaders, and intervention from President Trump.",
+      "duration": 6.0
+    }
+  ]
+}

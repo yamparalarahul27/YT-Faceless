@@ -1,0 +1,56 @@
+{
+  "engine": "chatterbox-tts 0.1.2",
+  "device": "mps",
+  "sample_rate": 24000,
+  "duration": 47.22,
+  "chunks": [
+    {
+      "text": "NVIDIA said Jensen Huang wasn\u2019t coming back.",
+      "duration": 2.8
+    },
+    {
+      "text": "Six days later, he was CEO again.",
+      "duration": 2.52
+    },
+    {
+      "text": "What changed?",
+      "duration": 2.6
+    },
+    {
+      "text": "Huang had resigned amid a personal-conduct controversy. The board ruled out rehiring him.",
+      "duration": 4.88
+    },
+    {
+      "text": "Then pressure built. Reuters reported support from investors and industry leaders\u2014and intervention from President Trump.",
+      "duration": 6.36
+    },
+    {
+      "text": "The board reversed course, citing renewed confidence in Huang and U.S. government input on national-security risk.",
+      "duration": 5.88
+    },
+    {
+      "text": "On the day of his return, NVIDIA\u2019s shares jumped thirty-one and a half percent.",
+      "duration": 4.2
+    },
+    {
+      "text": "A comeback? Yes. A clean slate? No.",
+      "duration": 3.28
+    },
+    {
+      "text": "The company said its independent investigation would continue.",
+      "duration": 3.4
+    },
+    {
+      "text": "Now comes the harder part: delivering NVIDIA\u2019s promises while rebuilding trust.",
+      "duration": 4.76
+    },
+    {
+      "text": "He got his job back. The questions didn\u2019t go away.",
+      "duration": 2.96
+    },
+    {
+      "text": "That\u2019s the why behind tech.",
+      "duration": 1.6
+    }
+  ]
+}
